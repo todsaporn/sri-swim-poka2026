@@ -24416,5 +24416,83 @@
 ],
 "live": true,
 "final": true
+},
+"152": {
+"ev": 152,
+"rec": null,
+"printed": "2026-12-05T17:09+07:00",
+"unparsed": [],
+"rows": [
+{
+"ht": 1,
+"ln": 4,
+"name": "Alisa Kuleshova",
+"age": 10,
+"team": "อุ่นรัก สมุย",
+"en": "Alisa Kuleshova",
+"code": "ORKS",
+"fin": "1:34.89",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "อามีราฮานีฟา ดือเระ",
+"age": 10,
+"team": "ว่ายน้ำปัตตานี",
+"en": "Amirahanifah Duereh",
+"code": "PTNSC",
+"fin": "1:44.76",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ศรัณย์พร นิลรัตน์",
+"age": 10,
+"team": "เบญจมราชูทิศ",
+"en": "Sarantorn Ninrat",
+"code": "BMS",
+"fin": "1:41.85",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "นิชา วรพันธ์",
+"age": 10,
+"team": "ศรีอรุโณทัย",
+"en": "NICHA WORAPUN",
+"code": "SSC",
+"sp": [
+[
+50,
+"44.25",
+"44.25"
+],
+[
+100,
+"1:30.66",
+"46.41"
+]
+],
+"agn": 4,
+"fin": "1:30.66",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+}
+],
+"live": true,
+"final": false
 }
 }
