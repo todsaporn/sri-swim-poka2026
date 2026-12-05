@@ -7,8 +7,8 @@
   ],
   "results_url": "https://cnxswimming.com/speedo-surat-swim-2026/",
   "pdf_tpls": [
-    "https://www.cnxswimming.com/wp-content/uploads/2026/12/1_{}.pdf",
-    "https://www.cnxswimming.com/wp-content/uploads/2026/11/1_{}.pdf"
+    "https://www.cnxswimming.com/wp-content/uploads/2026/12/2_{}.pdf",
+    "https://www.cnxswimming.com/wp-content/uploads/2026/12/1_{}.pdf"
   ],
   "days": [
     {
@@ -154,5 +154,6 @@
     "<b>นักกีฬายอดเยี่ยม</b> — ถ้วย ชาย 10 ใบ หญิง 10 ใบ (รุ่น 7–16 ปี) · ที่ 1–3 ของแต่ละรุ่นได้เงินรางวัล 1,500 / 1,000 / 500 บาท · คะแนนเท่ากันดูเหรียญทอง เงิน ทองแดง แล้วดูคนอายุน้อยกว่า",
     "<b>ถ้วยสโมสร</b> — 5 อันดับแรกจากคะแนนรวม · รายการต้องมีอย่างน้อย 3 สโมสรจึงนับคะแนน · ผลัดไม่นับคะแนน"
   ],
-  "pool": 50
+  "pool": 50,
+  "results_page": "https://cnxswimming.com/results-speedosuratswim2026/"
 }
