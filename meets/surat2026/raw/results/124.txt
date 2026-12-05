@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 1:55 PM 5/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:20 PM 5/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 Event 124 Boys 12 Year Olds 50 LC Meter Breaststroke
@@ -9,32 +9,32 @@ Name Age Team Seed Time Finals Time Points
 3 Yanke Wang W 12 Thanyapura Phuket 40.37 39.23 10
 4 ปัณณธร ทัศนภาณุ T 12 Joy to Swim 38.96 39.37 7
 5 ธนภัทร ยอดแก้ว Y 12 P.E.Swimming Team 40.75 39.51 6
-6 ณัฐปภัสร์ วรากรวรพงศ์ W 12 Tasa 41.06 39.53 5
-7 สกลวรรธน์ ศรีจะทิ้ง S 12 Krabi Swimming Team 40.91 39.54 4
-8 Mark Grezev G 12 Phuket Country Home Swim Team 44.42 40.49 3
-9 ฐปกร ณ อยุธยา N 12 Water Sport of Phangnga 40.34 40.78 2
-10 คมจักร เทวกุล T 12 Psu Swimming Center 40.49 41.48 1
-11 นฤเบศร์ ศิลากุล S 12 Phuket Country Home Swim Team 43.75 41.77
-12 ปุญญพัฒน์ สังข์ผุด S 12 Phatthalung Swimming Club 49.64 42.54
-13 สกลวรรธน์ ทองศิริ T 12 Poka Swim 49.29 42.72
-14 ทนุธรรม ปะณะรักษ์ P 12 Water Sport of Phangnga 46.81 43.38
-15 Nikitа Shchennikov S 12 Phuket Country Home Swim Team 45.89 43.41
-16 วชิรวิทย์ แก้วประเสริฐ K 12 3J Swimming Club 49.87 44.38
-17 เฃตรัฐ รักประยูร R 12 Poka Swim 46.36 44.79
-18 ภัคพล แสนภักดี S 12 Water Sport of Phangnga 46.57 45.62
-19 ธนวิชญ์ เสียงสุวรรณ์ S 12 Piyapat 57.37 45.83
-20 พิชัยยุทธ ยุทธพิชัยนาวิน Y 12 Joy to Swim 49.25 46.98
-21 ChunLok Law L 12 Thanyapura Phuket 49.73 47.16
-22 ธนิน บุญคลัง B 12 Suratthani One Swim Team 1:00.30 47.85
-23 กฤตภาส ภวภูตานนท์ ณ มหาสาร - P 12 Teerasom Surat 54.11 48.30
-24 นัทธเดช เดชทิพรักษ์ D 12 Psu Swimming Center 52.77 48.33
-25 พลวริษฐ์ บุญเสริม B 12 Cat Swim 48.33 48.58
-26 ธนกร นุ่นพังยาง N 12 K.A.N Swimming Club Phuket 48.68 49.40
-27 หัสนัย บุญกองสี B 12 Hatyai Swimming Club NT 50.09
-28 ภัทรกร คงมั่น K 12 Marine Swimming Club NT 51.21
-29 จิรัฎฐ์ กาญจนเมธากุล K 12 Hatyai Swimming Club 57.43 52.88
-30 อัษศดิณย์ อินโตรม A 12 Piyapat NT 54.55
-31 ศุภกฤต ฮกฮั่ว H 12 Cat Swim 56.26 54.88
+6 สกลวรรธน์ ศรีจะทิ้ง S 12 Krabi Swimming Team 40.91 39.54 5
+7 Mark Grezev G 12 Phuket Country Home Swim Team 44.42 40.49 4
+8 ฐปกร ณ อยุธยา N 12 Water Sport of Phangnga 40.34 40.78 3
+9 คมจักร เทวกุล T 12 Psu Swimming Center 40.49 41.48 2
+10 นฤเบศร์ ศิลากุล S 12 Phuket Country Home Swim Team 43.75 41.77 1
+11 ปุญญพัฒน์ สังข์ผุด S 12 Phatthalung Swimming Club 49.64 42.54
+12 สกลวรรธน์ ทองศิริ T 12 Poka Swim 49.29 42.72
+13 ทนุธรรม ปะณะรักษ์ P 12 Water Sport of Phangnga 46.81 43.38
+14 Nikitа Shchennikov S 12 Phuket Country Home Swim Team 45.89 43.41
+15 วชิรวิทย์ แก้วประเสริฐ K 12 3J Swimming Club 49.87 44.38
+16 เฃตรัฐ รักประยูร R 12 Poka Swim 46.36 44.79
+17 ภัคพล แสนภักดี S 12 Water Sport of Phangnga 46.57 45.62
+18 ธนวิชญ์ เสียงสุวรรณ์ S 12 Piyapat 57.37 45.83
+19 พิชัยยุทธ ยุทธพิชัยนาวิน Y 12 Joy to Swim 49.25 46.98
+20 ChunLok Law L 12 Thanyapura Phuket 49.73 47.16
+21 ธนิน บุญคลัง B 12 Suratthani One Swim Team 1:00.30 47.85
+22 กฤตภาส ภวภูตานนท์ ณ มหาสาร - P 12 Teerasom Surat 54.11 48.30
+23 นัทธเดช เดชทิพรักษ์ D 12 Psu Swimming Center 52.77 48.33
+24 พลวริษฐ์ บุญเสริม B 12 Cat Swim 48.33 48.58
+25 ธนกร นุ่นพังยาง N 12 K.A.N Swimming Club Phuket 48.68 49.40
+26 หัสนัย บุญกองสี B 12 Hatyai Swimming Club NT 50.09
+27 ภัทรกร คงมั่น K 12 Marine Swimming Club NT 51.21
+28 จิรัฎฐ์ กาญจนเมธากุล K 12 Hatyai Swimming Club 57.43 52.88
+29 อัษศดิณย์ อินโตรม A 12 Piyapat NT 54.55
+30 ศุภกฤต ฮกฮั่ว H 12 Cat Swim 56.26 54.88
+--- ณัฐปภัสร์ วรากรวรพงศ์ W 12 Tasa 41.06 X39.53
 --- อเนชา มรรคาเขต M 12 Satun Municipality Swimming 56.55 DQ
 7.6 Executed a downward butter fly kick during stroke, prior to turn, or immediately prior
 --- ภวณฐ เตชะภัทรกุล T 12 Psu Swimming Center 53.40 NS
