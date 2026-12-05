@@ -4102,5 +4102,96 @@
 ],
 "live": true,
 "final": true
+},
+"103": {
+"ev": 103,
+"rec": null,
+"printed": "2026-12-05T10:34+07:00",
+"unparsed": [],
+"rows": [
+{
+"ht": 1,
+"ln": 2,
+"name": "แจ๊คซัน อธิป อาคเกอร์",
+"age": 9,
+"team": "อุ่นรัก สมุย",
+"en": "Jaxson Athip Asker",
+"code": "ORKS",
+"fin": "NS"
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "นภัสรพี ฉีดเสน",
+"age": 9,
+"team": "เบตงสวิม",
+"en": "Naphatraphi Cheedsen",
+"code": "BTS",
+"fin": "1:34.27",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G",
+"lvl": "ทอง"
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "ปฏิพัทธ์ บุญร่วม",
+"age": 9,
+"team": "Marine Swim",
+"en": "Phatiphat Boonruam",
+"code": "MRSC",
+"fin": "1:43.41",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S",
+"lvl": "เงิน"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "อิบนูอับบาส หวังใบ",
+"age": 9,
+"team": "ว่ายน้ำสตูล",
+"en": "Ibnuabbas Wangbai",
+"code": "STN",
+"fin": "1:51.88",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ชะวโรจน์ ชัยชิตาทร",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "CHAWAROJ CHAICHITATORN",
+"code": "SSC",
+"fin": "1:49.39",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B",
+"lvl": "ทองแดง"
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "ศศิน มิตรปวงชน",
+"age": 9,
+"team": "ครูภู",
+"en": "Sasin Mitpuangchon",
+"code": "PHU",
+"fin": "3:20.56",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+}
+],
+"live": true,
+"final": false
 }
 }
