@@ -22158,7 +22158,7 @@
 "at": "2026-12-05T16:29+07:00"
 },
 "147": {
-"final": false,
+"final": true,
 "det": true,
 "rows": [
 {
@@ -22171,9 +22171,8 @@
 "code": "WSP",
 "fin": "1:15.71",
 "hpl": 3,
-"pl": 3,
-"pts": 10,
-"pod": "B"
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 1,
@@ -22195,8 +22194,8 @@
 "code": "TRG",
 "fin": "1:17.23",
 "hpl": 4,
-"pl": 4,
-"pts": 7
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 1,
@@ -22219,12 +22218,11 @@
 "36.48"
 ]
 ],
-"agn": 6,
+"agn": 22,
 "fin": "1:10.66",
 "hpl": 1,
-"pl": 1,
-"pts": 25,
-"pod": "G"
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 1,
@@ -22236,9 +22234,8 @@
 "code": "TJSC",
 "fin": "1:12.37",
 "hpl": 2,
-"pl": 2,
-"pts": 15,
-"pod": "S"
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 1,
@@ -22250,8 +22247,8 @@
 "code": "PSC",
 "fin": "1:17.79",
 "hpl": 5,
-"pl": 5,
-"pts": 6
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 1,
@@ -22263,10 +22260,255 @@
 "code": "KJS",
 "fin": "1:33.47",
 "hpl": 6,
+"pl": 22,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 1,
+"name": "มาดี อินทสโร",
+"age": 14,
+"team": "ศวมอ",
+"en": "Madee Inthasaro",
+"code": "PSUSC",
+"fin": "1:12.11",
+"hpl": 9,
+"pl": 17,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "ปุญญพัฒน์ มงกุฎทอง",
+"age": 14,
+"team": "ศรีอรุโณทัย",
+"en": "Punyaphat Mongkudthong",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"33.22",
+"33.22"
+],
+[
+100,
+"1:06.37",
+"33.15"
+]
+],
+"agn": 22,
+"fin": "1:06.37",
+"hpl": 6,
+"pl": 13,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "กานต์ชภัสฐ์ อำนวย",
+"age": 14,
+"team": "อุ่นรัก สมุย",
+"en": "Kanchaphat Amnouy",
+"code": "ORKS",
+"fin": "1:04.84",
+"hpl": 3,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "ศรัณยพงศ์ ชัยสิทธิ์",
+"age": 14,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Saranyapong Chaisit",
+"code": "KRUO",
+"fin": "1:06.03",
+"hpl": 5,
+"pl": 12,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "อชิระพล สองเมือง",
+"age": 14,
+"team": "จอยทูสวิม",
+"en": "Achirapol Songmuang",
+"code": "JTS",
+"fin": "1:04.20",
+"hpl": 1,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "พิชัยภูษิต ชำนาญเวช",
+"age": 14,
+"team": "ติณสูลานนท์",
+"en": "Phichaiphusit Chamnanwet",
+"code": "TSSC",
+"fin": "1:04.38",
+"hpl": 2,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "ปฤษฎี รัตนโกศล",
+"age": 14,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Prissadee Rattanagoson",
+"code": "HSC",
+"fin": "1:04.86",
+"hpl": 4,
+"pl": 11,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 8,
+"name": "สุกฤษฏิ์ จำกำจร",
+"age": 14,
+"team": "ตะกั่วป่า",
+"en": "Sukrit Jumkumjorn",
+"code": "TKPS",
+"fin": "1:08.70",
+"hpl": 8,
+"pl": 15,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 9,
+"name": "วุฒิภัทร พูลภักดี",
+"age": 14,
+"team": "เบตงสวิม",
+"en": "Wuttipat Poonpakdee",
+"code": "BTS",
+"fin": "1:07.91",
+"hpl": 7,
+"pl": 14,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 1,
+"name": "เธียรประภัสร สันติกยาวกูล",
+"age": 14,
+"team": "KIS Barracudas",
+"en": "Tienprapat Santikayawakul",
+"code": "KIS",
+"fin": "1:03.29",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 3,
+"ln": 2,
+"name": "ณัฏฐศักดิ์ อังสิริกุล",
+"age": 14,
+"team": "KIS Barracudas",
+"en": "Nattasak Angsirikul",
+"code": "KIS",
+"fin": "NS"
+},
+{
+"ht": 3,
+"ln": 3,
+"name": "Pavel Khristenko",
+"age": 14,
+"team": "ธัญญปุระ",
+"en": "Pavel Khristenko",
+"code": "TPC",
+"fin": "59.94",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 3,
+"ln": 4,
+"name": "Denis Smirnov",
+"age": 14,
+"team": "ธัญญปุระ",
+"en": "Denis Smirnov",
+"code": "TPC",
+"fin": "1:00.98",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 3,
+"ln": 5,
+"name": "ปภังกร แก้วฤาชัย",
+"age": 14,
+"team": "ธัญญปุระ",
+"en": "paphangkorn kaewruechai",
+"code": "TPC",
+"fin": "58.06",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 3,
+"ln": 6,
+"name": "กันตพัฒน์ ทองสุวรรณ",
+"age": 14,
+"team": "เบญจมราชูทิศ",
+"en": "Kantapat Thongsuwan",
+"code": "BMS",
+"fin": "59.49",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 3,
+"ln": 7,
+"name": "เสฏฐวุฒิ ศรีจะทิ้ง",
+"age": 14,
+"team": "ว่ายน้ำกระบี",
+"en": "Sattawut Srijathing",
+"code": "KBST",
+"fin": "1:00.20",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 3,
+"ln": 8,
+"name": "ศรันภัทร โสภณพิเชฐ",
+"age": 14,
+"team": "แคท สวิม",
+"en": "Salanpat Soponpichest",
+"code": "CS",
+"fin": "NS"
+},
+{
+"ht": 3,
+"ln": 9,
+"name": "ภูวรา วุฒิวงศ์วัฒ",
+"age": 14,
+"team": "เบญจมราชูทิศ",
+"en": "Puwara Watthiwongwat",
+"code": "BMS",
+"fin": "1:01.98",
+"hpl": 6,
 "pl": 6,
 "pts": 5
 }
 ],
-"at": "2026-12-05T16:33+07:00"
+"at": "2026-12-05T16:38+07:00"
 }
 }
