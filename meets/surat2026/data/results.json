@@ -22294,5 +22294,120 @@
 ],
 "live": true,
 "final": true
+},
+"147": {
+"ev": 147,
+"rec": null,
+"printed": "2026-12-05T16:33+07:00",
+"unparsed": [],
+"rows": [
+{
+"ht": 1,
+"ln": 2,
+"name": "พชร พัฒนพิชัย",
+"age": 14,
+"team": "ทางน้ำพังงา",
+"en": "Patchara Pattanpichai",
+"code": "WSP",
+"fin": "1:15.71",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "เก้า วรประยูร",
+"age": 14,
+"team": "ราชภัฏสงขลา",
+"en": "Saw Naung Kao Worapayun",
+"code": "SKRU",
+"fin": "NS"
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "วิริทธิ์พล เพชรศรีช่วง",
+"age": 14,
+"team": "ทบ นครตรัง",
+"en": "Wirithphon Phetsreechoung",
+"code": "TRG",
+"fin": "1:17.23",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "ธนภัทร มีมะแม",
+"age": 14,
+"team": "ศรีอรุโณทัย",
+"en": "Thanaphat Meemamae",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"34.18",
+"34.18"
+],
+[
+100,
+"1:10.66",
+"36.48"
+]
+],
+"agn": 6,
+"fin": "1:10.66",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ณฐกฤต ศรีกาญจน์",
+"age": 14,
+"team": "3J Swim",
+"en": "Nathakrit srikarn",
+"code": "TJSC",
+"fin": "1:12.37",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "ฐปน ทักษิณธรรม",
+"age": 14,
+"team": "ว่ายน้ำพัทลุง",
+"en": "master Takstnthm",
+"code": "PSC",
+"fin": "1:17.79",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 1,
+"ln": 8,
+"name": "วิโรจน์ ส่งไชโย",
+"age": 14,
+"team": "เคเจสวิมมิ่ง",
+"en": "Wirot Songchaiyo",
+"code": "KJS",
+"fin": "1:33.47",
+"hpl": 6,
+"pl": 6,
+"pts": 5
+}
+],
+"live": true,
+"final": false
 }
 }
