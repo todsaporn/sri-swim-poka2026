@@ -1,7 +1,7 @@
 {
 "101": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -4102,7 +4102,7 @@
 },
 "103": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -4695,7 +4695,7 @@
 },
 "104": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -6086,7 +6086,7 @@
 },
 "107": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -6375,7 +6375,7 @@
 },
 "108": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -6982,7 +6982,7 @@
 },
 "111": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -7537,7 +7537,7 @@
 },
 "112": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
@@ -7971,7 +7971,7 @@
 },
 "113": {
 "final": true,
-"det": true,
+"det": false,
 "rows": [
 {
 "ht": 1,
