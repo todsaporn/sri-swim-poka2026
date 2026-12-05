@@ -23,9 +23,11 @@ TM = re.compile(r'^(?:\d{1,2}:)?\d{1,2}\.\d\d$')
 # startlist lookup: (event, heat, lane) -> entry
 SL = {}
 EVS = {}
+import subprocess
 for d in CFG['days']:
     js = d['pdf'][:-4] + '.json'
-    if not os.path.exists(js): continue
+    if not os.path.exists(js):   # startlist JSON is a build artefact (not in git): parse it here
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'parse_startlist.py'), d['pdf'], js], check=True)
     j = json.load(open(js))
     for k, v in j['events'].items(): EVS[int(k)] = v
     for e in j['entries']: SL[(e['ev'], e['heat'], e['lane'])] = e
@@ -135,7 +137,7 @@ json.dump(cache, open(CACHE, 'w'), ensure_ascii=False, indent=0)
 RJ = 'data/results.json'
 res = json.load(open(RJ)) if os.path.exists(RJ) else {}
 for k, v in cache.items():
-    if k in res and not res[k].get('live'): continue
+    if k in res and not res[k].get('live') and res[k].get('rows'): continue   # a parsed PDF wins
     res[k] = dict(ev=int(k), rec=None, printed=v.get('at'), unparsed=[], rows=v['rows'], live=True, final=v.get('final'))
 json.dump(res, open(RJ, 'w'), ensure_ascii=False, indent=0)
 print('live events cached:', len(cache), 'changed:', changed)
