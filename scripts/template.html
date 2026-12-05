@@ -587,12 +587,14 @@ function openCard(n){const a=A[n];if(!a)return openPick();const my=myCard()===n;
   const nx=a.races.find(r=>!r.res);let lastDay=null;
   const rows=a.races.map(r=>{let h='';if(dayList.length>1&&r.day!==lastDay){lastDay=r.day;h=`<tr class="dh"><td colspan="4">${dLabel(r.day)}</td></tr>`}
     const x=r.res,sub=x?(x.pl?(x.lv!=null?MED[x.lv]+' ':'')+`${esc(x.f)} · ที่ ${x.pl}/${x.nfin}`+(x.pb?' · PB':''):esc(x.f)):`${r.t} น. · เวลาส่ง ${esc(r.seed||'NT')}`;
-    return h+`<tr class="${x?'done':r===nx?'nx':''}" data-h="${r.ev}-${r.heat}"><td class="e">${r.ev}</td><td><div class="b ht">${r.heat}</div></td><td><div class="b ln">${r.lane}</div></td><td><div class="nm">${evFull(r.e)}<small>${r===nx?'▶ ถัดไป · ':''}${sub}</small></div></td></tr>`}).join('');
-  $('#sheet').innerHTML=`<button class="x" onclick="closeOv()">×</button><div class="rc" data-card="${esc(n)}"><div class="rc-h"><div class="m">${esc(DATA.meet.name||'')}</div><div class="n">${esc(a.name)}</div><div class="s">${G[a.g]} · ${a.age} ปี · ${a.races.length} รายการ</div></div>
+    return h+`<tr class="${x?'done':r===nx?'nx':''}" data-rh="${r.ev}-${r.heat}" style="cursor:pointer"><td class="e">${r.ev}</td><td><div class="b ht">${r.heat}</div></td><td><div class="b ln">${r.lane}</div></td><td><div class="nm">${evFull(r.e)}<small>${r===nx?'▶ ถัดไป · ':''}${sub}</small></div></td></tr>`}).join('');
+  $('#sheet').innerHTML=`<button class="x" onclick="closeOv()">×</button><div class="rc"><div class="rc-h"><div class="m">${esc(DATA.meet.name||'')}</div><div class="n">${esc(a.name)}</div><div class="s">${G[a.g]} · ${a.age} ปี · ${a.races.length} รายการ</div></div>
    <table><tr><th>Event</th><th>Ht</th><th>Ln</th><th></th></tr>${rows}</table></div>
    <div class="rc-f"><button class="sumlink" style="border:0;background:${my?'#eef1f6;color:#333':'#c8372d;color:#fff'}" id="rcMy">${my?'✓ บัตรของฉัน (กดยกเลิก)':'⭐ ตั้งเป็นบัตรของฉัน'}</button><button class="sumlink" style="border:0" id="rcPick">👥 ดูของคนอื่น</button><button class="sumlink" style="border:0" id="rcLink">🔗 คัดลอกลิงก์</button><button class="sumlink" style="border:0" id="rcAth">📋 รายละเอียด</button></div>
    <div style="font-size:12px;color:var(--mut);margin-top:8px">⭐ = กดปุ่ม 🎫 บนสุดแล้วเปิดบัตรนี้ทันที · แตะแถวเพื่อดูรายชื่อในฮีต</div>`;
   showOv();
+  $('#sheet').querySelectorAll('[data-rh]').forEach(tr=>tr.onclick=()=>{openHeat(tr.dataset.rh);   // heat sheet, with a way back to the card
+    $('#sheet').insertAdjacentHTML('afterbegin',`<button class="sumlink" style="border:0;margin-bottom:8px" id="rcBack">‹ กลับบัตรลงแข่ง</button>`);$('#rcBack').onclick=()=>openCard(n)});
   $('#rcMy').onclick=()=>{setMy(my?null:n);openCard(n)};$('#rcPick').onclick=openPick;$('#rcAth').onclick=()=>openAth(n);
   $('#rcLink').onclick=()=>{const u=location.origin+location.pathname+'?card='+encodeURIComponent(n);(navigator.share?navigator.share({title:'บัตรลงแข่ง '+n,url:u}):navigator.clipboard.writeText(u).then(()=>{$('#rcLink').textContent='✓ คัดลอกแล้ว'})).catch(()=>{})};
 }
