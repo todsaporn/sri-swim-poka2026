@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 10:18 AM 5/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:32 PM 5/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 Event 102 Girls 10 Year Olds 200 LC Meter IM
@@ -56,7 +56,7 @@ Name Age Team Seed Time Finals Time Points
 52.49 1:52.68 (1:00.19) 2:53.46 (1:00.78) 3:46.39 (52.93)
 26 พิชญ์สินี ขวัญทอง K 10 Phatthalung Swimming Club 3:53.87 3:49.05
 52.00 1:48.16 (56.16) 2:56.12 (1:07.96) 3:49.05 (52.93)
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 10:18 AM 5/12/2026 Page 2
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:32 PM 5/12/2026 Page 2
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 102 Girls 10 Year Olds 200 LC Meter IM)
@@ -113,7 +113,7 @@ Name Age Team Seed Time Finals Time Points
 43.78 1:35.87 (52.09) 2:37.60 (1:01.73) 3:21.64 (44.04)
 22 ณัฐณิชา ทองสอง T 11 Trang Municipality 3:35.50 3:21.69
 44.32 1:36.28 (51.96) 2:35.01 (58.73) 3:21.69 (46.68)
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 10:18 AM 5/12/2026 Page 3
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:32 PM 5/12/2026 Page 3
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 102 Girls 11 Year Olds 200 LC Meter IM)
@@ -170,7 +170,7 @@ Name Age Team Seed Time Finals Time Points
 37.33 1:27.52 (50.19) 2:24.20 (56.68) 3:07.62 (43.42)
 21 พราวพิชชา ดำใหม่ D 12 Phuket Country Home Swim Team 3:17.13 3:09.91
 42.09 1:31.92 (49.83) 2:14.94 (43.02) 3:09.91 (54.97)
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 10:18 AM 5/12/2026 Page 4
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:32 PM 5/12/2026 Page 4
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 102 Girls 12 Year Olds 200 LC Meter IM)
@@ -226,7 +226,7 @@ Name Age Team Seed Time Finals Time Points
 41.07 1:36.34 (55.27) 2:45.90 (1:09.56) 3:29.59 (43.69)
 14 พิชชา จันทวาโร C 13 Water Sport of Phangnga NT 3:43.68
 48.06 1:47.94 (59.88) 2:49.59 (1:01.65) 3:43.68 (54.09)
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 10:18 AM 5/12/2026 Page 5
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:32 PM 5/12/2026 Page 5
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 102 Girls 13 Year Olds 200 LC Meter IM)
@@ -253,16 +253,16 @@ Name Age Team Seed Time Finals Time Points
 39.80 1:28.39 (48.59) 2:17.68 (49.29) 2:58.67 (40.99)
 8 ชกาฟ้า อังโชติพันธุ์ A 14 Trang Municipality 3:03.53 2:59.23 3
 38.66 1:23.10 (44.44) 2:18.96 (55.86) 2:59.23 (40.27)
-9 ปานรดา พรหมอ่อน P 14 Tasa 3:08.27 2:59.34 2
-1:29.07 ( ) 2:19.39 (50.32) 2:59.34 (39.95)
-10 Pallisa White P 14 Thanyapura Phuket 3:25.55 3:00.22 1
+9 Pallisa White P 14 Thanyapura Phuket 3:25.55 3:00.22 2
 37.44 1:22.57 (45.13) 2:19.74 (57.17) 3:00.22 (40.48)
-11 Beatrice VanDerKlink V 14 Thanyapura Phuket 3:04.13 3:08.59
+10 Beatrice VanDerKlink V 14 Thanyapura Phuket 3:04.13 3:08.59 1
 37.82 1:28.26 (50.44) 2:23.42 (55.16) 3:08.59 (45.17)
-12 รุจิรา จิราธนัทโชติ C 14 Betong Swimming Club 3:33.93 3:50.17
+11 รุจิรา จิราธนัทโชติ C 14 Betong Swimming Club 3:33.93 3:50.17
 48.53 1:50.98 (1:02.45) 2:59.91 (1:08.93) 3:50.17 (50.26)
-13 พชรมณฑ์ โสภิกุล S 14 3J Swimming Club 3:33.65 3:55.86
+12 พชรมณฑ์ โสภิกุล S 14 3J Swimming Club 3:33.65 3:55.86
 45.54 2:58.71 ( ) 3:55.86 (57.15)
+--- ปานรดา พรหมอ่อน P 14 Tasa 3:08.27 X2:59.34
+1:29.07 ( ) 2:19.39 (50.32) 2:59.34 (39.95)
 --- บัณฑิตา ขวัญเมือง K 14 Teerasom Surat 3:12.63 NS
 Event 102 Girls 15 Year Olds 200 LC Meter IM
 RR4 Age: 2:27.10 # 5/8/2022 ณฐมน รัตนบุรี Tiger Swimming
@@ -283,7 +283,7 @@ Name Age Team Seed Time Finals Time Points
 35.74 1:28.89 (53.15) 2:16.10 (47.21) 2:57.04 (40.94)
 8 อัญญาฎา ศักดิ์เกิด S 15 Phuket Country Home Swim Team 2:58.14 2:57.10 3
 36.64 1:20.85 (44.21) 2:17.20 (56.35) 2:57.10 (39.90)
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 10:18 AM 5/12/2026 Page 6
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:32 PM 5/12/2026 Page 6
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 102 Girls 15 Year Olds 200 LC Meter IM)
