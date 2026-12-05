@@ -1,7 +1,12 @@
 {
-"at": "2026-12-05T16:06+07:00",
-"last": 143,
-"nxt": 144,
+"at": "2026-12-05T16:10+07:00",
+"cur": {
+"ev": 144,
+"done": 3,
+"n": 38,
+"heat": 1,
+"of": 5
+},
 "club": {
 "n": 40,
 "rk": 23,
@@ -22,21 +27,21 @@
 },
 {
 "rk": 3,
+"n": "KIS Barracudas",
+"c": "KIS",
+"p": 367
+},
+{
+"rk": 4,
 "n": "Joy to swim",
 "c": "JTS",
 "p": 358
 },
 {
-"rk": 4,
+"rk": 5,
 "n": "Phangnga Province Swim Club",
 "c": "PPSC",
 "p": 338
-},
-{
-"rk": 5,
-"n": "KIS Barracudas",
-"c": "KIS",
-"p": 312
 }
 ]
 }

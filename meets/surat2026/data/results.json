@@ -20863,5 +20863,57 @@
 ],
 "live": true,
 "final": true
+},
+"144": {
+"ev": 144,
+"rec": null,
+"printed": "2026-12-05T16:10+07:00",
+"unparsed": [],
+"rows": [
+{
+"ht": 1,
+"ln": 4,
+"name": "ณัฐวัตร จันมุณี",
+"age": 11,
+"team": "ครูภู",
+"en": "Nattavat Jummunee",
+"code": "PHU",
+"fin": "2:07.48",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "ณฐชนน พูพรหม",
+"age": 11,
+"team": "ครูภู",
+"en": "natachanon chooprom",
+"code": "PHU",
+"fin": "2:23.39",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "สรวิทย์ บุญรัตน์",
+"age": 11,
+"team": "ครูภู",
+"en": "sorrawit bunrat",
+"code": "PHU",
+"fin": "2:02.80",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+}
+],
+"live": true,
+"final": false
 }
 }
