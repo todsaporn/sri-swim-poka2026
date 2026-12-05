@@ -1,42 +1,47 @@
 {
-"at": "2026-12-05T15:30+07:00",
-"last": 139,
-"nxt": 140,
+"at": "2026-12-05T15:34+07:00",
+"cur": {
+"ev": 141,
+"done": 12,
+"n": 43,
+"heat": 2,
+"of": 6
+},
 "club": {
 "n": 40,
-"rk": 22,
+"rk": 23,
 "p": 41,
-"after": 139,
+"after": 140,
 "top": [
 {
 "rk": 1,
 "n": "Oonrak Koh Samui Swim Team",
 "c": "ORKS",
-"p": 645
+"p": 688
 },
 {
 "rk": 2,
 "n": "PSU Swimming Center",
 "c": "PSUSC",
-"p": 503
+"p": 580
 },
 {
 "rk": 3,
-"n": "Phangnga Province Swim Club",
-"c": "PPSC",
-"p": 317
+"n": "Joy to swim",
+"c": "JTS",
+"p": 348
 },
 {
 "rk": 4,
-"n": "Joy to swim",
-"c": "JTS",
-"p": 293
+"n": "Phangnga Province Swim Club",
+"c": "PPSC",
+"p": 323
 },
 {
 "rk": 5,
-"n": "KIS Barracudas",
-"c": "KIS",
-"p": 276
+"n": "Water sport of Phangnga",
+"c": "WSP",
+"p": 278
 }
 ]
 }

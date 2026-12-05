@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:10 PM 5/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 3:30 PM 5/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 Event 131 Girls 9 Year Olds 50 LC Meter Breaststroke
@@ -6,7 +6,7 @@ RR4 Age: 42.29 # 8/10/2005 จินดารัตน์ คุ้มปิย�
 Name Age Team Seed Time Finals Time Points
 1 เอมมาลิน ชินกรรม C 9 Water Sport of Phangnga 46.65 45.50 25
 2 ณภาภัช สองประสม S 9 Songkla Rajabhat University 53.01 47.44 15
-3 พิชญ์ฌาสิรี สิงห์โต S 9 Phangnga Province Swim Club 49.64 47.78 7
+3 พิชญ์ฌาสิรี สิงห์โต S 9 Phangnga Province Swim Club 49.64 47.78 10
 4 อัญญา อัยราชธรารักษ์ A 9 Cat Swim 50.63 47.84 7
 5 ณัฐิดา ศรีเมือง S 9 Kuo O Suratthani 50.20 48.69 6
 6 มาตา หงษ์แก้ว H 9 Phuket Swimming Club 49.34 48.77 5
@@ -43,7 +43,7 @@ Name Age Team Seed Time Finals Time Points
 37 วรัญญาภา น้ำเพชร N 9 3J Swimming Club 1:48.00 1:29.65
 38 ชัญญา เจี่ยกุญชร C 9 Sriarunothai Swimming Club NT 1:36.26
 --- ปัณฑ์ชนิตค์ษา ศุภผล S 9 Tasa 47.32 X43.75
---- ภคอร สมาธิ S 9 Tasa 51.91 X47.78 7
+--- ภคอร สมาธิ S 9 Tasa 51.91 X47.78
 --- สุภิญญา บุญสีลาภ B 9 Songkla Rajabhat University NT DQ
 7.3 Arm movements not simultaneous
 --- รินรดา ภูธรภักดี P 9 Benjamarachutit Swim Team NT NS
