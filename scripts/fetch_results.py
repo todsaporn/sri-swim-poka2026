@@ -21,8 +21,11 @@ else:
     now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7))).strftime('%Y-%m-%dT%H:%M')
     # the meet often runs ahead of the printed program: also probe the next events after the latest result we have
     have = [int(k) for k in meta]
-    ahead = max(have or [0]) + 12
-    events = [int(k) for k, t in watch.items() if not t or t <= now or int(k) <= ahead]
+    ks = sorted(int(k) for k in watch)
+    top = max([h for h in have if h in ks] or [0])
+    pos = ks.index(top) + 1 if top else 0
+    ahead = set(ks[pos:pos + 12])            # next 12 events in program order (event numbers jump per day: 101.., 201.., 301..)
+    events = [int(k) for k, t in watch.items() if not t or t <= now or int(k) in ahead]
 print('checking events:', events)
 UA = {'User-Agent': 'Mozilla/5.0 (sri-swim results bot)'}
 
