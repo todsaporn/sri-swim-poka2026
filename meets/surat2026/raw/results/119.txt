@@ -1,67 +1,67 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 1:28 PM 5/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 2:38 PM 5/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 Event 119 Boys 7 & Under 50 LC Meter Breaststroke
 RR4 Age: 46.43 # 17/2/2013 สุรสิทธิ์ ทองแดง ภูเก็ตคันทรีโฮม
 Name Age Team Seed Time Finals Time Points
-1 วรพล ชอบผล C 7 Tasa 55.22 55.08 25
-2 กวินณภัทร์ เกิดแก้ว K 7 Phuket Swimming Club 59.24 55.54 15
-3 พุทธิพงศ์ นุกูลวุฒิโอภาส N 6 Phangnga Province Swim Club 1:01.51 56.45 10
-4 อิทธิพัทธ์ ยอดสุรางค์ Y 7 Piyapat 59.03 58.11 7
-5 นันทพิพัฒน์ สูกี้ S 7 JU Sprint 1:00.45 58.31 6
-6 นราวิชญ์ จรรยาเลิศ J 7 Sriarunothai Swimming Club 1:09.01 58.41 5
-7 บาซิล เกษตรกาลาม์ K 7 JU Sprint NT 59.10 4
-8 ปรานต์ปรินทร์ พิมโต P 7 Satun Municipality Swimming 1:10.05 1:00.04 3
-9 ธนากร พันเนตร P 7 Phuket Swimming Club 1:05.30 1:00.21 2
-10 พิชญะ จันทวาโร C 7 Water Sport of Phangnga 1:19.77 1:04.13 1
-11 ภวินท์ บุญเสก B 7 K.A.N Swimming Club Phuket NT 1:04.16
-12 ภูริช จิตราภิรมย์ J 7 Chaiya Swimming Club 1:06.95 1:04.39
-13 เฌอลัล สุขแก่น S 7 Hatyai Swimming Club 1:19.37 1:05.58
-14 คมกฤษณ์ ยงหนู Y 6 Phatthalung Swimming Club 1:24.50 1:06.29
-15 กันชพล ชีวมงคลกานต์ C 7 Phatthalung Swimming Club 1:11.20 1:06.40
-16 ณัฎฐ์โภคิน ชัยชิตาทร C 7 Sriarunothai Swimming Club NT 1:06.47
-17 บุญญวรรษ เทพทอง T 6 Charam Samui Sport Club 1:18.93 1:06.88
-18 พร้อมพร เศวตะดุล S 7 Ranong Police Swimming Club NT 1:08.44
-19 สิทธินันท์ น้ำเพชร N 7 3J Swimming Club NT 1:09.84
-20 ภูวณัฏฐ์ สทิสินทร์ S 7 Pattani Swimming NT 1:10.79
-21 พลาณุพันธ์ จันทร์อิน J 7 NongnuchTeewang Swimming Cl NT 1:11.95
-22 ธาคิณ อิทธาภิชัย I 6 Suratthani One Swim Team NT 1:13.73
-23 ธนัท แซ่อ่อง S 6 Ranong Police Swimming Club NT 1:15.04
-24 มาตฤน ปรีชาประภากุล P 7 Kuo Toon Koh Samui NT 1:15.68
-25 พีรพลพันธ์ จันทร์อิน J 7 NongnuchTeewang Swimming Cl NT 1:19.15
-26 ณภัทร หลานหลงส้า L 6 Kuo Toon Koh Samui NT 1:19.55
-27 ธาม จิตต์อักษร C 7 Phatthalung Swimming Club NT 1:20.42
-28 คาร์ลิส สถาปนานันท์ S 6 Sriarunothai Swimming Club NT 1:21.23
-29 นฤบดินทร์ อินโตรม I 7 Piyapat NT 1:21.50
-30 กฤศ คูรัตนศิริ K 6 Phatthalung Swimming Club NT 1:31.67
-31 กวินณภัทร ฉีดเสน C 7 Betong Swimming Club NT 1:32.39
-32 ศักดิ์วุฒิ ธรรมเพชร T 6 Phatthalung Swimming Club NT 1:39.80
-33 ปัณณพัชญ์ ทศทิศโยธิน T 6 Marine Swimming Club NT 1:41.55
-34 ภูพาน หาญนุรักษ์ H 7 Chaiya Swimming Club NT 1:41.79
-35 ชยางกูร บุตรมิตร C 6 Krabi Swimming Team NT 1:44.43
---- กยกร ชัยมูล C 6 Phatthalung Swimming Club NT DQ
-7.4 Hands brought back beyond the hip line during stroke
---- ภูริช ทรัพย์กุล S 6 Phatthalung Swimming Club NT DQ
-7.3 Stroke cycle not 1 arm stroke to 1 leg kick in that order
+1 กวินณภัทร์ เกิดแก้ว K 7 Phuket Swimming Club 59.24 55.54 25
+2 พุทธิพงศ์ นุกูลวุฒิโอภาส N 6 Phangnga Province Swim Club 1:01.51 56.45 15
+3 อิทธิพัทธ์ ยอดสุรางค์ Y 7 Piyapat 59.03 58.11 10
+4 นันทพิพัฒน์ สูกี้ S 7 JU Sprint 1:00.45 58.31 7
+5 นราวิชญ์ จรรยาเลิศ J 7 Sriarunothai Swimming Club 1:09.01 58.41 6
+6 บาซิล เกษตรกาลาม์ K 7 JU Sprint NT 59.10 5
+7 ปรานต์ปรินทร์ พิมโต P 7 Satun Municipality Swimming 1:10.05 1:00.04 4
+8 ธนากร พันเนตร P 7 Phuket Swimming Club 1:05.30 1:00.21 3
+9 พิชญะ จันทวาโร C 7 Water Sport of Phangnga 1:19.77 1:04.13 2
+10 ภวินท์ บุญเสก B 7 K.A.N Swimming Club Phuket NT 1:04.16 1
+11 ภูริช จิตราภิรมย์ J 7 Chaiya Swimming Club 1:06.95 1:04.39
+12 เฌอลัล สุขแก่น S 7 Hatyai Swimming Club 1:19.37 1:05.58
+13 คมกฤษณ์ ยงหนู Y 6 Phatthalung Swimming Club 1:24.50 1:06.29
+14 กันชพล ชีวมงคลกานต์ C 7 Phatthalung Swimming Club 1:11.20 1:06.40
+15 ณัฎฐ์โภคิน ชัยชิตาทร C 7 Sriarunothai Swimming Club NT 1:06.47
+16 บุญญวรรษ เทพทอง T 6 Charam Samui Sport Club 1:18.93 1:06.88
+17 พร้อมพร เศวตะดุล S 7 Ranong Police Swimming Club NT 1:08.44
+18 สิทธินันท์ น้ำเพชร N 7 3J Swimming Club NT 1:09.84
+19 ภูวณัฏฐ์ สทิสินทร์ S 7 Pattani Swimming NT 1:10.79
+20 พลาณุพันธ์ จันทร์อิน J 7 NongnuchTeewang Swimming Cl NT 1:11.95
+21 ธาคิณ อิทธาภิชัย I 6 Suratthani One Swim Team NT 1:13.73
+22 ธนัท แซ่อ่อง S 6 Ranong Police Swimming Club NT 1:15.04
+23 มาตฤน ปรีชาประภากุล P 7 Kuo Toon Koh Samui NT 1:15.68
+24 พีรพลพันธ์ จันทร์อิน J 7 NongnuchTeewang Swimming Cl NT 1:19.15
+25 ณภัทร หลานหลงส้า L 6 Kuo Toon Koh Samui NT 1:19.55
+26 ธาม จิตต์อักษร C 7 Phatthalung Swimming Club NT 1:20.42
+27 คาร์ลิส สถาปนานันท์ S 6 Sriarunothai Swimming Club NT 1:21.23
+28 นฤบดินทร์ อินโตรม I 7 Piyapat NT 1:21.50
+29 กฤศ คูรัตนศิริ K 6 Phatthalung Swimming Club NT 1:31.67
+30 กวินณภัทร ฉีดเสน C 7 Betong Swimming Club NT 1:32.39
+31 ศักดิ์วุฒิ ธรรมเพชร T 6 Phatthalung Swimming Club NT 1:39.80
+32 ปัณณพัชญ์ ทศทิศโยธิน T 6 Marine Swimming Club NT 1:41.55
+33 ภูพาน หาญนุรักษ์ H 7 Chaiya Swimming Club NT 1:41.79
+34 ชยางกูร บุตรมิตร C 6 Krabi Swimming Team NT 1:44.43
+--- วรพล ชอบผล C 7 Tasa 55.22 X55.08
+--- ปรัญชัย บัวเลิศ B 7 Psu Swimming Center NT DQ
+7.6 Executed a downward butter fly kick during stroke, prior to turn, or immediately prior
 --- พลภัทร สังข์กรด S 6 Piyapat NT DQ
 4.4 Initiating a start before the signal
---- ดวงจันทร์ . 6 Charam Samui Sport Club NT DQ
-7.6 Executed a downward butter fly kick during stroke, prior to turn, or immediately prior
+--- กยกร ชัยมูล C 6 Phatthalung Swimming Club NT DQ
+7.4 Hands brought back beyond the hip line during stroke
 --- เพชรรพี ไกรนุกูล K 6 Benjamarachutit Swim Team NT DQ
 7.5 Leg movements not simultaneous
---- ธรรมสรณ์ ธรรมสุวรรณ์ T 7 Piyapat NT DQ
-7.4 Hands brought back beyond the hip line during stroke
---- พฤทธิ์ เชี่ยวพานิชย์ C 5 Kuo O Suratthani NT DQ
-7.1 More than one downward butter fly kick prior to first breaststroke kick after the start
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 1:28 PM 5/12/2026 Page 2
+--- ดวงจันทร์ . 6 Charam Samui Sport Club NT DQ
+7.6 Executed a downward butter fly kick during stroke, prior to turn, or immediately prior
+--- ภูริช ทรัพย์กุล S 6 Phatthalung Swimming Club NT DQ
+7.3 Stroke cycle not 1 arm stroke to 1 leg kick in that order
+--- ชัยภัส โชติวัฒนกุล C 5 Betong Swimming Club NT DQ
+7.6 Feet not turned out during propulsive part of the kick
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 2:38 PM 5/12/2026 Page 2
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 119 Boys 7 & Under 50 LC Meter Breaststroke)
 Name Age Team Seed Time Finals Time Points
---- ปรัญชัย บัวเลิศ B 7 Psu Swimming Center NT DQ
-7.6 Executed a downward butter fly kick during stroke, prior to turn, or immediately prior
---- ชัยภัส โชติวัฒนกุล C 5 Betong Swimming Club NT DQ
-7.6 Feet not turned out during propulsive part of the kick
---- ซามุดดีน กิจบรรทัด K 6 Benjamarachutit Swim Team NT NS
+--- พฤทธิ์ เชี่ยวพานิชย์ C 5 Kuo O Suratthani NT DQ
+7.1 More than one downward butter fly kick prior to first breaststroke kick after the start
+--- ธรรมสรณ์ ธรรมสุวรรณ์ T 7 Piyapat NT DQ
+7.4 Hands brought back beyond the hip line during stroke
 --- รัฐธีร์ นิรันดร์สิทธินาท N 5 Benjamarachutit Swim Team NT NS
+--- ซามุดดีน กิจบรรทัด K 6 Benjamarachutit Swim Team NT NS
 --- ภูมิรพี สนิทใจ S 5 P.E.Swimming Team NT NS
