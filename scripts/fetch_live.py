@@ -68,6 +68,37 @@ def parse_heats(text, ev):
     done = [h for h, s in hstat.items() if s == 'มีผลแล้ว']
     return [r for r in rows if r['ht'] in done], (len(done) == nheats and nheats > 0)
 
+def parse_detail(text, codes):
+    """'ผลการแข่งขัน' tab: per age-group section, one block per swimmer
+    ([rank] name [PB] time|— "CODE · age" เวลาส่ง … [gap] [Drop/Add] [กติกา …] Split [table]).
+    Returns {(en, code): {grp, pb, sp, why, agn}} for our club codes; agn = finishers in that age group."""
+    L = [l.strip() for l in text.split('\n') if l.strip()]
+    CL = re.compile(r'^(\S+) · (\d+)$')
+    idx = [k for k in range(2, len(L)) if CL.match(L[k])]
+    grp_at, grp, gi = {}, None, 0
+    for k in range(len(L)):
+        if L[k].startswith('รุ่นอายุ '): grp = L[k][9:]
+        grp_at[k] = grp
+    gn, out = {}, {}
+    for n, k in enumerate(idx):
+        g = grp_at[k]
+        t = TM.match(L[k - 1]) is not None
+        if t: gn[g] = gn.get(g, 0) + 1
+        code = CL.match(L[k])[1]
+        if code not in codes: continue
+        j = k - 1 if (t or L[k - 1] == '—') else k
+        pb = L[j - 1] == 'PB'
+        name = L[j - 2] if pb else L[j - 1]
+        end = idx[n + 1] if n + 1 < len(idx) else len(L)
+        d = dict(grp=g, pb=pb, sp=[])
+        for x in L[k + 1:end]:
+            if x.startswith('กติกา '): d['why'] = x
+            sm = re.match(r'^(\d+) ม\.\s+(\S+)\s+(\S+)$', x)
+            if sm: d['sp'].append([int(sm[1]), sm[2], sm[3]])
+        out[(name, code)] = d
+    for d in out.values(): d['agn'] = gn.get(d['grp'])
+    return out
+
 def to_rows(ev, live):
     e = EVS.get(ev, {})
     age_n = int((re.search(r'\d+', e.get('age', '')) or ['0'])[0])
@@ -85,6 +116,8 @@ def to_rows(ev, live):
         name = s['name'] if s and s.get('name') else r['en']
         team = s['team'] if s else r['code']
         row = dict(ht=r['ht'], ln=r['ln'], name=name, age=r['age'], team=team, en=r['en'], code=r['code'])
+        for f in ('pb', 'sp', 'agn'):
+            if r.get(f): row[f] = r[f]
         if r['t'] is not None:
             rk = r.get('rank')
             row.update(fin=r['res'], hpl=r.get('hpl'))
@@ -97,11 +130,14 @@ def to_rows(ev, live):
         else:
             row['fin'] = {'SCR': 'NS', 'DNS': 'NS'}.get(r['res'], r['res'])
             if r.get('why'): row['reason'] = r['why']
+            if r.get('why2'): row['reason'] = r['why2']
         out.append(row)
     return out
 
 from playwright.sync_api import sync_playwright
 ours = {e['ev'] for e in SL.values() if e.get('team') in CFG['team_names']}
+CODES = set(CFG.get('team_codes', []))
+STATUS = 'data/live_status.json'
 first = min(EVS) if EVS else 101
 changed = []
 with sync_playwright() as p:
@@ -110,11 +146,12 @@ with sync_playwright() as p:
     pg.goto(f'{LIVE}?event={first}&round=timed', wait_until='domcontentloaded', timeout=45000)
     pg.get_by_text(f'#{first}').first.wait_for(timeout=30000)
     side = pg.locator('main').inner_text()
+    prog = {int(m[1]): (int(m[2]), int(m[3])) for m in re.finditer(r'\n(\d{3})\n[^\n]+\n[^\n]*?(\d+)/(\d+)[^\n]*\n', '\n' + side)}
     status = {int(m[1]): m[2] for m in re.finditer(r'\n(\d{3})\n[^\n]+\n[^\n]*\n(มีผลแล้ว|กำลังแข่ง|ยังไม่แข่ง)', '\n' + side)}
     print('status:', {k: v for k, v in sorted(status.items()) if v != 'ยังไม่แข่ง'})
     todo = [ev for ev, st in sorted(status.items())
             if ev in EVS and 'relay' not in EVS[ev].get('stroke', '').lower() and
-            ((st == 'มีผลแล้ว' and not cache.get(str(ev), {}).get('final')) or (st == 'กำลังแข่ง' and ev in ours))]
+            ((st == 'มีผลแล้ว' and not (cache.get(str(ev), {}).get('final') and (ev not in ours or cache[str(ev)].get('det')))) or (st == 'กำลังแข่ง' and ev in ours))]
     t0 = datetime.datetime.now()
     for ev in todo:
         if (datetime.datetime.now() - t0).seconds > 240: print('time budget reached'); break
@@ -125,11 +162,47 @@ with sync_playwright() as p:
             pg.get_by_text(re.compile(r'^ฮีต 1 จาก')).first.wait_for(timeout=15000)
             live, final = parse_heats(pg.locator('main').inner_text(), ev)
             if live is None: print(ev, 'not parsed'); continue
-            cache[str(ev)] = dict(final=final and status.get(ev) == 'มีผลแล้ว', rows=to_rows(ev, live),
+            det = False
+            if ev in ours and CODES:
+                try:   # results tab: PB, splits, age-group size, Thai DQ reason
+                    pg.get_by_text('ผลการแข่งขัน', exact=True).first.click()
+                    pg.get_by_text(re.compile(r'^รุ่นอายุ ')).first.wait_for(timeout=15000)
+                    for li in pg.locator('main li').filter(has_text=re.compile(r'(^|\n)(' + '|'.join(CODES) + r') · \d+')).all():
+                        sb = li.get_by_text('Split', exact=True)
+                        if sb.count(): sb.first.click()
+                    pg.wait_for_timeout(600)
+                    dt = parse_detail(pg.locator('main').inner_text(), CODES)
+                    for r in live:
+                        x = dt.get((r['en'], r['code']))
+                        if x:
+                            r.update(pb=x['pb'], sp=x['sp'], agn=x.get('agn'))
+                            if x.get('why'): r['why2'] = x['why']
+                    det = bool(dt)
+                except Exception as e:
+                    print(ev, 'detail error', e.__class__.__name__, str(e)[:100])
+            cache[str(ev)] = dict(final=final and status.get(ev) == 'มีผลแล้ว', det=det, rows=to_rows(ev, live),
                                   at=datetime.datetime.now(BKK).isoformat(timespec='minutes'))
             changed.append(ev); print(ev, 'rows', len(live), 'final' if cache[str(ev)]['final'] else 'partial')
         except Exception as e:
             print(ev, 'error', e.__class__.__name__, str(e)[:120])
+    st = dict(at=datetime.datetime.now(BKK).isoformat(timespec='minutes'))
+    cur = [ev for ev, x in sorted(status.items()) if x == 'กำลังแข่ง']
+    if cur: st['cur'] = dict(ev=cur[0], done=prog.get(cur[0], (0, 0))[0], of=prog.get(cur[0], (0, 0))[1])
+    elif status:
+        nx = [ev for ev, x in sorted(status.items()) if x == 'ยังไม่แข่ง']
+        st['last'] = max([ev for ev, x in status.items() if x == 'มีผลแล้ว'] or [0]); st['nxt'] = nx[0] if nx else None
+    try:   # official club standing (Meet Manager points)
+        pg.get_by_text('คะแนนสโมสร', exact=True).first.click()
+        pg.get_by_text(re.compile(r'^คะแนนหลังรายการที่')).first.wait_for(timeout=15000)
+        t = pg.locator('main').inner_text()
+        cl = re.findall(r'\n(\d+)\n([^\n]+)\n(\S+)\n(\d+)\nPoints', '\n' + t)
+        me = next((c for c in cl if c[2] in CODES), None)
+        af = re.search(r'คะแนนหลังรายการที่ (\d+)', t)
+        if cl: st['club'] = dict(n=len(cl), rk=int(me[0]) if me else None, p=int(me[3]) if me else 0, after=int(af[1]) if af else None,
+                                 top=[dict(rk=int(c[0]), n=c[1], c=c[2], p=int(c[3])) for c in cl[:5]])
+    except Exception as e:
+        print('club error', e.__class__.__name__, str(e)[:100])
+    json.dump(st, open(STATUS, 'w'), ensure_ascii=False, indent=0); print('status', st.get('cur') or st.get('last'), st.get('club', {}).get('rk'))
     b.close()
 json.dump(cache, open(CACHE, 'w'), ensure_ascii=False, indent=0)
 

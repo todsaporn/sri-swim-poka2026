@@ -265,6 +265,14 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .res .ft{font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
 .res .dl{font-size:11px;font-weight:600}
 .up{color:#0f8a4b}.dn{color:#b4462b}
+.livebar{display:flex;flex-direction:column;gap:4px;margin:0 0 8px;padding:8px 10px;border-radius:10px;background:#fff4f4;border:1px solid #f6caca;font-size:13.5px}
+.livebar .ld{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e02424;margin-right:6px;animation:lb 1.2s infinite}
+@keyframes lb{50%{opacity:.25}}
+.livebar .cl{color:#3546b5}
+.pbb{display:inline-block;font-size:11px;font-weight:700;color:#fff;background:linear-gradient(90deg,#f97316,#e11d48);border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:middle}
+.spt{margin-top:6px;border-collapse:collapse;font-size:12.5px;font-variant-numeric:tabular-nums}
+.spt td,.spt th{padding:2px 10px 2px 0;text-align:right;font-weight:500}.spt th{color:var(--mut);font-weight:500}.spt td:first-child,.spt th:first-child{text-align:left}
+.spt .fast{color:#0a7d3b;font-weight:700}
 .res.dq .pl{color:#c0262d;font-size:16px}
 .medal{font-size:18px;line-height:1}
 .rbox{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px}
@@ -316,6 +324,7 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 
 <section class="wrap next"><div class="nextcard">
   <div class="nexthead"><h3 id="nexttitle">รายการถัดไป</h3><span class="pill" id="clock"></span></div>
+  <div class="livebar hidden" id="livebar"></div>
   <div class="drift hidden" id="nextdrift" style="margin:0 0 8px"></div>
   <div class="nextrow" id="nextrow"></div>
 </div></section>
@@ -420,7 +429,7 @@ const seedTag=r=>r.seed==='NT'?`<span class="seedtag">NT</span>`:`<span class="s
 function resBadge(r){const x=r.res;if(!x)return '';
   if(!x.pl){return `<div class="res dq"><div class="pl">${esc(x.f||'DQ')}</div><div class="ft" style="color:var(--mut)">ไม่ได้อันดับ</div></div>`}
   const d=x.d!=null?`<div class="dl ${x.d<0?'up':'dn'}">${x.d<0?'▲ เร็วขึ้น '+(-x.d).toFixed(2):'▼ '+x.d.toFixed(2)}</div>`:(r.seed==='NT'?'<div class="dl" style="color:var(--mut)">เวลาแรก</div>':'');
-  return `<div class="res">${x.nr?'<div><span class="nrb">🔥 NR</span></div>':''}${x.lv!=null?`<div class="medal" style="font-size:24px">${MED[x.lv]}</div>`:''}<div class="pl p${x.pl}" style="font-size:${x.lv!=null?'14px':'20px'}">ที่ ${x.pl}<small style="font-size:11px;color:var(--mut)">/${x.nfin}</small></div><div class="ft">${esc(x.f)}</div>${d}${x.pts?`<div class="dl" style="color:#3546b5">+${x.pts} คะแนน</div>`:''}</div>`}
+  return `<div class="res">${x.nr?'<div><span class="nrb">🔥 NR</span></div>':''}${x.lv!=null?`<div class="medal" style="font-size:24px">${MED[x.lv]}</div>`:''}<div class="pl p${x.pl}" style="font-size:${x.lv!=null?'14px':'20px'}">ที่ ${x.pl}<small style="font-size:11px;color:var(--mut)">/${x.nfin}</small></div><div class="ft">${esc(x.f)}${PB(x)}</div>${d}${x.pts?`<div class="dl" style="color:#3546b5">+${x.pts} คะแนน</div>`:''}</div>`}
 // a race is done if it has a result, if a later event of the same day already has results (meet runs ahead of program),
 // or if its program time is well past
 const lastResEv=DATA.lastres||{};
@@ -540,7 +549,7 @@ function openAth(n){const a=A[n];if(!a)return;
   ${(rs=>rs.length?`<div class="relmine"><b>🤝 ผลัด</b>${rs.map(r=>{const i=r.res.sw.indexOf(a.name),med=/ผสม/.test(r.e.stroke),L=['กรรเชียง','กบ','ผีเสื้อ','ฟรีสไตล์'];return `<div>D${r.day} ${r.e.stroke} ${r.e.age} · คนที่ ${i+1} (${med?L[i]:'ฟรีสไตล์'}) · ${r.res.pl?(r.res.lv!=null?MED[r.res.lv]+' ':'')+'อันดับ '+r.res.pl+'/'+r.res.nfin+' · '+esc(r.res.f):'<span style="color:#c0262d">DQ'+(r.res.whyth&&r.res.whyth.includes(a.name)?' (คนที่ถูกขานฟาวล์)':'')+'</span>'}</div>`}).join('')}</div>`:'')(rel.filter(r=>r.res&&r.res.sw&&r.res.sw.includes(a.name)))}
   <div class="tl">${a.races.map((r,i)=>`${i&&r.gap!=null&&a.races[i-1].day===r.day?`<div class="gap ${r.gap<TIGHT?'warn':''}">↓ พัก ${dur(r.gap)}</div>`:''}<div class="it"><button data-h="${r.ev}-${r.heat}">
    ${i===0||a.races[i-1].day!==r.day?(dayList.length>1?`<div style="font-size:12px;font-weight:700;color:var(--mut);margin-bottom:2px">${dLabel(r.day)}</div>`:''):''}<div style="display:flex;justify-content:space-between;gap:8px"><b class="disp" style="color:var(--pri)">${r.t} น.</b><span style="font-size:13px;color:var(--mut)">ฮีต ${r.heat}/${r.e.heats} · <b style="color:var(--ink)">ลู่ ${r.lane}</b></span></div>
-   <div style="font-weight:600">${evLabel(r.e)}</div><div style="font-size:13px;color:var(--mut)">Event ${r.ev} ${pdfBtn(r.ev)} · ${seedTag(r)} · ${r.e.n} คนในรุ่น</div>${r.e.rec?`<div style="font-size:12px;color:#8a6300;margin-top:2px">${r.e.rec.new?'🔥 สถิติใหม่':'🏁 สถิติ'} ${esc(r.e.rec.t)} · ${esc(r.e.rec.n)}</div>`:''}${r.res?`<div style="margin-top:6px;display:flex;gap:2px 10px;flex-wrap:wrap;align-items:center;font-weight:600">${r.res.pl?(r.res.lv!=null?'<span class=medal>'+MED[r.res.lv]+'</span> ':'')+'อันดับ '+r.res.pl+'/'+r.res.nfin+(r.res.pts?' · +'+r.res.pts+' คะแนน':''):'<span style=color:#c0262d>'+esc(r.res.f)+'</span>'} · ${esc(r.res.f)} ${r.res.nr?' <span class="nrb">NR</span>':''}${recGap(r)}${r.res.d!=null?`<span class="${r.res.d<0?'up':'dn'}" style="font-size:12.5px">${r.res.d<0?'เร็วขึ้น '+(-r.res.d).toFixed(2)+' วิ':'ช้าลง '+r.res.d.toFixed(2)+' วิ'}</span>`:''}</div>${r.res.why?`<div class="why">${esc(r.res.why)}</div>`:''}`:''}</button></div>`).join('')}</div>
+   <div style="font-weight:600">${evLabel(r.e)}</div><div style="font-size:13px;color:var(--mut)">Event ${r.ev} ${pdfBtn(r.ev)} · ${seedTag(r)} · ${r.e.n} คนในรุ่น</div>${r.e.rec?`<div style="font-size:12px;color:#8a6300;margin-top:2px">${r.e.rec.new?'🔥 สถิติใหม่':'🏁 สถิติ'} ${esc(r.e.rec.t)} · ${esc(r.e.rec.n)}</div>`:''}${r.res?`<div style="margin-top:6px;display:flex;gap:2px 10px;flex-wrap:wrap;align-items:center;font-weight:600">${r.res.pl?(r.res.lv!=null?'<span class=medal>'+MED[r.res.lv]+'</span> ':'')+'อันดับ '+r.res.pl+'/'+r.res.nfin+(r.res.pts?' · +'+r.res.pts+' คะแนน':''):'<span style=color:#c0262d>'+esc(r.res.f)+'</span>'} · ${esc(r.res.f)}${PB(r.res)} ${r.res.nr?' <span class="nrb">NR</span>':''}${recGap(r)}${r.res.d!=null?`<span class="${r.res.d<0?'up':'dn'}" style="font-size:12.5px">${r.res.d<0?'เร็วขึ้น '+(-r.res.d).toFixed(2)+' วิ':'ช้าลง '+r.res.d.toFixed(2)+' วิ'}</span>`:''}</div>${spHTML(r.res)}${r.res.why?`<div class="why">${esc(r.res.why)}</div>`:''}`:''}</button></div>`).join('')}</div>
   <div style="font-size:12px;color:var(--mut);margin-top:6px">แตะรายการเพื่อดูคู่แข่งในฮีต</div>`;showOv()}
 const showOv=()=>{const o=$('#ov');o.classList.add('show');document.body.style.overflow='hidden';$('#sheet').scrollTop=0;
   // iOS Safari sometimes leaves part of the sheet unpainted: force a reflow/repaint on the next frames
@@ -557,6 +566,21 @@ document.addEventListener('click',e=>{const pd=e.target.closest('[data-pdf]');if
   if(e.target.closest('#pastbtn')){S.showPast=!S.showPast;render();return}const st=e.target.closest('[data-star]');if(st){e.stopPropagation();const n=st.dataset.star;favs.has(n)?favs.delete(n):favs.add(n);saveFav();render();renderMedals();return}
   const h=e.target.closest('[data-h]');if(h){openHeat(h.dataset.h);return}
   const a=e.target.closest('[data-a]');if(a&&!e.target.closest('.sheet'))openAth(a.dataset.a)});
+// live status (from the organiser's live-results page)
+const PB=x=>x&&x.pb?'<span class="pbb">PB</span>':'';
+function spHTML(x){if(!x||!x.sp||x.sp.length<2)return '';const laps=x.sp.map(r=>secs(r[2])),mn=Math.min(...laps.slice(1).filter(v=>v!=null));
+  return `<table class="spt"><tr><th>Split</th><th>รวม</th><th>ช่วง 50 ม.</th></tr>${x.sp.map((r,i)=>`<tr><td>${r[0]} ม.</td><td>${esc(r[1])}</td><td class="${i>0&&laps[i]===mn?'fast':''}">${esc(r[2])}</td></tr>`).join('')}</table>`}
+function liveBar(){const L=DATA.live,el=$('#livebar');if(!el)return;if(!L){el.classList.add('hidden');return}
+  const age=(Date.now()-Date.parse(L.at+':00+07:00'))/6e4,parts=[];
+  if(L.cur&&age<25){const c=L.cur,h=Math.min(c.done+1,c.of||c.done+1),e=DATA.events[c.ev];
+    let s=`<div><span class="ld"></span><b>กำลังแข่ง #${c.ev}</b>${e?' '+esc(evLabel(e)):''} · ฮีต ${h}${c.of?'/'+c.of:''}`;
+    const hc=DATA.hc||{},cd=(hc[c.ev]||[0,0])[1];
+    const nx=R.filter(r=>!r.res&&(r.ev>c.ev||(r.ev===c.ev&&r.heat>c.done))&&r.day===cd).sort((a,b)=>a.ev-b.ev||a.heat-b.heat)[0];
+    if(nx){let n=nx.ev===c.ev?nx.heat-h:((c.of||hc[c.ev][0])-c.done-1)+(nx.heat-1);for(let v=c.ev+1;v<nx.ev;v++)n+=(hc[v]||[0])[0];
+      s+=` · ${n<=0?'<b>ถึงคิว '+esc(nx.relay?'ทีมผลัด':nx.name)+'!</b>':`อีก ~${n} ฮีตถึง ${esc(nx.relay?'ทีมผลัด':nx.name)}`}`}
+    parts.push(s+'</div>')}
+  if(L.club&&L.club.rk)parts.push(`<div class="cl">🏆 อันดับสโมสร <b>${L.club.rk}/${L.club.n}</b> · ${L.club.p} คะแนน <span style="color:var(--mut);font-size:12px">(ทางการ${L.club.after?' หลังรายการ '+L.club.after:''})</span></div>`);
+  el.innerHTML=parts.join('');el.classList.toggle('hidden',!parts.length)}
 // next strip
 let nextAll=[],nextShown=0,nextNm=0;const NEXT_PAGE=10;
 const miniCard=r=>{const nm=nextNm;return `<button class="mini" data-h="${r.ev}-${r.heat}"><div class="tm">${r.et?'~'+r.et:r.t}${nm>0&&r.em-nm<720?` <span style="font-size:12px;color:var(--mut);font-family:'IBM Plex Sans Thai'">${r.em-nm<=0?'ใกล้ถึงคิว':'อีก '+(r.et?'~':'')+(r.em-nm)+' น.'}</span>`:''}</div>
@@ -570,6 +594,7 @@ function renderNext(){const b=bkk(),nm=nowM();nextNm=nm;{const dd=Math.round((Da
   if(nm<0){list=R.slice();title='รายการแรกของทีม'}
   else{list=R.filter(r=>!isDone(r,nm));title=list.length?(list[0].day*1440-1440>nm?`รายการแรกของ ${dLabel(list[0].day)}`:'รายการถัดไปของทีม'):'จบการแข่งขันแล้ว — ดูสรุปที่แท็บผลแข่ง'}
   $('#nexttitle').textContent=title+(list.length?` · ${list.length} รายการ`:'');
+  liveBar();
   {const dn=list.length?driftNote(list[0].day):'';$('#nextdrift').innerHTML=dn;$('#nextdrift').classList.toggle('hidden',!dn)}
   const row=$('#nextrow'),keep=row.scrollLeft,want=Math.max(NEXT_PAGE,nextShown);
   nextAll=list;nextShown=0;row.innerHTML='';
@@ -684,13 +709,14 @@ document.addEventListener('click',e=>{if(e.target.closest('#instdone')){try{loca
 function renderStats(){const nm=nowM(),today=nm<0?1:Math.min(dayList[dayList.length-1],Math.floor(nm/1440)+1);
   const pct=Math.round(nRes/R.length*100),leftToday=R.filter(r=>r.day===today&&!isDone(r,nm)).length;
   const medT=[0,0,0];R.filter(r=>r.day===today&&r.res&&r.res.lv!=null).forEach(r=>medT[r.res.lv]++);const mt=medT[0]+medT[1]+medT[2];
-  const cl=CL&&CL.our,third=CL&&CL.top[CT-1],gap3=cl&&third&&cl.rk>CT?third.p-cl.p:0;
+  const OC=DATA.live&&DATA.live.club&&DATA.live.club.rk?DATA.live.club:null;   // official standing from the live page wins
+  const CLn=OC?OC.n:(CL&&CL.n),cl=OC?{rk:OC.rk,p:OC.p}:CL&&CL.our,third=OC?(OC.top||[])[CT-1]:CL&&CL.top[CT-1],gap3=cl&&third&&cl.rk>CT?third.p-cl.p:0;
   const inZ=ath.filter(a=>a.st.rk&&a.st.rk<=TZ).length;const rs_=a=>((DATA.stand[a.cat]||{}).risk||{})[nrm(a.name)]||{};const ch=ath.filter(a=>rs_(a).status==='chance').length;const lk=ath.filter(a=>rs_(a).status==='lock').length,rk_=ath.filter(a=>rs_(a).status==='risk').length;
   const T=(go,b,s,extra)=>`<button class="stat" data-go="${go}"><b>${b}</b><span>${s}</span>${extra||''}<i class="sgo">›</i></button>`;
   $('#stats').innerHTML=
    T('schedule',`${pct}%`,`ผลออก ${nRes}/${R.length} · ${leftToday?`D${today} เหลือ ${leftToday} รายการ`:'จบวันนี้แล้ว'}`,`<span class="sbar"><i style="width:${pct}%"></i></span>`)+
    T('results',`🥇${allMed[0]} 🥈${allMed[1]} 🥉${allMed[2]}`,`เหรียญรวม${mt&&dayList.length>1?` · D${today} +${mt}`:''}`)+
-   T('b-club',cl?`#${cl.rk}<small>/${CL.n}</small>`:'–',cl?`อันดับสโมสร · ${cl.p} คะแนน${gap3?` · ห่างที่ ${CT} อีก ${gap3}`:cl.rk<=CT?' · โซนถ้วย 🏆':''}`:'อันดับสโมสร')+
+   T('b-club',cl?`#${cl.rk}<small>/${CLn}</small>`:'–',cl?`อันดับสโมสร · ${cl.p} คะแนน${gap3?` · ห่างที่ ${CT} อีก ${gap3}`:cl.rk<=CT?' · โซนถ้วย 🏆':''}`:'อันดับสโมสร')+
    T('b-trophy',`🏆 ${inZ}<small> คน</small>`,`โซนถ้วย: 🔒 แน่นอน ${lk}${rk_?` · ⚠️ เสี่ยง ${rk_}`:''}${ch?` · 🎯 ลุ้นเข้า ${ch}`:''}`)}
 document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g)return;const v=g.dataset.go;
   if(v==='schedule'||v==='results'){location.hash=v;setTimeout(()=>document.querySelector('.bar').scrollIntoView({behavior:'smooth'}),60);return}

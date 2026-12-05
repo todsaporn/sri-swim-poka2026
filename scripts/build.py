@@ -96,7 +96,7 @@ for k, v in RES.items():
     rows = v['rows']
     fin = [r for r in rows if r.get('pl')]
     our = [dict(sw=swimmers(r.get('swimmers', '')), pl=r.get('pl'), n=r.get('name') or (r['team'] + ' ' + r.get('rel', '')), tm=fixteam(r.get('team', '')),
-                f=r.get('fin'), pts=int(r['pts']) if r.get('pts') else 0, why=r.get('reason', ''), pod=r.get('pod', ''), lv=r.get('lvl', ''), nr=r.get('rec') == 'NR', hpl=r.get('hpl'), ht=r.get('ht'))
+                f=r.get('fin'), pts=int(r['pts']) if r.get('pts') else 0, why=r.get('reason', ''), pod=r.get('pod', ''), lv=r.get('lvl', ''), nr=r.get('rec') == 'NR', hpl=r.get('hpl'), ht=r.get('ht'), pb=r.get('pb'), sp=r.get('sp'), agn=r.get('agn'))
            for r in rows if is_sri(r.get('team')) or is_sri(r.get('name'))]
     top = [dict(pl=r['pl'], n=r.get('name') or (r['team'] + ' ' + r.get('rel', '')), tm=fixteam(r.get('team', '')), f=r.get('fin'),
                 me=is_sri(r.get('team')), nr=r.get('rec') == 'NR') for r in sorted(fin, key=lambda r: r['pl'])[:3]]
@@ -138,6 +138,9 @@ for r in races:
     if hit:
         nres += 1
         r['res'] = dict(pl=hit['pl'], f=hit['f'], pts=hit['pts'], why=hit['why'], nfin=er['nfin'], lv=medal_of(hit, events[r['ev']]), nr=hit['nr'], sw=hit.get('sw', []), whyth=dq_th(hit['why'], hit.get('sw', []), events[r['ev']]), hpl=hit.get('hpl'), ht=hit.get('ht'))
+        if hit.get('pb'): r['res']['pb'] = 1
+        if hit.get('sp'): r['res']['sp'] = hit['sp']
+        if hit.get('agn') and hit.get('pl'): r['res']['nfin'] = hit['agn']   # live: place is within the age group
         s0, s1 = secs(r['seed']), secs(hit['f'])
         if s0 and s1: r['res']['d'] = round(s1 - s0, 2)
     else:
@@ -283,7 +286,8 @@ clubs = dict(n=len(crow), done=sum(1 for no, e in events.items() if not e['relay
              nev=sum(1 for e in events.values() if not e['relay']), top=crow[:5], our=next((c for c in crow if c['me']), None))
 _now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=7)))
 now = _now.strftime('%d/%m %H:%M')
-out = dict(events={k: v for k, v in events.items() if k in {r['ev'] for r in races}}, races=races, heats=heats,
+LIVE_ST = json.load(open('data/live_status.json')) if os.path.exists('data/live_status.json') else None
+out = dict(live=LIVE_ST, hc={k: [v.get('heats') or 0, v['day']] for k, v in events.items()}, events={k: v for k, v in events.items() if k in {r['ev'] for r in races}}, races=races, heats=heats,
            evres={k: dict(nfin=v['nfin'], top=v['top'], c6=v.get('c6')) for k, v in evres.items() if k in {r['ev'] for r in races}}, stand=stand, clubs=clubs, drift=drift, qa=qa, lastres={d: max([int(k) for k in RES if int(k) in events and events[int(k)]['day'] == d] or [0]) for d in {e['day'] for e in events.values()}},
            rules=dict(tz=TZ, pz=PZ, pts=PT, ct=RULES.get('club_top', 3), hm=HEAT_MAX), days=CFG['days_meta'], cloud=CFG.get('photo_cloud'), info=CFG.get('athlete_info',{}), meet=dict(ts=_now.isoformat(timespec='seconds'), name=CFG['meet_name'], slug=MEET, pool=CFG.get('pool', 25), rules_text=CFG.get('rules_text', []), rules_url=CFG.get('rules_url', ''), poster=CFG.get('poster', {}), meets=json.load(open(os.path.join(ROOT, 'meets', 'meets.json'))), total=total, teams=len(teams), updated=now,
            results_url=CFG['results_url'], pdf_tpl=(CFG.get('pdf_tpls') or ['https://www.cnxswimming.com/wp-content/uploads/2026/11/1_{}.pdf'])[0], resev=sorted(int(k) for k in RES), nres=nres, nevres=len(RES)))
