@@ -1,7 +1,7 @@
 {
 "101": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -2225,7 +2225,7 @@
 "pod": "B"
 }
 ],
-"at": "2026-12-05T12:35+07:00"
+"at": "2026-12-05T12:46+07:00"
 },
 "102": {
 "final": true,
@@ -4102,7 +4102,7 @@
 },
 "103": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -4161,6 +4161,7 @@
 "team": "ศรีอรุโณทัย",
 "en": "CHAWAROJ CHAICHITATORN",
 "code": "SSC",
+"agn": 40,
 "fin": "DQ",
 "reason": "รหัส 2C ผิดกติกาท่ากรรเชียง"
 },
@@ -4572,6 +4573,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Kantarakorn Junyalert",
 "code": "SSC",
+"pb": true,
+"agn": 40,
 "fin": "1:32.72",
 "hpl": 4,
 "pl": 15,
@@ -4688,11 +4691,11 @@
 "pts": 0
 }
 ],
-"at": "2026-12-05T12:35+07:00"
+"at": "2026-12-05T12:46+07:00"
 },
 "104": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -4832,6 +4835,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Kriangkrai Khonkaen",
 "code": "SSC",
+"pb": true,
+"agn": 39,
 "fin": "1:43.34",
 "hpl": 2,
 "pl": 24,
@@ -5021,6 +5026,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Konsaran Jitaree",
 "code": "SSC",
+"pb": true,
+"agn": 39,
 "fin": "1:28.93",
 "hpl": 2,
 "pl": 10,
@@ -5099,6 +5106,7 @@
 "team": "ศรีอรุโณทัย",
 "en": "Vachirawit Wattanasupinyo",
 "code": "SSC",
+"agn": 39,
 "fin": "1:44.08",
 "hpl": 9,
 "pl": 26,
@@ -5225,7 +5233,7 @@
 "pts": 0
 }
 ],
-"at": "2026-12-05T12:35+07:00"
+"at": "2026-12-05T12:46+07:00"
 },
 "105": {
 "final": true,
@@ -6078,7 +6086,7 @@
 },
 "107": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -6088,6 +6096,7 @@
 "team": "ศรีอรุโณทัย",
 "en": "PACHARA CHIAKULCHORN",
 "code": "SSC",
+"agn": 19,
 "fin": "NS"
 },
 {
@@ -6362,11 +6371,11 @@
 "pts": 1
 }
 ],
-"at": "2026-12-05T12:35+07:00"
+"at": "2026-12-05T12:46+07:00"
 },
 "108": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -6389,6 +6398,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Thanaphat Meemamae",
 "code": "SSC",
+"pb": true,
+"agn": 14,
 "fin": "1:27.17",
 "hpl": 5,
 "pl": 12,
@@ -6415,6 +6426,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Punyaphat Mongkudthong",
 "code": "SSC",
+"pb": true,
+"agn": 14,
 "fin": "1:18.51",
 "hpl": 2,
 "pl": 9,
@@ -6584,7 +6597,7 @@
 "pts": 4
 }
 ],
-"at": "2026-12-05T12:36+07:00"
+"at": "2026-12-05T12:46+07:00"
 },
 "109": {
 "final": true,
@@ -6969,7 +6982,7 @@
 },
 "111": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -7007,6 +7020,7 @@
 "team": "ศรีอรุโณทัย",
 "en": "Chayanuch Meechai",
 "code": "SSC",
+"agn": 38,
 "fin": "1:52.13",
 "hpl": 3,
 "pl": 29,
@@ -7111,6 +7125,7 @@
 "team": "ศรีอรุโณทัย",
 "en": "ANYADA WATTHANACHON",
 "code": "SSC",
+"agn": 38,
 "fin": "2:12.34",
 "hpl": 3,
 "pl": 35,
@@ -7518,11 +7533,11 @@
 "pts": 6
 }
 ],
-"at": "2026-12-05T12:36+07:00"
+"at": "2026-12-05T12:46+07:00"
 },
 "112": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -7532,6 +7547,7 @@
 "team": "ศรีอรุโณทัย",
 "en": "NICHA WORAPUN",
 "code": "SSC",
+"agn": 31,
 "fin": "1:47.28",
 "hpl": 2,
 "pl": 25,
@@ -7951,11 +7967,11 @@
 "pts": 6
 }
 ],
-"at": "2026-12-05T12:36+07:00"
+"at": "2026-12-05T12:47+07:00"
 },
 "113": {
 "final": true,
-"det": false,
+"det": true,
 "rows": [
 {
 "ht": 1,
@@ -8001,6 +8017,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Nichapat Jungjaroensuk",
 "code": "SSC",
+"pb": true,
+"agn": 27,
 "fin": "1:58.01",
 "hpl": 7,
 "pl": 25,
@@ -8222,6 +8240,8 @@
 "team": "ศรีอรุโณทัย",
 "en": "Arpaphat Mongkutthong",
 "code": "SSC",
+"pb": true,
+"agn": 27,
 "fin": "1:25.22",
 "hpl": 5,
 "pl": 5,
@@ -8322,7 +8342,7 @@
 "pts": 2
 }
 ],
-"at": "2026-12-05T12:37+07:00"
+"at": "2026-12-05T12:47+07:00"
 },
 "114": {
 "final": true,
