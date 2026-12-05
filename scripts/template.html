@@ -571,12 +571,12 @@ const PB=x=>x&&x.pb?'<span class="pbb">PB</span>':'';
 function spHTML(x){if(!x||!x.sp||x.sp.length<2)return '';const laps=x.sp.map(r=>secs(r[2])),mn=Math.min(...laps.slice(1).filter(v=>v!=null));
   return `<table class="spt"><tr><th>Split</th><th>รวม</th><th>ช่วง 50 ม.</th></tr>${x.sp.map((r,i)=>`<tr><td>${r[0]} ม.</td><td>${esc(r[1])}</td><td class="${i>0&&laps[i]===mn?'fast':''}">${esc(r[2])}</td></tr>`).join('')}</table>`}
 function liveBar(){const L=DATA.live,el=$('#livebar');if(!el)return;if(!L){el.classList.add('hidden');return}
-  const age=(Date.now()-Date.parse(L.at+':00+07:00'))/6e4,parts=[];
-  if(L.cur&&age<25){const c=L.cur,h=Math.min(c.done+1,c.of||c.done+1),e=DATA.events[c.ev];
+  const age=(Date.now()-Date.parse(/[+Z]/.test(L.at.slice(10))?L.at:L.at+':00+07:00'))/6e4,parts=[];
+  if(L.cur&&age<25){const c=L.cur,h=c.heat||1,e=DATA.events[c.ev];
     let s=`<div><span class="ld"></span><b>กำลังแข่ง #${c.ev}</b>${e?' '+esc(evLabel(e)):''} · ฮีต ${h}${c.of?'/'+c.of:''}`;
     const hc=DATA.hc||{},cd=(hc[c.ev]||[0,0])[1];
-    const nx=R.filter(r=>!r.res&&(r.ev>c.ev||(r.ev===c.ev&&r.heat>c.done))&&r.day===cd).sort((a,b)=>a.ev-b.ev||a.heat-b.heat)[0];
-    if(nx){let n=nx.ev===c.ev?nx.heat-h:((c.of||hc[c.ev][0])-c.done-1)+(nx.heat-1);for(let v=c.ev+1;v<nx.ev;v++)n+=(hc[v]||[0])[0];
+    const nx=R.filter(r=>!r.res&&(r.ev>c.ev||(r.ev===c.ev&&r.heat>=h))&&r.day===cd).sort((a,b)=>a.ev-b.ev||a.heat-b.heat)[0];
+    if(nx){let n=nx.ev===c.ev?nx.heat-h:((c.of||hc[c.ev][0])-h)+(nx.heat-1);for(let v=c.ev+1;v<nx.ev;v++)n+=(hc[v]||[0])[0];
       s+=` · ${n<=0?'<b>ถึงคิว '+esc(nx.relay?'ทีมผลัด':nx.name)+'!</b>':`อีก ~${n} ฮีตถึง ${esc(nx.relay?'ทีมผลัด':nx.name)}`}`}
     parts.push(s+'</div>')}
   if(L.club&&L.club.rk)parts.push(`<div class="cl">🏆 อันดับสโมสร <b>${L.club.rk}/${L.club.n}</b> · ${L.club.p} คะแนน <span style="color:var(--mut);font-size:12px">(ทางการ${L.club.after?' หลังรายการ '+L.club.after:''})</span></div>`);

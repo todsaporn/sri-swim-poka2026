@@ -158,14 +158,14 @@ with sync_playwright() as p:
         try:
             pg.goto(f'{LIVE}?event={ev}&round=timed', wait_until='domcontentloaded', timeout=30000)
             pg.get_by_text(f'#{ev}').first.wait_for(timeout=20000)
-            pg.get_by_text('ฮีตและลู่', exact=True).first.click()
+            pg.locator('main').get_by_role('button', name='ฮีตและลู่', exact=True).first.click()
             pg.get_by_text(re.compile(r'^ฮีต 1 จาก')).first.wait_for(timeout=15000)
             live, final = parse_heats(pg.locator('main').inner_text(), ev)
             if live is None: print(ev, 'not parsed'); continue
             det = False
             if ev in ours and CODES:
                 try:   # results tab: PB, splits, age-group size, Thai DQ reason
-                    pg.get_by_text('ผลการแข่งขัน', exact=True).first.click()
+                    pg.locator('main').get_by_role('button', name='ผลการแข่งขัน', exact=True).first.click()
                     pg.get_by_text(re.compile(r'^รุ่นอายุ ')).first.wait_for(timeout=15000)
                     for li in pg.locator('main li').filter(has_text=re.compile(r'(^|\n)(' + '|'.join(CODES) + r') · \d+')).all():
                         sb = li.get_by_text('Split', exact=True)
@@ -187,12 +187,21 @@ with sync_playwright() as p:
             print(ev, 'error', e.__class__.__name__, str(e)[:120])
     st = dict(at=datetime.datetime.now(BKK).isoformat(timespec='minutes'))
     cur = [ev for ev, x in sorted(status.items()) if x == 'กำลังแข่ง']
-    if cur: st['cur'] = dict(ev=cur[0], done=prog.get(cur[0], (0, 0))[0], of=prog.get(cur[0], (0, 0))[1])
+    if cur:   # the sidebar counts swimmers done (n/total) -> turn it into the heat now in the water via the startlist
+        ev = cur[0]; dn = prog.get(ev, (0, 0))[0]
+        per = {}
+        for (e_, h_, l_) in SL:
+            if e_ == ev: per[h_] = per.get(h_, 0) + 1
+        hs = sorted(per); acc, heat = 0, (hs[-1] if hs else 1)
+        for h_ in hs:
+            if acc + per[h_] > dn: heat = h_; break
+            acc += per[h_]
+        st['cur'] = dict(ev=ev, done=dn, n=prog.get(ev, (0, 0))[1], heat=heat, of=len(hs))
     elif status:
         nx = [ev for ev, x in sorted(status.items()) if x == 'ยังไม่แข่ง']
         st['last'] = max([ev for ev, x in status.items() if x == 'มีผลแล้ว'] or [0]); st['nxt'] = nx[0] if nx else None
     try:   # official club standing (Meet Manager points)
-        pg.get_by_text('คะแนนสโมสร', exact=True).first.click()
+        pg.locator('main').get_by_role('button', name='คะแนนสโมสร', exact=True).first.click()
         pg.get_by_text(re.compile(r'^คะแนนหลังรายการที่')).first.wait_for(timeout=15000)
         t = pg.locator('main').inner_text()
         cl = re.findall(r'\n(\d+)\n([^\n]+)\n(\S+)\n(\d+)\nPoints', '\n' + t)
