@@ -20,12 +20,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install -q pymupdf
+      - run: |
+          pip install -q pymupdf playwright
+          python -m playwright install --with-deps chromium >/dev/null
       - name: Fetch result PDFs (current meet)
         run: |
           export MEET=$(python -c "import json;print(json.load(open('meets/meets.json'))['current'])")
           python scripts/fetch_results.py
           python scripts/parse_results.py
+          python scripts/fetch_live.py || echo 'live results failed'
       - name: Build site (all meets)
         run: python scripts/build_all.py
       - name: Commit data

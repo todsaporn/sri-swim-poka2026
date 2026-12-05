@@ -45,6 +45,7 @@ DQ_TH = [(r'Arm movements not simultaneous', 'แขนไม่เคลื่�
          (r'[Dd]id not touch|[Nn]o touch', 'ไม่แตะผนัง'), (r'[Ff]ailed to finish|[Dd]id not finish', 'ว่ายไม่จบระยะ'), (r'[Ss]troke [Ii]nfraction', 'ผิดกติกาท่าว่าย')]
 def dq_th(why, sw, ev):
     if not why: return ''
+    if re.search(r'[\u0e00-\u0e7f]', why): return re.sub(r'^รหัส \S+ ', '', why)   # live results already give the reason in Thai
     th = next((t for p, t in DQ_TH if re.search(p, why)), '')
     m = re.search(r'swimmer #(\d)', why); who = ''
     if m and sw:
