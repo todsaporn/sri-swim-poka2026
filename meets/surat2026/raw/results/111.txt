@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 11:55 AM 5/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 12:10 PM 5/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 Event 111 Girls 9 Year Olds 100 LC Meter Backstroke
@@ -56,7 +56,7 @@ Name Age Team Seed Time Finals Time Points
 52.25 1:50.94 (58.69)
 27 สเตฟาลา ยัตสเควิช Y 9 Samui Dolphin NT 1:51.73
 53.33 1:51.73 (58.40)
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 11:55 AM 5/12/2026 Page 2
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 12:10 PM 5/12/2026 Page 2
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 (Event 111 Girls 9 Year Olds 100 LC Meter Backstroke)
@@ -84,7 +84,7 @@ Name Age Team Seed Time Finals Time Points
 38 วรัญญาภา น้ำเพชร N 9 3J Swimming Club 3:23.07 2:46.74
 1:16.88 2:46.74 (1:29.86)
 --- หรรษพร จิตรบรรจง J 9 Water Sport of Phangnga 1:29.47 DQ
-6.4 Did not start executing the turn immediately after turning onto the breast
+6.2 Left position on the back except when executing a turn
 42.11 DQ (46.12)
 --- รินรดา ภูธรภักดี P 9 Benjamarachutit Swim Team NT NS
 --- อรุณรัตน์ คงคาหลวง K 9 Kuo O Suratthani 1:50.70 NS
