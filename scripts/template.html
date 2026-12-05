@@ -265,6 +265,28 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .res .ft{font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
 .res .dl{font-size:11px;font-weight:600}
 .up{color:#0f8a4b}.dn{color:#b4462b}
+.cardbtn{position:absolute;top:-12px;left:62px;height:32px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:#c8372d;color:#fff;font:600 13.5px inherit;font-family:inherit;display:flex;align-items:center;gap:4px;padding:0 10px;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+@media(max-width:560px){.cardbtn{position:static;float:left;margin:-8px 0 10px 8px}}
+.rc{margin:-4px -2px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 0 #e3e8ef}
+.rc-h{position:relative;padding:16px 16px 22px;color:#fff;background:#1d2f6b;overflow:hidden}
+.rc-h:after{content:"";position:absolute;right:-40px;top:-30px;width:70%;height:160%;background:#c8372d;transform:rotate(28deg);z-index:0}
+.rc-h>*{position:relative;z-index:1}.rc-h .m{font-size:11.5px;font-weight:600;letter-spacing:.3px;opacity:.9}
+.rc-h .n{font-size:22px;font-weight:700;margin-top:6px;line-height:1.2}.rc-h .s{font-size:13px;opacity:.92}
+.rc table{width:100%;border-collapse:separate;border-spacing:0 6px;padding:4px 10px 10px}
+.rc th{font-size:13px;color:#8a2a24;text-align:left;padding:0 4px;font-weight:700}
+.rc td{padding:6px 4px;vertical-align:middle}
+.rc .e{font-size:17px;font-weight:600;color:#334;width:40px}
+.rc .b{width:36px;text-align:center;font-size:20px;font-weight:700;border-radius:6px;font-variant-numeric:tabular-nums}
+.rc .ht{background:#f1b067;color:#4a2a00}.rc .ln{background:#c9d1dd;color:#1d2a3a}
+.rc .nm{font-size:15px;font-weight:600;line-height:1.25;border:1px solid #f0d7c0;border-radius:6px;padding:5px 8px}
+.rc .nm small{display:block;font-size:12px;font-weight:500;color:#667}
+.rc tr.done td{opacity:.5}.rc tr.done .nm small{opacity:1;color:#0a6b33;font-weight:700}
+.rc tr.nx .nm{border:2px solid #c8372d;background:#fff4f2}
+.rc .dh td{font-size:12.5px;font-weight:700;color:var(--mut);padding:8px 4px 0}
+.rc-f{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.rc-f button{flex:1 1 auto}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}
+.pick button{display:flex;align-items:center;gap:8px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px;font:inherit;font-size:14px;cursor:pointer}
+.pick button.me{border-color:#c8372d;background:#fff4f2}
 .livebar{display:flex;flex-direction:column;gap:4px;margin:0 0 8px;padding:8px 10px;border-radius:10px;background:#fff4f4;border:1px solid #f6caca;font-size:13.5px}
 .livebar .ld{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e02424;margin-right:6px;animation:lb 1.2s infinite}
 @keyframes lb{50%{opacity:.25}}
@@ -314,6 +336,7 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 <div class="ptr" id="ptr"><div class="ptr-ring" id="ptrRing"><img src="logo.png" alt=""></div><div class="ptr-txt" id="ptrTxt">ดึงลงเพื่อรีโหลด</div></div>
 <header class="hero"><div class="wrap" style="position:relative">
   <button class="menubtn" id="menubtn" aria-label="เลือกการแข่งขัน"><span></span><span></span><span></span></button>
+  <button class="cardbtn" id="cardbtn" aria-label="บัตรลงแข่ง">🎫<span id="cardbtnL">บัตรลงแข่ง</span></button>
   <div class="fetched" id="fetched"></div>
   <div class="kick" id="meetname"></div>
   <div class="brand"><img src="logo.png" alt="SSC" class="logo"><h1 class="clubname">ชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย</h1></div>
@@ -544,7 +567,7 @@ function openAth(n){const a=A[n];if(!a)return;
   $('#sheet').innerHTML=`<button class="x" onclick="closeOv()">×</button><div class="top" style="display:flex;gap:12px;align-items:center">${AV(a.name,a.g,64,{edit:true})}
   <div><h2>${esc(a.name)}</h2><div style="color:var(--mut);font-size:14px">${G[a.g]} · ${a.age} ปี${window.Post&&Post.cls(a.name)?' · ชั้น '+esc(Post.cls(a.name)):''} · ${a.races.length} รายการ${a.med.some(x=>x)?' · '+a.med.map((n,i)=>n?MED[i]+n:'').join(' '):''}</div>${a.st.p?`<div style="font-weight:700;color:#3546b5;font-size:14px">⭐ ${a.st.p} คะแนน · อันดับ ${a.st.rk} ของรุ่น${a.catL}</div>`:''}</div></div>
   ${(o=>o?`<div class="olk ${o.cls}">🏆 ${o.txt}</div>`:'')(outlook(a))}
-  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><a href="summary.html?a=${encodeURIComponent(a.name)}" class="sumlink">📊 สรุปละเอียด + วิเคราะห์ ›</a><button class="sumlink" style="border:0;background:#14b8c4;color:#062033" data-post="${esc(a.name)}">📣 โพสต์แสดงความยินดี</button><button class="sumlink" style="border:0" data-profile="${esc(a.name)}">👤 ข้อมูลโปรไฟล์</button></div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="sumlink" style="border:0;background:#c8372d;color:#fff" onclick="openCard('${esc(a.name).replace(/'/g,"\\'")}')">🎫 บัตรลงแข่ง</button><a href="summary.html?a=${encodeURIComponent(a.name)}" class="sumlink">📊 สรุปละเอียด + วิเคราะห์ ›</a><button class="sumlink" style="border:0;background:#14b8c4;color:#062033" data-post="${esc(a.name)}">📣 โพสต์แสดงความยินดี</button><button class="sumlink" style="border:0" data-profile="${esc(a.name)}">👤 ข้อมูลโปรไฟล์</button></div>
   ${a.races.some(r=>!r.res)?planHTML(a):''}
   ${(rs=>rs.length?`<div class="relmine"><b>🤝 ผลัด</b>${rs.map(r=>{const i=r.res.sw.indexOf(a.name),med=/ผสม/.test(r.e.stroke),L=['กรรเชียง','กบ','ผีเสื้อ','ฟรีสไตล์'];return `<div>D${r.day} ${r.e.stroke} ${r.e.age} · คนที่ ${i+1} (${med?L[i]:'ฟรีสไตล์'}) · ${r.res.pl?(r.res.lv!=null?MED[r.res.lv]+' ':'')+'อันดับ '+r.res.pl+'/'+r.res.nfin+' · '+esc(r.res.f):'<span style="color:#c0262d">DQ'+(r.res.whyth&&r.res.whyth.includes(a.name)?' (คนที่ถูกขานฟาวล์)':'')+'</span>'}</div>`}).join('')}</div>`:'')(rel.filter(r=>r.res&&r.res.sw&&r.res.sw.includes(a.name)))}
   <div class="tl">${a.races.map((r,i)=>`${i&&r.gap!=null&&a.races[i-1].day===r.day?`<div class="gap ${r.gap<TIGHT?'warn':''}">↓ พัก ${dur(r.gap)}</div>`:''}<div class="it"><button data-h="${r.ev}-${r.heat}">
@@ -554,6 +577,31 @@ function openAth(n){const a=A[n];if(!a)return;
 const showOv=()=>{const o=$('#ov');o.classList.add('show');document.body.style.overflow='hidden';$('#sheet').scrollTop=0;
   // iOS Safari sometimes leaves part of the sheet unpainted: force a reflow/repaint on the next frames
   requestAnimationFrame(()=>{o.style.display='none';void o.offsetHeight;o.style.display='';requestAnimationFrame(()=>{o.style.transform='translateZ(0) scale(1)'})})};
+
+// 🎫 race card (like the printed lanyard card), per athlete
+const MYK='sri-card:'+(DATA.meet.slug||'');const myCard=()=>{try{return localStorage.getItem(MYK)}catch(e){return null}};
+const setMy=n=>{try{n?localStorage.setItem(MYK,n):localStorage.removeItem(MYK)}catch(e){}cardBtnLbl()};
+function cardBtnLbl(){const m=myCard(),el=$('#cardbtnL');if(el)el.textContent=m&&A[m]?'บัตร '+m.split(' ')[0]:'บัตรลงแข่ง'}
+const evFull=e=>`${e.stroke} ${e.dist} เมตร ${ageLabel(e)}${G[e.g]}`;
+function openCard(n){const a=A[n];if(!a)return openPick();const my=myCard()===n;
+  const nx=a.races.find(r=>!r.res);let lastDay=null;
+  const rows=a.races.map(r=>{let h='';if(dayList.length>1&&r.day!==lastDay){lastDay=r.day;h=`<tr class="dh"><td colspan="4">${dLabel(r.day)}</td></tr>`}
+    const x=r.res,sub=x?(x.pl?(x.lv!=null?MED[x.lv]+' ':'')+`${esc(x.f)} · ที่ ${x.pl}/${x.nfin}`+(x.pb?' · PB':''):esc(x.f)):`${r.t} น. · เวลาส่ง ${esc(r.seed||'NT')}`;
+    return h+`<tr class="${x?'done':r===nx?'nx':''}" data-h="${r.ev}-${r.heat}"><td class="e">${r.ev}</td><td><div class="b ht">${r.heat}</div></td><td><div class="b ln">${r.lane}</div></td><td><div class="nm">${evFull(r.e)}<small>${r===nx?'▶ ถัดไป · ':''}${sub}</small></div></td></tr>`}).join('');
+  $('#sheet').innerHTML=`<button class="x" onclick="closeOv()">×</button><div class="rc" data-card="${esc(n)}"><div class="rc-h"><div class="m">${esc(DATA.meet.name||'')}</div><div class="n">${esc(a.name)}</div><div class="s">${G[a.g]} · ${a.age} ปี · ${a.races.length} รายการ</div></div>
+   <table><tr><th>Event</th><th>Ht</th><th>Ln</th><th></th></tr>${rows}</table></div>
+   <div class="rc-f"><button class="sumlink" style="border:0;background:${my?'#eef1f6;color:#333':'#c8372d;color:#fff'}" id="rcMy">${my?'✓ บัตรของฉัน (กดยกเลิก)':'⭐ ตั้งเป็นบัตรของฉัน'}</button><button class="sumlink" style="border:0" id="rcPick">👥 ดูของคนอื่น</button><button class="sumlink" style="border:0" id="rcLink">🔗 คัดลอกลิงก์</button><button class="sumlink" style="border:0" id="rcAth">📋 รายละเอียด</button></div>
+   <div style="font-size:12px;color:var(--mut);margin-top:8px">⭐ = กดปุ่ม 🎫 บนสุดแล้วเปิดบัตรนี้ทันที · แตะแถวเพื่อดูรายชื่อในฮีต</div>`;
+  showOv();
+  $('#rcMy').onclick=()=>{setMy(my?null:n);openCard(n)};$('#rcPick').onclick=openPick;$('#rcAth').onclick=()=>openAth(n);
+  $('#rcLink').onclick=()=>{const u=location.origin+location.pathname+'?card='+encodeURIComponent(n);(navigator.share?navigator.share({title:'บัตรลงแข่ง '+n,url:u}):navigator.clipboard.writeText(u).then(()=>{$('#rcLink').textContent='✓ คัดลอกแล้ว'})).catch(()=>{})};
+}
+function openPick(){const m=myCard();
+  $('#sheet').innerHTML=`<button class="x" onclick="closeOv()">×</button><h2>🎫 บัตรลงแข่ง</h2><div style="color:var(--mut);font-size:14px">เลือกนักกีฬา (ตั้ง ⭐ บัตรของฉัน ไว้ แล้วครั้งหน้ากด 🎫 เปิดได้เลย)</div>
+   <div class="pick">${ath.map(a=>`<button data-c="${esc(a.name)}" class="${a.name===m?'me':''}">${AV(a.name,a.g,32)}<span>${esc(a.name)}<br><small style="color:var(--mut)">${a.age} ปี · ${a.races.length} รายการ</small></span></button>`).join('')}</div>`;
+  showOv();$('#sheet').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>openCard(b.dataset.c))}
+$('#cardbtn').onclick=()=>{const m=myCard();m&&A[m]?openCard(m):openPick()};cardBtnLbl();
+{const q=new URLSearchParams(location.search).get('card');if(q&&A[q])setTimeout(()=>openCard(q),50)}
 window.closeOv=()=>{$('#ov').classList.remove('show');document.body.style.overflow='';if(typeof pendingNew!=='undefined'&&pendingNew)checkNew()};
 $('#ov').onclick=e=>{if(e.target.id==='ov')closeOv()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeOv()});
