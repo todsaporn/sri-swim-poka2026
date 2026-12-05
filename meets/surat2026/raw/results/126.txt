@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 1:56 PM 5/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 2:22 PM 5/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 1 ==> 5 Dec 2026
 Event 126 Boys 14 Year Olds 50 LC Meter Breaststroke
@@ -9,19 +9,20 @@ Name Age Team Seed Time Finals Time Points
 3 กานต์ณพัฒน์ หนูยิ้มซ้าย N 14 Krabi Swimming Team 36.60 35.62 10
 4 ปุญญพัฒน์ มงกุฎทอง M 14 Sriarunothai Swimming Club 42.82 37.84 7
 5 มเหสักข์ เอ่งฉ้วน A 14 Krabi Swimming Team 40.16 38.27 6
-6 ณัฏฐศักดิ์ อังสิริกุล A 14 Kis Barracudas 38.10 38.30 5
-7 ภูวรา วุฒิวงศ์วัฒ W 14 Benjamarachutit Swim Team 37.20 38.55 4
-8 ณัฐภัทร รัตนศรีวงษ์ R 14 Poka Swim 39.84 39.43 3
-9 Denis Smirnov S 14 Thanyapura Phuket 39.99 39.64 2
-10 ณฐกฤต ศรีกาญจน์ S 14 3J Swimming Club 43.27 39.80 1
-11 พชร พัฒนพิชัย P 14 Water Sport of Phangnga 44.61 40.05
-12 กานต์ชภัสฐ์ อำนวย A 14 Oonrak Koh Samui Swim Team 41.71 40.12
-13 มาดี อินทสโร I 14 Psu Swimming Center 45.94 45.66
-14 วิริทธิ์พล เพชรศรีช่วง P 14 Trang Municipality 52.37 45.95
-15 ธนภัทร มีมะแม M 14 Sriarunothai Swimming Club 47.44 46.16
-16 ฐปน ทักษิณธรรม T 14 Phatthalung Swimming Club 53.34 46.22
-17 สุกฤษฏิ์ จำกำจร J 14 Takuapa Swimming 44.98 47.64
+6 ภูวรา วุฒิวงศ์วัฒ W 14 Benjamarachutit Swim Team 37.20 38.55 5
+7 ณัฐภัทร รัตนศรีวงษ์ R 14 Poka Swim 39.84 39.43 4
+8 Denis Smirnov S 14 Thanyapura Phuket 39.99 39.64 3
+9 ณฐกฤต ศรีกาญจน์ S 14 3J Swimming Club 43.27 39.80 2
+10 พชร พัฒนพิชัย P 14 Water Sport of Phangnga 44.61 40.05 1
+11 กานต์ชภัสฐ์ อำนวย A 14 Oonrak Koh Samui Swim Team 41.71 40.12
+12 มาดี อินทสโร I 14 Psu Swimming Center 45.94 45.66
+13 วิริทธิ์พล เพชรศรีช่วง P 14 Trang Municipality 52.37 45.95
+14 ธนภัทร มีมะแม M 14 Sriarunothai Swimming Club 47.44 46.16
+15 ฐปน ทักษิณธรรม T 14 Phatthalung Swimming Club 53.34 46.22
+16 สุกฤษฏิ์ จำกำจร J 14 Takuapa Swimming 44.98 47.64
+--- วุฒิภัทร พูลภักดี P 14 Betong Swimming Club 39.62 DQ
+10.2.7 Entered the water during a race not entered in
 --- เก้า วรประยูร W 14 Songkla Rajabhat University NT NS
 --- วิโรจน์ ส่งไชโย S 14 KJ Swim NT NS
 --- ศรันภัทร โสภณพิเชฐ S 14 Cat Swim 39.58 NS
---- วุฒิภัทร พูลภักดี P 14 Betong Swimming Club 39.62 NS
+--- ณัฏฐศักดิ์ อังสิริกุล A 14 Kis Barracudas 38.10 NS
