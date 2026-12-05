@@ -51,10 +51,13 @@ def get(n):
             last = f'err:{e.__class__.__name__}'
     return n, last, None
 
+STAT = {}
 changed = []
 with cf.ThreadPoolExecutor(24) as ex:
     for n, st, m in ex.map(get, events):
+        STAT[n] = st
         if m: meta[str(n)] = m; changed.append(n)
 json.dump(meta, open(META, 'w'), indent=0, sort_keys=True)
 print('downloaded/changed:', changed)
 print('available:', sorted(int(k) for k in meta))
+print('status:', dict(sorted(STAT.items())))
