@@ -166,8 +166,8 @@ with sync_playwright() as p:
             if ev in ours and CODES:
                 try:   # results tab: PB, splits, age-group size, Thai DQ reason
                     pg.locator('main').get_by_role('button', name='ผลการแข่งขัน', exact=True).first.click()
-                    pg.get_by_text(re.compile(r'^รุ่นอายุ ')).first.wait_for(timeout=15000)
-                    for li in pg.locator('main li').filter(has_text=re.compile(r'(^|\n)(' + '|'.join(CODES) + r') · \d+')).all():
+                    pg.get_by_text(re.compile(r'^เวลาส่ง')).first.wait_for(timeout=15000)
+                    for li in pg.locator('main li').filter(has_text=re.compile(r'\b(' + '|'.join(CODES) + r') · \d+')).all():
                         sb = li.get_by_text('Split', exact=True)
                         if sb.count(): sb.first.click()
                     pg.wait_for_timeout(600)
