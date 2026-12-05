@@ -17162,5 +17162,129 @@
 }
 ],
 "at": "2026-12-05T14:46+07:00"
+},
+"137": {
+"final": true,
+"det": false,
+"rows": [
+{
+"ht": 1,
+"ln": 1,
+"name": "ธัญชนก ผลอินทร์",
+"age": 15,
+"team": "ว่ายน้ำพังงา",
+"en": "Tanyachanok Pon-in",
+"code": "PPSC",
+"fin": "DQ"
+},
+{
+"ht": 1,
+"ln": 2,
+"name": "สุภาพิชญ์ บุญเกิด",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Supapich Boonkerd",
+"code": "WSP",
+"fin": "42.12",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "กวินทรา เพ็งลักษ์",
+"age": 15,
+"team": "ราชภัฏสงขลา",
+"en": "Kawinthra Penglak",
+"code": "SKRU",
+"fin": "41.25",
+"hpl": 6,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "กัญญพัชร อรทัยเกรียงไกร",
+"age": 15,
+"team": "KIS Barracudas",
+"en": "Kanyaphat Orathaikriangkrai",
+"code": "KIS",
+"fin": "39.44",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "พัทธนันท์ ศิริแก้ว",
+"age": 15,
+"team": "อุ่นรัก สมุย",
+"en": "Patthanan Sirikaew",
+"code": "ORKS",
+"fin": "39.45",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "กมลนัทธ์ สมัครพงศ์",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Kamolnat Samakpong",
+"code": "WSP",
+"fin": "38.77",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "ธัญญรัตน์ นาคบรรพต",
+"age": 15,
+"team": "ว่ายน้ำสตูล",
+"en": "Thanyarat Nakbanphot",
+"code": "STN",
+"fin": "39.15",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 1,
+"ln": 8,
+"name": "อาทิชา เกลี้ยงเกตุ",
+"age": 15,
+"team": "3J Swim",
+"en": "Articha Kleangked",
+"code": "TJSC",
+"fin": "40.17",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 1,
+"ln": 9,
+"name": "กัญญาพร บุญเชื้อ",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Kunyaporn Boonchua",
+"code": "WSP",
+"fin": "52.49",
+"hpl": 8,
+"pl": 8,
+"pts": 3
+}
+],
+"at": "2026-12-05T14:50+07:00"
 }
 }
