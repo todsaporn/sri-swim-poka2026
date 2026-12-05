@@ -6981,9 +6981,9 @@
 "code": "SMD",
 "fin": "1:51.73",
 "hpl": 2,
-"pl": 2,
-"pts": 15,
-"pod": "S",
+"pl": 3,
+"pts": 10,
+"pod": "B",
 "lvl": "เงิน"
 },
 {
@@ -7011,9 +7011,8 @@
 "code": "SSC",
 "fin": "1:52.13",
 "hpl": 3,
-"pl": 3,
-"pts": 10,
-"pod": "B",
+"pl": 5,
+"pts": 6,
 "lvl": "ทองแดง"
 },
 {
@@ -7036,10 +7035,92 @@
 "code": "TJSC",
 "fin": "1:58.03",
 "hpl": 4,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "ธัญสิริ แผ้วพันธ์ชู",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Thanyasiri Paewpanchoo",
+"code": "PSC",
+"fin": "2:17.36",
+"hpl": 4,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "พิชญากร บุญเกิด",
+"age": 9,
+"team": "ทางน้ำพังงา",
+"en": "Phitchayakorn Bunkoed",
+"code": "WSP",
+"fin": "1:51.74",
+"hpl": 2,
 "pl": 4,
-"pts": 7
+"pts": 7,
+"lvl": "เงิน"
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "วรัญญาภา น้ำเพชร",
+"age": 9,
+"team": "3J Swim",
+"en": "Warunyapa Namphet",
+"code": "TJSC",
+"fin": "2:46.74",
+"hpl": 6,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "กชพร ชูวิจิตต์",
+"age": 9,
+"team": "ว่ายน้ำสตูล",
+"en": "Kotchaphon Chuwichit",
+"code": "STN",
+"fin": "1:50.94",
+"hpl": 1,
+"pl": 2,
+"pts": 15,
+"pod": "S",
+"lvl": "ทอง"
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "ศุภรภัทร เทพชนะ",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "supornpath thepchana",
+"code": "PSC",
+"fin": "2:20.46",
+"hpl": 5,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "อัญญาดา วัฒนชนม์",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "ANYADA WATTHANACHON",
+"code": "SSC",
+"fin": "2:12.34",
+"hpl": 3,
+"pl": 7,
+"pts": 4,
+"lvl": "ทองแดง"
 }
 ],
-"at": "2026-12-05T11:40+07:00"
+"at": "2026-12-05T11:44+07:00"
 }
 }
