@@ -45,7 +45,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 .mini .nm{font-weight:600;font-size:14px;white-space:nowrap}
 .mini .ev{font-size:12px;color:var(--mut);white-space:nowrap}
 /* controls */
-.bar{position:sticky;top:0;z-index:20;background:rgba(243,247,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px;margin-top:14px}
+.bar{position:sticky;top:var(--qh,0px);z-index:20;background:rgba(243,247,250,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding:10px 0 8px;margin-top:14px}
 .tabs{display:flex;gap:4px;background:#e3ebf2;padding:4px;border-radius:12px}
 .tab{flex:1;border:0;background:transparent;padding:8px 6px;border-radius:9px;font-weight:600;font-size:14px;color:var(--mut);white-space:nowrap}
 .tab.on{background:#fff;color:var(--pri);box-shadow:0 1px 3px rgba(0,0,0,.08)}
@@ -287,6 +287,15 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px}
 .pick button{display:flex;align-items:center;gap:8px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:12px;padding:8px;font:inherit;font-size:14px;cursor:pointer}
 .pick button.me{border-color:#c8372d;background:#fff4f2}
+.qbar{position:sticky;top:0;z-index:60;margin:0 -16px 10px;padding:8px 16px;background:rgba(240,245,250,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.qin-w{position:relative}#qin{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:12px;padding:9px 12px;font:inherit;font-size:16px;background:#fff}
+.qres{position:absolute;left:0;right:0;top:calc(100% + 4px);background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.12);max-height:60vh;overflow:auto;z-index:61}
+.qres button{display:flex;align-items:center;gap:8px;width:100%;border:0;border-bottom:1px solid var(--line);background:none;padding:8px 10px;font:inherit;font-size:15px;text-align:left;cursor:pointer}
+.qres small{color:var(--mut)}
+.qrec{display:flex;gap:6px;overflow-x:auto;margin-top:6px;scrollbar-width:none}.qrec::-webkit-scrollbar{display:none}.qrec:empty{display:none}
+.qrec button{flex:0 0 auto;display:flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px 3px 3px;font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
+.anav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-4px 44px 10px 0;font-size:13px;color:var(--mut)}
+.anav button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 10px;font:inherit;font-size:13.5px;cursor:pointer;max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .livebar{display:flex;flex-direction:column;gap:4px;margin:0 0 8px;padding:8px 10px;border-radius:10px;background:#fff4f4;border:1px solid #f6caca;font-size:13.5px}
 .livebar .ld{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e02424;margin-right:6px;animation:lb 1.2s infinite}
 @keyframes lb{50%{opacity:.25}}
@@ -372,6 +381,7 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 </div></div>
 
 <main class="wrap">
+<div class="qbar" id="qbar"><div class="qin-w"><input id="qin" type="search" placeholder="🔍 ค้นชื่อนักกีฬา" autocomplete="off"><div class="qres hidden" id="qres"></div></div><div class="qrec" id="qrec"></div></div>
   <div class="count" id="count"></div>
   <section id="v-schedule"></section>
   <section id="v-results"></section>
@@ -604,6 +614,34 @@ function openPick(){const m=myCard();
   showOv();$('#sheet').querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>openCard(b.dataset.c))}
 $('#cardbtn').onclick=()=>{const m=myCard();m&&A[m]?openCard(m):openPick()};cardBtnLbl();
 {const q=new URLSearchParams(location.search).get('card');if(q&&A[q])setTimeout(()=>openCard(q),50)}
+
+// quick athlete search + recently viewed + prev/next in the athlete sheet
+const RK='sri-recent:'+(DATA.meet.slug||'');
+const getRec=()=>{try{return JSON.parse(localStorage.getItem(RK)||'[]').filter(n=>A[n])}catch(e){return []}};
+function pushRec(n){let r=getRec().filter(x=>x!==n);r.unshift(n);r=r.slice(0,6);try{localStorage.setItem(RK,JSON.stringify(r))}catch(e){}renderRec()}
+const short=n=>n.split(' ')[0];
+function renderRec(){const el=$('#qrec');if(el)el.innerHTML=getRec().map(n=>`<button data-qa="${esc(n)}">${AV(n,A[n].g,22)}${esc(short(n))}</button>`).join('')}
+function qSearch(){const q=$('#qin').value.trim(),el=$('#qres');if(!q){el.classList.add('hidden');return}
+  const ql=q.toLowerCase(),hit=ath.filter(a=>a.name.toLowerCase().includes(ql)||(window.Post&&String(Post.cls(a.name)||'').includes(q))).slice(0,10);
+  el.innerHTML=hit.length?hit.map(a=>`<button data-qa="${esc(a.name)}">${AV(a.name,a.g,28)}<span>${esc(a.name)}<br><small>${G[a.g]} · ${a.age} ปี · ${a.races.length} รายการ</small></span></button>`).join(''):'<div style="padding:10px;color:var(--mut)">ไม่พบชื่อ</div>';
+  el.classList.remove('hidden')}
+$('#qin').addEventListener('input',qSearch);$('#qin').addEventListener('focus',qSearch);
+$('#qin').addEventListener('keydown',e=>{if(e.key==='Enter'){const b=$('#qres [data-qa]');if(b)b.click()}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-qa]');if(b){e.stopPropagation();$('#qres').classList.add('hidden');$('#qin').value='';$('#qin').blur();openAth(b.dataset.qa);return}
+  if(!e.target.closest('.qin-w'))$('#qres')?.classList.add('hidden')},true);
+const _openAth=openAth;
+openAth=function(n){_openAth(n);const a=A[n];if(!a)return;pushRec(n);
+  const i=ath.findIndex(x=>x.name===n),pv=ath[(i-1+ath.length)%ath.length],nx=ath[(i+1)%ath.length];
+  const sh=$('#sheet');sh.dataset.ath=n;
+  sh.insertAdjacentHTML('afterbegin',`<div class="anav" data-athnav><button data-nav="${esc(pv.name)}">‹ ${esc(short(pv.name))}</button><span>${i+1}/${ath.length}</span><button data-nav="${esc(nx.name)}">${esc(short(nx.name))} ›</button></div>`);
+  sh.querySelectorAll('[data-nav]').forEach(b=>b.onclick=ev=>{ev.stopPropagation();openAth(b.dataset.nav)})};
+window.openAth=openAth;
+{let sx=null,sy=0;const sh=$('#sheet');
+ sh.addEventListener('touchstart',e=>{if(!sh.querySelector('[data-athnav]')||e.touches.length>1||e.target.closest('input,textarea,.spt,.pick')){sx=null;return}sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+ sh.addEventListener('touchend',e=>{if(sx==null)return;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;sx=null;
+   if(Math.abs(dx)>70&&Math.abs(dy)<45){const b=sh.querySelectorAll('[data-nav]')[dx<0?1:0];if(b)b.click()}},{passive:true})}
+renderRec();
+if(window.ResizeObserver)new ResizeObserver(()=>document.documentElement.style.setProperty('--qh',$('#qbar').offsetHeight+'px')).observe($('#qbar'));
 window.closeOv=()=>{$('#ov').classList.remove('show');document.body.style.overflow='';if(typeof pendingNew!=='undefined'&&pendingNew)checkNew()};
 $('#ov').onclick=e=>{if(e.target.id==='ov')closeOv()};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeOv()});
