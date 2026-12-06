@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@400;500;600;700&family=Prompt:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--disp:'Prompt','IBM Plex Sans Thai',system-ui,sans-serif;--bg:#f3f7fa;--card:#fff;--ink:#0d2236;--mut:#5d7084;--line:#e1e8ef;--pri:#0b4f8a;--pri2:#0e7ac4;--aqua:#14b8c4;--m:#1f6fd1;--f:#d6458a;--warn:#c2410c;--warnbg:#fff3e8;--gold:#b7860b;--r:16px}
-*{box-sizing:border-box}html,body{margin:0}
+*{box-sizing:border-box}html,body{margin:0}html{background:#0b4f8a}
 body{font-family:'IBM Plex Sans Thai',system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
 h1,h2,h3,.disp{font-family:'Prompt','IBM Plex Sans Thai',sans-serif;margin:0}
 button{font:inherit;color:inherit;cursor:pointer}
@@ -218,7 +218,7 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .kbd{display:inline-block;border:1px solid var(--line);border-radius:7px;padding:0 6px;background:#f6f9fb;font-weight:600}
 .menubtn{position:absolute;top:-12px;left:16px;width:38px;height:32px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.14);display:flex;flex-direction:column;justify-content:center;align-items:center;gap:4px;cursor:pointer;z-index:2;padding:0}
 .menubtn span{display:block;width:18px;height:2px;border-radius:2px;background:#fff}
-@media(max-width:560px){.menubtn{position:static;float:left;margin:-8px 0 10px}}
+@media(max-width:560px){.menubtn{position:static;float:left;margin:4px 0 12px;width:40px;height:34px}}
 .mlist{display:flex;flex-direction:column;gap:8px}
 .mitem{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#fbfdfe}
 .mitem b{display:block;font-size:15.5px}.mitem small{color:var(--mut);font-size:12.5px}
@@ -227,7 +227,7 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .fetched{position:absolute;top:-12px;right:16px;font-size:11.5px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:3px 9px;display:flex;align-items:center;gap:6px;white-space:nowrap;z-index:2}
 .fetched:before{content:"";width:6px;height:6px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.25)}
 .fetched.stale:before{background:#fbbf24;box-shadow:0 0 0 3px rgba(251,191,36,.25)}
-@media(max-width:560px){.fetched{position:static;display:inline-flex;font-size:11px;margin:-8px 0 10px;float:right}.hero .kick{clear:both}}
+@media(max-width:560px){.fetched{position:static;display:inline-flex;font-size:11px;margin:4px 0 12px;float:right;height:34px;border-radius:10px;padding:0 10px;max-width:calc(100% - 210px)}.fetched:before{flex-shrink:0}.hero .kick{clear:both}}
 #medals{margin-top:14px}
 .mcard{background:var(--card);border-radius:var(--r);border:1px solid var(--line);padding:14px 16px;box-shadow:0 2px 10px rgba(8,45,80,.05)}
 .mhead{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
@@ -265,8 +265,8 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .res .ft{font-size:12.5px;font-weight:600;font-variant-numeric:tabular-nums}
 .res .dl{font-size:11px;font-weight:600}
 .up{color:#0f8a4b}.dn{color:#b4462b}
-.cardbtn{position:absolute;top:-12px;left:62px;height:32px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:#c8372d;color:#fff;font:600 13.5px inherit;font-family:inherit;display:flex;align-items:center;gap:4px;padding:0 10px;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.2)}
-@media(max-width:560px){.cardbtn{position:static;float:left;margin:-8px 0 10px 8px}}
+.cardbtn{position:absolute;top:-12px;left:62px;height:32px;border-radius:10px;border:0;background:#d63a2f;color:#fff;font:600 13.5px inherit;font-family:inherit;display:flex;align-items:center;gap:4px;padding:0 10px;cursor:pointer;z-index:2;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+@media(max-width:560px){.cardbtn{position:static;float:left;margin:4px 0 12px 8px;height:34px;max-width:150px;overflow:hidden;white-space:nowrap}}
 .rc{margin:-4px -2px 0;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 1px 0 #e3e8ef}
 .rc-h{position:relative;padding:16px 16px 22px;color:#fff;background:#1d2f6b;overflow:hidden}
 .rc-h:after{content:"";position:absolute;right:-40px;top:-30px;width:70%;height:160%;background:#c8372d;transform:rotate(28deg);z-index:0}
@@ -781,7 +781,8 @@ function renderFetched(){const ts=Date.parse(DATA.meet.ts||'');const el=$('#fetc
   const hm=DATA.meet.updated.split(' ')[1]||DATA.meet.updated;
   if(isNaN(ts)){el.textContent='ดึงข้อมูล '+hm+' น.';return}
   const ago=Math.max(0,Math.round((Date.now()-ts)/60000));
-  el.textContent=`ดึงข้อมูลล่าสุด ${hm} น.`+(ago<1?' · เมื่อกี้':ago<120?` · ${ago} นาทีที่แล้ว`:'');
+  const nar=matchMedia('(max-width:560px)').matches;
+  el.textContent=nar?`อัปเดต ${hm}`+(ago<1?' · เมื่อกี้':ago<120?` · ${ago} นาทีก่อน`:''):`ดึงข้อมูลล่าสุด ${hm} น.`+(ago<1?' · เมื่อกี้':ago<120?` · ${ago} นาทีที่แล้ว`:'');
   el.classList.toggle('stale',ago>25);el.title=DATA.meet.ts}
 renderFetched();setInterval(renderFetched,30000);
 // ---- install as app (PWA)
