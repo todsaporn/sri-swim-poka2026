@@ -37583,5 +37583,144 @@
 }
 ],
 "at": "2026-12-06T12:29+07:00"
+},
+"221": {
+"final": true,
+"det": false,
+"rows": [
+{
+"ht": 1,
+"ln": 4,
+"name": "ธัญชนก ผลอินทร์",
+"age": 15,
+"team": "ว่ายน้ำพังงา",
+"en": "Tanyachanok Pon-in",
+"code": "PPSC",
+"fin": "51.89",
+"hpl": 3,
+"pl": 11,
+"pts": 0
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "กวินทรา เพ็งลักษ์",
+"age": 15,
+"team": "ราชภัฏสงขลา",
+"en": "Kawinthra Penglak",
+"code": "SKRU",
+"fin": "44.20",
+"hpl": 2,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "กัญญาพร บุญเชื้อ",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Kunyaporn Boonchua",
+"code": "WSP",
+"fin": "39.48",
+"hpl": 1,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "ปาลิตา เป็ดสุวรรณ",
+"age": 15,
+"team": "อุ่นรัก สมุย",
+"en": "Palita Padsuwan",
+"code": "ORKS",
+"fin": "38.11",
+"hpl": 6,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "ปัณฑิตา คงนุ่น",
+"age": 15,
+"team": "อุ่นรัก สมุย",
+"en": "pantita Kongnun",
+"code": "ORKS",
+"fin": "35.91",
+"hpl": 4,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "วรัยอร เรืองศรี",
+"age": 15,
+"team": "เบญจมราชูทิศ",
+"en": "Walaiorn Ruangsri",
+"code": "BMS",
+"fin": "33.60",
+"hpl": 1,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "กัญญพัชร อรทัยเกรียงไกร",
+"age": 15,
+"team": "KIS Barracudas",
+"en": "Kanyaphat Orathaikriangkrai",
+"code": "KIS",
+"fin": "33.85",
+"hpl": 2,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "ชนัญญณัฐ แก้วลอย",
+"age": 15,
+"team": "ตะกั่วป่า",
+"en": "Chananyanath Geawloy",
+"code": "TKPS",
+"fin": "35.49",
+"hpl": 3,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 2,
+"ln": 8,
+"name": "ดากานดา ทองใบปราสาท",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Dakarnda Thongbiprasat",
+"code": "WSP",
+"fin": "35.97",
+"hpl": 5,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 2,
+"ln": 9,
+"name": "อาทิชา เกลี้ยงเกตุ",
+"age": 15,
+"team": "3J Swim",
+"en": "Articha Kleangked",
+"code": "TJSC",
+"fin": "38.27",
+"hpl": 7,
+"pl": 8,
+"pts": 3
+}
+],
+"at": "2026-12-06T12:33+07:00"
 }
 }
