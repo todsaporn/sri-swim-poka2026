@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 11:55 AM 6/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 12:05 PM 6/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 2 ==> 6 Dec 2026
 Event 213 Girls 7 & Under 50 LC Meter Backstroke
@@ -21,27 +21,28 @@ Name Age Team Seed Time Finals Time Points
 15 ธรรญมน สนิทใจ S 7 P.E.Swimming Team 1:04.02 58.14
 16 เอวารินทร์ กิจดำเนิน K 7 JU Sprint 1:05.55 58.23
 17 ธันยชนก เล้งพ่วง L 7 3J Swimming Club 1:08.02 1:00.51
-18 พิมพ์ลดา อินตัน I 6 Sriarunothai Swimming Club NT 1:00.55
-19 อภิญญาภร ทองมาก T 7 Trang 2 Toongjang 1:38.27 1:01.13
-20 พบพร เศวตะดุล S 6 Ranong Police Swimming Club NT 1:02.53
-21 ปวริศา เกษแก้ว K 6 Marine Swimming Club NT 1:03.19
-22 ขวัญฤทัย ขุนตะเพิง K 7 Oonrak Koh Samui Swim Team 1:15.03 1:03.68
-23 ณธิดา นางนวลวัฒนะ N 7 P.E.Swimming Team NT 1:04.49
-24 พิมพ์สุภัค มูลเจริญ M 6 kru phu Swim Hatyai 1:06.88 1:04.78
-25 จงจิตถนอม ลาภานุพัฒนกุล L 5 Phatthalung Swimming Club 1:40.69 1:05.26
-26 ธมลวรรณ พรมจันทร์ P 7 Kuo Toon Koh Samui 1:11.53 1:05.84
-27 นัทธ์หทัย สุขะนันท์ S 7 Phatthalung Swimming Club 1:22.17 1:06.17
-28 พรรธน์ชญมน รื่นรวย R 6 Sriarunothai Swimming Club NT 1:06.48
-29 ปัณยตา พรรณรังษี P 7 Piyapat 1:11.24 1:06.53
-30 ปุณญาดา เปี่ยมจิตต์ P 6 Piyapat NT 1:07.03
-31 ปิณญาวดี นุ่นสุข N 6 Pattani Swimming 1:16.31 1:07.35
-32 รินรดา ธีระกุล T 6 Sriarunothai Swimming Club 1:12.90 1:08.14
-33 ณัฐลัดดา พิมเสน P 7 Sriarunothai Swimming Club NT 1:08.84
-34 ชนนพร มีชัย M 6 Sriarunothai Swimming Club 1:39.38 1:12.35
-35 ดานีน เหร็บควนเคี่ยม R 7 Satun Municipality Swimming 1:36.40 1:15.84
-36 ชนม์ณกานต์ ฉิมวัย C 7 JU Sprint 1:23.90 1:21.55
-37 เฌอเอม เกตุชู K 6 Phatthalung Swimming Club NT 1:23.35
-38 ธัญณัชชา ธรรมปราณีสุข T 6 Marine Swimming Club NT 1:23.69
-39 สิริธารา เจริญฤทธิ์ J 5 Satun Municipality Swimming NT 1:23.92
-40 ณภัทร จิ้วบุญสร้าง J 7 Marine Swimming Club NT 1:27.33
-41 เปรมมาศ โกศลวิทยาธรรม K 5 Betong Swimming Club NT 2:08.60
+18 อภิญญาภร ทองมาก T 7 Trang 2 Toongjang 1:38.27 1:01.13
+19 พบพร เศวตะดุล S 6 Ranong Police Swimming Club NT 1:02.53
+20 ปวริศา เกษแก้ว K 6 Marine Swimming Club NT 1:03.19
+21 ขวัญฤทัย ขุนตะเพิง K 7 Oonrak Koh Samui Swim Team 1:15.03 1:03.68
+22 ณธิดา นางนวลวัฒนะ N 7 P.E.Swimming Team NT 1:04.49
+23 พิมพ์สุภัค มูลเจริญ M 6 kru phu Swim Hatyai 1:06.88 1:04.78
+24 จงจิตถนอม ลาภานุพัฒนกุล L 5 Phatthalung Swimming Club 1:40.69 1:05.26
+25 ธมลวรรณ พรมจันทร์ P 7 Kuo Toon Koh Samui 1:11.53 1:05.84
+26 นัทธ์หทัย สุขะนันท์ S 7 Phatthalung Swimming Club 1:22.17 1:06.17
+27 พรรธน์ชญมน รื่นรวย R 6 Sriarunothai Swimming Club NT 1:06.48
+28 ปัณยตา พรรณรังษี P 7 Piyapat 1:11.24 1:06.53
+29 ปุณญาดา เปี่ยมจิตต์ P 6 Piyapat NT 1:07.03
+30 ปิณญาวดี นุ่นสุข N 6 Pattani Swimming 1:16.31 1:07.35
+31 รินรดา ธีระกุล T 6 Sriarunothai Swimming Club 1:12.90 1:08.14
+32 ณัฐลัดดา พิมเสน P 7 Sriarunothai Swimming Club NT 1:08.84
+33 ชนนพร มีชัย M 6 Sriarunothai Swimming Club 1:39.38 1:12.35
+34 ดานีน เหร็บควนเคี่ยม R 7 Satun Municipality Swimming 1:36.40 1:15.84
+35 ชนม์ณกานต์ ฉิมวัย C 7 JU Sprint 1:23.90 1:21.55
+36 เฌอเอม เกตุชู K 6 Phatthalung Swimming Club NT 1:23.35
+37 ธัญณัชชา ธรรมปราณีสุข T 6 Marine Swimming Club NT 1:23.69
+38 สิริธารา เจริญฤทธิ์ J 5 Satun Municipality Swimming NT 1:23.92
+39 ณภัทร จิ้วบุญสร้าง J 7 Marine Swimming Club NT 1:27.33
+40 เปรมมาศ โกศลวิทยาธรรม K 5 Betong Swimming Club NT 2:08.60
+--- พิมพ์ลดา อินตัน I 6 Sriarunothai Swimming Club NT DQ
+6.5 Did not finish the race while on the back
