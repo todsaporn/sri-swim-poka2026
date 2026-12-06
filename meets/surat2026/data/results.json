@@ -38167,5 +38167,155 @@
 ],
 "live": true,
 "final": true
+},
+"223": {
+"ev": 223,
+"rec": null,
+"printed": "2026-12-06T13:25+07:00",
+"unparsed": [],
+"rows": [
+{
+"ht": 1,
+"ln": 1,
+"name": "กิตศักดื์ สุขเกษม",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "kittisak sukkasam",
+"code": "HSC",
+"fin": "4:11.04",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 1,
+"ln": 2,
+"name": "ตะวัน ตั้งสกุลเจริญพิพัฒน์",
+"age": 11,
+"team": "ฉลามสมุย",
+"en": "Tawan Tangsakuljaroenphip-",
+"code": "CSSC",
+"fin": "3:37.84",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "ณัฐวัตร จันมุณี",
+"age": 11,
+"team": "ครูภู",
+"en": "Nattavat Jummunee",
+"code": "PHU",
+"fin": "5:56.05",
+"hpl": 8,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "ปุริม ลิ้มสุวัฒนกุล",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Purim Limsuwattanakul",
+"code": "PYP",
+"fin": "3:37.83",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "ณฐชนน พูพรหม",
+"age": 11,
+"team": "ครูภู",
+"en": "natachanon chooprom",
+"code": "PHU",
+"fin": "5:00.11",
+"hpl": 6,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "จิรายุ แก้วมังกร",
+"age": 11,
+"team": "ครูภู",
+"en": "jirayu kaewmangkorn",
+"code": "PHU",
+"fin": "NS"
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "จักรภัทร ศรีสำเนียม",
+"age": 11,
+"team": "ศรีอรุโณทัย",
+"en": "Chakkaphat Sisamniam",
+"code": "SSC",
+"sp": [
+[
+50,
+"46.52",
+"46.52"
+],
+[
+100,
+"1:39.77",
+"53.25"
+],
+[
+150,
+"2:31.57",
+"51.80"
+],
+[
+200,
+"3:23.04",
+"51.47"
+]
+],
+"agn": 8,
+"fin": "3:23.04",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 1,
+"ln": 8,
+"name": "ธันวา",
+"age": 11,
+"team": "ทบ นครตรัง",
+"en": "thanwa T",
+"code": "TRG",
+"fin": "3:19.83",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 1,
+"ln": 9,
+"name": "สรวิทย์ บุญรัตน์",
+"age": 11,
+"team": "ครูภู",
+"en": "sorrawit bunrat",
+"code": "PHU",
+"fin": "5:16.28",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+}
+],
+"live": true,
+"final": false
 }
 }
