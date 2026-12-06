@@ -296,7 +296,11 @@ body.pulling .hero,body.pulling .next,body.pulling #medals{transition:none}
 .qrec button{flex:0 0 auto;display:flex;align-items:center;gap:5px;border:1px solid var(--line);background:#fff;border-radius:999px;padding:3px 10px 3px 3px;font:inherit;font-size:13.5px;cursor:pointer;white-space:nowrap}
 .anav{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:-4px 44px 10px 0;font-size:13px;color:var(--mut)}
 .anav button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 10px;font:inherit;font-size:13.5px;cursor:pointer;max-width:44%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.nmt i.hl{font-style:normal;font-size:11.5px;font-weight:600;background:#eef4ff;color:#2c4a8a;border-radius:8px;padding:2px 6px;margin-left:3px;white-space:nowrap}.nmt i.hl.pb{background:linear-gradient(90deg,#fff1e6,#ffe4ec);color:#b4235a}
+.nmt i.hb{font-style:normal;display:inline-flex;align-items:center;gap:2px;margin-left:6px;font-size:11.5px;font-weight:700;color:#4a5568;vertical-align:middle}
+.nmt i.hb b{display:inline-grid;place-items:center;min-width:17px;height:17px;border-radius:50%;font-size:10.5px;font-weight:800;color:#fff;box-shadow:inset 0 -1.5px 0 rgba(0,0,0,.18)}
+.nmt i.hb b.r1{background:linear-gradient(145deg,#2b6fd6,#173f8a)}.nmt i.hb b.r2{background:linear-gradient(145deg,#4fb3d9,#2a7fa8)}.nmt i.hb b.r3{background:linear-gradient(145deg,#8fa3b8,#5c6f84)}
+.nmt i.hb b.pb{border-radius:6px;padding:0 4px;font-size:9.5px;letter-spacing:.3px;background:linear-gradient(90deg,#f97316,#e11d48)}
+.mlegend{font-size:12px;color:var(--mut);margin:6px 0 0;display:flex;gap:10px;flex-wrap:wrap}.mlegend .nmt{display:inline}
 .livebar{display:flex;flex-direction:column;gap:4px;margin:0 0 8px;padding:8px 10px;border-radius:10px;background:#fff4f4;border:1px solid #f6caca;font-size:13.5px}
 .livebar .ld{display:inline-block;width:8px;height:8px;border-radius:50%;background:#e02424;margin-right:6px;animation:lb 1.2s infinite}
 @keyframes lb{50%{opacity:.25}}
@@ -731,7 +735,7 @@ document.addEventListener('click',e=>{if(e.target.closest('.mopen')){medOpen.cle
 document.addEventListener('click',e=>{const mx=e.target.closest('[data-mx]');if(!mx)return;e.stopPropagation();const n=mx.dataset.mx;medOpen.has(n)?medOpen.delete(n):medOpen.add(n);mx.parentElement.classList.toggle('open',medOpen.has(n))},true);
 // highlights for swimmers without medals: heat wins/2nds and PBs
 function hlOf(a){const h={h1:0,h2:0,h3:0,pb:0};a.races.forEach(r=>{const x=r.res;if(!x||!x.pl)return;if(x.hpl===1)h.h1++;else if(x.hpl===2)h.h2++;else if(x.hpl===3)h.h3++;if(x.pb)h.pb++});return h}
-const hlChips=h=>(h.h1?`<i class="hl">🏁ที่1ฮีต×${h.h1}</i>`:'')+(h.h2?`<i class="hl">ที่2ฮีต×${h.h2}</i>`:'')+(h.pb?`<i class="hl pb">PB×${h.pb}</i>`:'');
+const hlChips=h=>(h.h1?`<i class="hb" title="ที่ 1 ในฮีต ${h.h1} รายการ"><b class="r1">1</b>${h.h1>1?'×'+h.h1:''}</i>`:'')+(h.h2?`<i class="hb" title="ที่ 2 ในฮีต ${h.h2} รายการ"><b class="r2">2</b>${h.h2>1?'×'+h.h2:''}</i>`:'')+(h.h3?`<i class="hb" title="ที่ 3 ในฮีต ${h.h3} รายการ"><b class="r3">3</b>${h.h3>1?'×'+h.h3:''}</i>`:'')+(h.pb?`<i class="hb" title="ทำ PB ${h.pb} ครั้ง"><b class="pb">PB</b>${h.pb>1?'×'+h.pb:''}</i>`:'');
 function renderMedals(){const rows=ath.map(a=>({a,m:a.med,h:hlOf(a),t:a.med[0]+a.med[1]+a.med[2]+a.st.p})).sort((x,y)=>y.m[0]-x.m[0]||y.m[1]-x.m[1]||y.m[2]-x.m[2]||(y.a.st.p||0)-(x.a.st.p||0)||y.h.h1-x.h.h1||y.h.h2-x.h.h2||y.h.pb-x.h.pb||x.a.name.localeCompare(y.a.name,'th'));
   if(!rows.length&&!R.some(r=>r.res)){$('#medals').innerHTML='';return}
   let rk=0,prev='';const out=rows.map((x,i)=>{const k=x.m.join();if(k!==prev){rk=i+1;prev=k}return{...x,rk}});
@@ -744,7 +748,7 @@ function renderMedals(){const rows=ath.map(a=>({a,m:a.med,h:hlOf(a),t:a.med[0]+a
    ${x.h.h1+x.h.h2+x.h.h3+x.h.pb?`<div class="mline">✨ ไฮไลต์: ${[x.h.h1&&`ที่ 1 ในฮีต <b>${x.h.h1}</b> รายการ`,x.h.h2&&`ที่ 2 ในฮีต <b>${x.h.h2}</b>`,x.h.h3&&`ที่ 3 ในฮีต <b>${x.h.h3}</b>`,x.h.pb&&`ทำ PB <b>${x.h.pb}</b> ครั้ง`].filter(Boolean).join(' · ')}</div>`:''}
    <div class="mline">${a.catL} · อันดับรุ่น <b>${a.st.rk?(a.st.rk<=TZ?'🏆 ':'')+'#'+a.st.rk:'–'}</b> · ผลออก ${a.nres}/${a.races.length} รายการ</div>
    ${o?`<div class="olk ${o.cls}" style="margin-top:6px">🏆 ${o.txt}</div>`:''}
-   <button class="mopen" data-a="${esc(a.name)}">ดูโปรไฟล์และทุกรายการ ›</button></div></div>`}).join('')}</div>${out.length>8?`<button class="mmore" id="mmore">${medAll?'ย่อ ▲':`ดูทั้งหมด ${out.length} คน ▼`}</button>`:''}`:'<div style="color:var(--mut);font-size:14px;margin-top:6px">ยังไม่มีเหรียญ — รอผลรายการถัดไป</div>'}
+   <button class="mopen" data-a="${esc(a.name)}">ดูโปรไฟล์และทุกรายการ ›</button></div></div>`}).join('')}</div><div class="mlegend"><span class="nmt"><i class="hb" style="margin:0"><b class="r1">1</b></i> <i class="hb" style="margin:0"><b class="r2">2</b></i> <i class="hb" style="margin:0"><b class="r3">3</b></i> = อันดับในฮีต</span><span class="nmt"><i class="hb" style="margin:0"><b class="pb">PB</b></i> = ทำเวลาดีที่สุดของตัวเอง</span></div>${out.length>8?`<button class="mmore" id="mmore">${medAll?'ย่อ ▲':`ดูทั้งหมด ${out.length} คน ▼`}</button>`:''}`:'<div style="color:var(--mut);font-size:14px;margin-top:6px">ยังไม่มีเหรียญ — รอผลรายการถัดไป</div>'}
   ${CL&&CL.our?`<div style="margin-top:10px;padding:9px 12px;background:#f6f9fb;border-radius:12px;font-size:14px;display:flex;justify-content:space-between;gap:8px;align-items:center"><span>🏫 อันดับสโมสร <small style="color:var(--mut)">(ถ้วย 3 อันดับแรก · ผลออก ${CL.done}/${CL.nev} รายการเดี่ยว)</small></span><b style="white-space:nowrap">#${CL.our.rk}/${CL.n} · ${CL.our.p} คะแนน</b></div>`:''}
   <div style="font-size:12px;color:var(--mut);margin-top:8px">🥇🥈🥉 = เหรียญ (อายุไม่เกิน ${HM} ปี แจกทุกฮีต · ${HM+1} ปีขึ้นไป อันดับ 1–3 ของรายการ) · ⭐ = คะแนนสะสม · 🏆 = อยู่ในโซนถ้วย 1–${TZ} ของรุ่น · ผลออก ${nRes}/${R.length} รายการ · อัปเดต ${DATA.meet.updated} น.</div></div>`}
 // share card
