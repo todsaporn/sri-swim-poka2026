@@ -1,4 +1,4 @@
-CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 4:39 PM 6/12/2026 Page 1
+CNX Swimming Team HY-TEK's MEET MANAGER 8.0 - 4:51 PM 6/12/2026 Page 1
 SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026 - 5/12/2026 to 7/12/2026
 Results - Day 2 ==> 6 Dec 2026
 Event 248 Boys 12 Year Olds 100 LC Meter Butter fly
@@ -36,17 +36,18 @@ Name Age Team Seed Time Finals Time Points
 42.19 1:42.35 (1:00.16)
 16 หัสนัย บุญกองสี B 12 Hatyai Swimming Club 2:03.98 1:42.65
 43.97 1:42.65 (58.68)
-17 พลวริษฐ์ บุญเสริม B 12 Cat Swim 1:37.75 1:44.39
-18 กฤตภาส ภวภูตานนท์ ณ มหาสาร - P 12 Teerasom Surat 1:52.82 1:44.55
+17 กฤตภาส ภวภูตานนท์ ณ มหาสาร - P 12 Teerasom Surat 1:52.82 1:44.55
 47.39 1:44.55 (57.16)
-19 วชิรวิทย์ แก้วประเสริฐ K 12 3J Swimming Club 1:55.73 1:45.73
+18 วชิรวิทย์ แก้วประเสริฐ K 12 3J Swimming Club 1:55.73 1:45.73
 44.36 1:45.73 (1:01.37)
-20 สกลวรรธน์ ทองศิริ T 12 Poka Swim 1:51.54 1:48.55
+19 สกลวรรธน์ ทองศิริ T 12 Poka Swim 1:51.54 1:48.55
 48.44 1:48.55 (1:00.11)
-21 ศุภกฤต ฮกฮั่ว H 12 Cat Swim 2:01.16 1:49.07
+20 ศุภกฤต ฮกฮั่ว H 12 Cat Swim 2:01.16 1:49.07
 48.18 1:49.07 (1:00.89)
-22 ธนันต์ทัศน์ โสดารักษ์ S 12 Phuket Swimming Club NT 1:49.93
-23 ธนิน บุญคลัง B 12 Suratthani One Swim Team NT 1:53.99
+21 ธนันต์ทัศน์ โสดารักษ์ S 12 Phuket Swimming Club NT 1:49.93
+22 ธนิน บุญคลัง B 12 Suratthani One Swim Team NT 1:53.99
 52.00 1:53.99 (1:01.99)
+--- พลวริษฐ์ บุญเสริม B 12 Cat Swim 1:37.75 DQ
+8.5 Did not touch at the turn or finish with both hands, separated, simultaneously
 --- ภวณฐ เตชะภัทรกุล T 12 Psu Swimming Center NT NS
 --- ณัฐภัทร ผิวทอง P 12 Songkla Rajabhat University 1:20.01 NS
