@@ -49005,5 +49005,193 @@
 ],
 "live": true,
 "final": true
+},
+"245": {
+"ev": 245,
+"rec": null,
+"printed": "2026-12-06T16:11+07:00",
+"unparsed": [],
+"rows": [
+{
+"ht": 1,
+"ln": 2,
+"name": "นภัสรพี ฉีดเสน",
+"age": 9,
+"team": "เบตงสวิม",
+"en": "Naphatraphi Cheedsen",
+"code": "BTS",
+"fin": "1:47.37",
+"hpl": 3,
+"pl": 4,
+"pts": 7,
+"lvl": "ทองแดง"
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "ภัทรกฤช อินทสระ",
+"age": 9,
+"team": "ศวมอ",
+"en": "Phatarakrit Intrasara",
+"code": "PSUSC",
+"fin": "1:58.72",
+"hpl": 4,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "อัษฎา อังกูรวรัญŜู",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Asada Augkunwaranyu",
+"code": "PSC",
+"fin": "2:57.10",
+"hpl": 6,
+"pl": 12,
+"pts": 0
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "ธารณ์ หงอสกุล",
+"age": 9,
+"team": "KIS Barracudas",
+"en": "Thann Ngosakul",
+"code": "KIS",
+"fin": "1:41.29",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S",
+"lvl": "เงิน"
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ชะวโรจน์ ชัยชิตาทร",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "CHAWAROJ CHAICHITATORN",
+"code": "SSC",
+"sp": [
+[
+50,
+"57.68",
+"57.68"
+],
+[
+100,
+"2:14.87",
+"1:17.19"
+]
+],
+"agn": 12,
+"fin": "2:14.87",
+"hpl": 5,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "ภูผา ตั้งสกุลเจริญพิพัฒน์",
+"age": 9,
+"team": "ฉลามสมุย",
+"en": "Phupha Tangsakul​jaroenphi-",
+"code": "CSSC",
+"fin": "1:35.97",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G",
+"lvl": "ทอง"
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "ปุรุเมธ จันทรพราม",
+"age": 9,
+"team": "สภอ ระนอง",
+"en": "Purumate Chanpram",
+"code": "RPSC",
+"fin": "2:15.79",
+"hpl": 4,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "ภัชเฌอปินก์ เพชรคง",
+"age": 9,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "phatcherpin petkong",
+"code": "HSC",
+"fin": "2:17.40",
+"hpl": 5,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "กาบาง ฌอง",
+"age": 9,
+"team": "KIS Barracudas",
+"en": "Gabin Jean",
+"code": "KIS",
+"fin": "1:42.57",
+"hpl": 1,
+"pl": 3,
+"pts": 10,
+"pod": "B",
+"lvl": "ทอง"
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "นัธทวัฒน์ พันมะณี",
+"age": 9,
+"team": "PCH Swim",
+"en": "Nattawat Panmanee",
+"code": "PCH",
+"fin": "1:52.72",
+"hpl": 2,
+"pl": 5,
+"pts": 6,
+"lvl": "เงิน"
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "เพียงพร เศวตะดุล",
+"age": 9,
+"team": "สภอ ระนอง",
+"en": "Phiangphon Sevatadul",
+"code": "RPSC",
+"fin": "2:31.02",
+"hpl": 6,
+"pl": 11,
+"pts": 0
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "มาติน เกษตรกาลาม์",
+"age": 9,
+"team": "เจยู สปริ้นท์",
+"en": "Matyn Kasetkala",
+"code": "JUSP",
+"fin": "1:58.86",
+"hpl": 3,
+"pl": 7,
+"pts": 4,
+"lvl": "ทองแดง"
+}
+],
+"live": true,
+"final": false
 }
 }
