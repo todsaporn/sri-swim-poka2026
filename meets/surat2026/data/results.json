@@ -42791,7 +42791,7 @@
 "229": {
 "ev": 229,
 "rec": null,
-"printed": "2026-12-06T14:59+07:00",
+"printed": "2026-12-06T15:03+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -42804,7 +42804,7 @@
 "code": "PHU",
 "fin": "1:04.57",
 "hpl": 8,
-"pl": 16,
+"pl": 33,
 "pts": 0
 },
 {
@@ -42817,7 +42817,7 @@
 "code": "PHU",
 "fin": "53.46",
 "hpl": 6,
-"pl": 14,
+"pl": 31,
 "pts": 0
 },
 {
@@ -42830,7 +42830,7 @@
 "code": "PHU",
 "fin": "52.65",
 "hpl": 5,
-"pl": 13,
+"pl": 30,
 "pts": 0
 },
 {
@@ -42843,8 +42843,8 @@
 "code": "PSUSC",
 "fin": "37.51",
 "hpl": 2,
-"pl": 5,
-"pts": 6
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 1,
@@ -42856,7 +42856,7 @@
 "code": "PHU",
 "fin": "50.81",
 "hpl": 4,
-"pl": 12,
+"pl": 29,
 "pts": 0
 },
 {
@@ -42869,8 +42869,8 @@
 "code": "HSC",
 "fin": "40.38",
 "hpl": 3,
-"pl": 9,
-"pts": 2
+"pl": 26,
+"pts": 0
 },
 {
 "ht": 1,
@@ -42882,9 +42882,8 @@
 "code": "1ST",
 "fin": "33.37",
 "hpl": 1,
-"pl": 2,
-"pts": 15,
-"pod": "S"
+"pl": 8,
+"pts": 3
 },
 {
 "ht": 1,
@@ -42896,7 +42895,7 @@
 "code": "TOON",
 "fin": "53.62",
 "hpl": 7,
-"pl": 15,
+"pl": 32,
 "pts": 0
 },
 {
@@ -42909,8 +42908,8 @@
 "code": "TJSC",
 "fin": "41.53",
 "hpl": 7,
-"pl": 10,
-"pts": 1
+"pl": 27,
+"pts": 0
 },
 {
 "ht": 2,
@@ -42932,7 +42931,7 @@
 "code": "TRG",
 "fin": "43.38",
 "hpl": 8,
-"pl": 11,
+"pl": 28,
 "pts": 0
 },
 {
@@ -42945,9 +42944,8 @@
 "code": "SONE",
 "fin": "36.55",
 "hpl": 2,
-"pl": 3,
-"pts": 10,
-"pod": "B"
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 2,
@@ -42959,9 +42957,8 @@
 "code": "HSC",
 "fin": "32.51",
 "hpl": 1,
-"pl": 1,
-"pts": 25,
-"pod": "G"
+"pl": 6,
+"pts": 5
 },
 {
 "ht": 2,
@@ -42972,11 +42969,11 @@
 "en": "Chakkaphat Sisamniam",
 "code": "SSC",
 "pb": true,
-"agn": 16,
+"agn": 34,
 "fin": "37.15",
 "hpl": 3,
-"pl": 4,
-"pts": 7
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 2,
@@ -42988,8 +42985,8 @@
 "code": "JTS",
 "fin": "39.47",
 "hpl": 6,
-"pl": 8,
-"pts": 3
+"pl": 25,
+"pts": 0
 },
 {
 "ht": 2,
@@ -43001,8 +42998,8 @@
 "code": "TRG",
 "fin": "38.75",
 "hpl": 5,
-"pl": 7,
-"pts": 4
+"pl": 23,
+"pts": 0
 },
 {
 "ht": 2,
@@ -43014,11 +43011,246 @@
 "code": "SONE",
 "fin": "38.44",
 "hpl": 4,
-"pl": 6,
-"pts": 5
+"pl": 22,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 1,
+"name": "ปัณณธร ทองนิ่ม",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "pannathon thongnim",
+"code": "HSC",
+"fin": "35.50",
+"hpl": 3,
+"pl": 13,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 2,
+"name": "ธนากร แซ่หลาย",
+"age": 11,
+"team": "Marine Swim",
+"en": "TANAKON SAELAI",
+"code": "MRSC",
+"fin": "35.90",
+"hpl": 5,
+"pl": 15,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 3,
+"name": "อติวิชญ์ ราชนุช",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Atiwit Ratchanut",
+"code": "PYP",
+"fin": "36.22",
+"hpl": 7,
+"pl": 16,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 4,
+"name": "ธนภัทร ไบรอัน เซเกอร์ส",
+"age": 11,
+"team": "อุ่นรัก สมุย",
+"en": "Thanapad Bryan Segers",
+"code": "ORKS",
+"fin": "35.26",
+"hpl": 2,
+"pl": 12,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 5,
+"name": "ปุริม ลิ้มสุวัฒนกุล",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Purim Limsuwattanakul",
+"code": "PYP",
+"fin": "35.53",
+"hpl": 4,
+"pl": 14,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 6,
+"name": "วรพัทธ์ ชอบผล",
+"age": 11,
+"team": "สมาคม",
+"en": "Woraphat Chobpol",
+"code": "TASA",
+"fin": "36.00",
+"hpl": 6
+},
+{
+"ht": 3,
+"ln": 7,
+"name": "ดานิช เหร็บควนเคี่ยม",
+"age": 11,
+"team": "ว่ายน้ำสตูล",
+"en": "Danish Rebkhuankhiam",
+"code": "STN",
+"fin": "38.15",
+"hpl": 8,
+"pl": 21,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 8,
+"name": "กฤษดินทร์ จาดประทุม",
+"age": 11,
+"team": "อุ่นรัก สมุย",
+"en": "Kritsadin Jadpratum",
+"code": "ORKS",
+"fin": "38.89",
+"hpl": 9,
+"pl": 24,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 9,
+"name": "สิทธิเดช อ่องวงศ์วัฒนา",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Sitthidet Ongwongwattana",
+"code": "HSC",
+"fin": "34.60",
+"hpl": 1,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 4,
+"ln": 1,
+"name": "พัชรพล พรรณราย",
+"age": 11,
+"team": "ทางน้ำพังงา",
+"en": "Patcharapon Pannarai",
+"code": "WSP",
+"fin": "36.50",
+"hpl": 9,
+"pl": 17,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 2,
+"name": "กมลเทพ มะธุระ",
+"age": 11,
+"team": "โภคา",
+"en": "Kamonthep Matura",
+"code": "POKA",
+"fin": "31.98",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 4,
+"ln": 3,
+"name": "ทฤฒมน ทองหนัก",
+"age": 11,
+"team": "จอยทูสวิม",
+"en": "Thitthamon Thongnag",
+"code": "JTS",
+"fin": "32.67",
+"hpl": 6,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 4,
+"ln": 4,
+"name": "กฤตภาส จันทร์ปาน",
+"age": 11,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Krittapas Junpan",
+"code": "KRUO",
+"fin": "32.43",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 4,
+"ln": 5,
+"name": "ปภังกร จินดาพล",
+"age": 11,
+"team": "ศวมอ",
+"en": "Master Paphangkon Jindapon",
+"code": "PSUSC",
+"fin": "31.08",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 4,
+"ln": 6,
+"name": "อภิวิชญ์ การวิจิตร",
+"age": 11,
+"team": "จอยทูสวิม",
+"en": "Apiwich Karnwijit",
+"code": "JTS",
+"fin": "30.73",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 4,
+"ln": 7,
+"name": "ธีร์วศิษฐ์ ทองวิไล",
+"age": 11,
+"team": "ศวมอ",
+"en": "Teewasit Thongwilai",
+"code": "PSUSC",
+"fin": "34.53",
+"hpl": 7,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 4,
+"ln": 8,
+"name": "Henley Kovshoff",
+"age": 11,
+"team": "ธัญญปุระ",
+"en": "Henley Kovshoff",
+"code": "TPC",
+"fin": "31.53",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 4,
+"ln": 9,
+"name": "ภาคิน ศรีชาย",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Pakin Srichai",
+"code": "PYP",
+"fin": "34.96",
+"hpl": 8,
+"pl": 11,
+"pts": 0
 }
 ],
 "live": true,
-"final": false
+"final": true
 }
 }
