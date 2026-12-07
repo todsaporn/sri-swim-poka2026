@@ -69631,7 +69631,7 @@
 "339": {
 "ev": 339,
 "rec": null,
-"printed": "2026-12-07T14:19+07:00",
+"printed": "2026-12-07T14:24+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -70012,7 +70012,7 @@
 "44.73"
 ]
 ],
-"agn": 31,
+"agn": 34,
 "fin": "3:14.37",
 "hpl": 5
 },
@@ -70047,7 +70047,7 @@
 "41.78"
 ]
 ],
-"agn": 17,
+"agn": 23,
 "fin": "2:56.35",
 "hpl": 1
 },
@@ -70234,7 +70234,7 @@
 "42.94"
 ]
 ],
-"agn": 31,
+"agn": 34,
 "fin": "3:08.16",
 "hpl": 8
 },
@@ -70521,6 +70521,227 @@
 "code": "PSUSC",
 "fin": "2:59.25",
 "hpl": 8
+},
+{
+"ht": 10,
+"ln": 1,
+"name": "ภูชัย หนูสุข",
+"age": 13,
+"team": "3J Swim",
+"en": "Phuchai Nusuk",
+"code": "TJSC",
+"fin": "2:34.79",
+"hpl": 1
+},
+{
+"ht": 10,
+"ln": 2,
+"name": "กมลเทพ มะธุระ",
+"age": 11,
+"team": "โภคา",
+"en": "Kamonthep Matura",
+"code": "POKA",
+"fin": "3:04.73",
+"hpl": 7
+},
+{
+"ht": 10,
+"ln": 3,
+"name": "จิรายุ วิ่งสุข",
+"age": 10,
+"team": "ปิยะพัฒน์",
+"en": "Jirayu Wingsok",
+"code": "PYP",
+"fin": "3:03.69",
+"hpl": 6
+},
+{
+"ht": 10,
+"ln": 4,
+"name": "พุฒิพงศ์ แซ่ตั้ง",
+"age": 12,
+"team": "เบตงสวิม",
+"en": "Putipong Sae tang",
+"code": "BTS",
+"fin": "2:52.31",
+"hpl": 5
+},
+{
+"ht": 10,
+"ln": 5,
+"name": "ธนภัทร ไบรอัน เซเกอร์ส",
+"age": 11,
+"team": "อุ่นรัก สมุย",
+"en": "Thanapad Bryan Segers",
+"code": "ORKS",
+"fin": "2:46.62",
+"hpl": 3
+},
+{
+"ht": 10,
+"ln": 6,
+"name": "ภูตะวัน อ่อนหวาน",
+"age": 10,
+"team": "ว่ายน้ำสตูล",
+"en": "Phutawan On-wan",
+"code": "STN",
+"fin": "2:36.73",
+"hpl": 2
+},
+{
+"ht": 10,
+"ln": 7,
+"name": "พิชัยภัทร ธรรมชาติ",
+"age": 13,
+"team": "โภคา",
+"en": "Phichaiphat Thammmachat",
+"code": "POKA",
+"fin": "2:46.88",
+"hpl": 4
+},
+{
+"ht": 10,
+"ln": 8,
+"name": "จิรัฎฐ์ สุวรรณปาน",
+"age": 11,
+"team": "3J Swim",
+"en": "Jirat Suwanpan",
+"code": "TJSC",
+"fin": "3:08.18",
+"hpl": 8
+},
+{
+"ht": 10,
+"ln": 9,
+"name": "วรพัทธ์ คล้ายจำแลง",
+"age": 10,
+"team": "ราชภัฏสงขลา",
+"en": "Worraphat Chlayjumlang",
+"code": "SKRU",
+"fin": "NS"
+},
+{
+"ht": 11,
+"ln": 1,
+"name": "วรินทร ภาพีรนนท์",
+"age": 12,
+"team": "ว่ายน้ำพัทลุง",
+"en": "warinthon Popeeranon",
+"code": "PSC",
+"fin": "2:39.21",
+"hpl": 4
+},
+{
+"ht": 11,
+"ln": 2,
+"name": "ปรัตถกร ชัยกิจ",
+"age": 13,
+"team": "3J Swim",
+"en": "Parattakorn Chaiyakit",
+"code": "TJSC",
+"fin": "2:35.54",
+"hpl": 2
+},
+{
+"ht": 11,
+"ln": 3,
+"name": "ตะวัน ตั้งสกุลเจริญพิพัฒน์",
+"age": 11,
+"team": "ฉลามสมุย",
+"en": "Tawan Tangsakuljaroenphip-",
+"code": "CSSC",
+"fin": "2:48.19",
+"hpl": 8
+},
+{
+"ht": 11,
+"ln": 4,
+"name": "ภานิภัค เฉลิมวิชย์วรกุล",
+"age": 10,
+"team": "KIS Barracudas",
+"en": "Panipak Chalermwitvorakul",
+"code": "KIS",
+"fin": "2:50.17",
+"hpl": 9
+},
+{
+"ht": 11,
+"ln": 5,
+"name": "Henley Kovshoff",
+"age": 11,
+"team": "ธัญญปุระ",
+"en": "Henley Kovshoff",
+"code": "TPC",
+"fin": "2:33.73",
+"hpl": 1
+},
+{
+"ht": 11,
+"ln": 6,
+"name": "ธนกร นุ่นพังยาง",
+"age": 12,
+"team": "KAN Swim",
+"en": "Thanakorn Nunpangyang",
+"code": "KAN",
+"fin": "2:43.31",
+"hpl": 6
+},
+{
+"ht": 11,
+"ln": 7,
+"name": "วรพัทธ์ ชอบผล",
+"age": 11,
+"team": "สมาคม",
+"en": "Woraphat Chobpol",
+"code": "TASA",
+"fin": "2:45.26",
+"hpl": 7
+},
+{
+"ht": 11,
+"ln": 8,
+"name": "ธนภัทร มีมะแม",
+"age": 14,
+"team": "ศรีอรุโณทัย",
+"en": "Thanaphat Meemamae",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"35.33",
+"35.33"
+],
+[
+100,
+"-",
+"-"
+],
+[
+150,
+"1:58.88",
+"-"
+],
+[
+200,
+"2:42.76",
+"43.88"
+]
+],
+"agn": 2,
+"fin": "2:42.76",
+"hpl": 5
+},
+{
+"ht": 11,
+"ln": 9,
+"name": "ธนเทพ นะนิล",
+"age": 12,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Tanathep Nanin",
+"code": "HSC",
+"fin": "2:37.74",
+"hpl": 3
 }
 ],
 "live": true,
