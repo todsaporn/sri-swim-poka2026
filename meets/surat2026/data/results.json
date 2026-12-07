@@ -69631,7 +69631,7 @@
 "339": {
 "ev": 339,
 "rec": null,
-"printed": "2026-12-07T14:15+07:00",
+"printed": "2026-12-07T14:19+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -70012,7 +70012,7 @@
 "44.73"
 ]
 ],
-"agn": 26,
+"agn": 31,
 "fin": "3:14.37",
 "hpl": 5
 },
@@ -70047,7 +70047,7 @@
 "41.78"
 ]
 ],
-"agn": 16,
+"agn": 17,
 "fin": "2:56.35",
 "hpl": 1
 },
@@ -70234,7 +70234,7 @@
 "42.94"
 ]
 ],
-"agn": 26,
+"agn": 31,
 "fin": "3:08.16",
 "hpl": 8
 },
@@ -70422,6 +70422,105 @@
 "en": "TANAKON SAELAI",
 "code": "MRSC",
 "fin": "NS"
+},
+{
+"ht": 9,
+"ln": 1,
+"name": "พัชรไชย ลีละวาณิชย์",
+"age": 12,
+"team": "ทบ นครตรัง",
+"en": "Patcharachai Leelawanit",
+"code": "TRG",
+"fin": "2:51.28",
+"hpl": 7
+},
+{
+"ht": 9,
+"ln": 2,
+"name": "ปัณณธร ทองนิ่ม",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "pannathon thongnim",
+"code": "HSC",
+"fin": "2:43.49",
+"hpl": 1
+},
+{
+"ht": 9,
+"ln": 3,
+"name": "ศุภสัณห์ น้อมสุวรรณศรี",
+"age": 13,
+"team": "สภอ ระนอง",
+"en": "Suphasan Nomsuwannasri",
+"code": "RPSC",
+"fin": "2:50.40",
+"hpl": 6
+},
+{
+"ht": 9,
+"ln": 4,
+"name": "พิชัยยุทธ ยุทธพิชัยนาวิน",
+"age": 12,
+"team": "จอยทูสวิม",
+"en": "Pichaiyut Yutthapichainawin",
+"code": "JTS",
+"fin": "2:43.73",
+"hpl": 3
+},
+{
+"ht": 9,
+"ln": 5,
+"name": "Jamie Schmidt",
+"age": 10,
+"team": "ธัญญปุระ",
+"en": "Jamie Schmidt",
+"code": "TPC",
+"fin": "3:05.63",
+"hpl": 9
+},
+{
+"ht": 9,
+"ln": 6,
+"name": "ปุณณวิชญ์ ปานพรหมมินทร์",
+"age": 10,
+"team": "สภอ ระนอง",
+"en": "Punnawich Panprommin",
+"code": "RPSC",
+"fin": "2:47.00",
+"hpl": 4
+},
+{
+"ht": 9,
+"ln": 7,
+"name": "กรวิชญ์ อุปริมณฑล",
+"age": 10,
+"team": "อุ่นรัก สมุย",
+"en": "Korawich Uparimonthon",
+"code": "ORKS",
+"fin": "2:43.64",
+"hpl": 2
+},
+{
+"ht": 9,
+"ln": 8,
+"name": "ชิติพัทธ์ สัมฤทธิ์กุลชัย",
+"age": 10,
+"team": "อุ่นรัก สมุย",
+"en": "Chitiphat Soamritkulchai",
+"code": "ORKS",
+"fin": "2:48.10",
+"hpl": 5
+},
+{
+"ht": 9,
+"ln": 9,
+"name": "ดนุวิช ชูแก้ว",
+"age": 10,
+"team": "ศวมอ",
+"en": "Danuwich Chookaew",
+"code": "PSUSC",
+"fin": "2:59.25",
+"hpl": 8
 }
 ],
 "live": true,
