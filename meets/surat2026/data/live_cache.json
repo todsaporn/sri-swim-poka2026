@@ -66827,5 +66827,265 @@
 }
 ],
 "at": "2026-12-07T12:13+07:00"
+},
+"331": {
+"final": false,
+"det": true,
+"rows": [
+{
+"ht": 1,
+"ln": 2,
+"name": "วรัญญาภา น้ำเพชร",
+"age": 9,
+"team": "3J Swim",
+"en": "Warunyapa Namphet",
+"code": "TJSC",
+"fin": "3:10.17",
+"hpl": 4,
+"pl": 15,
+"pts": 0
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "สเตฟาลา ยัตสเควิช",
+"age": 9,
+"team": "สมุย ดอลฟิน",
+"en": "Stefania Yatskevich",
+"code": "SMD",
+"fin": "NS"
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "ชญานุช มีชัย",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "Chayanuch Meechai",
+"code": "SSC",
+"sp": [
+[
+50,
+"1:13.94",
+"1:13.94"
+],
+[
+100,
+"2:36.03",
+"1:22.09"
+]
+],
+"agn": 15,
+"fin": "2:36.03",
+"hpl": 3,
+"pl": 14,
+"pts": 0,
+"lvl": "ทองแดง"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "อัญญาดา วัฒนชนม์",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "ANYADA WATTHANACHON",
+"code": "SSC",
+"sp": [
+[
+50,
+"1:05.74",
+"1:05.74"
+],
+[
+100,
+"2:22.99",
+"1:17.25"
+]
+],
+"agn": 15,
+"fin": "2:22.99",
+"hpl": 2,
+"pl": 11,
+"pts": 0,
+"lvl": "เงิน"
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "กชพร ชูวิจิตต์",
+"age": 9,
+"team": "ว่ายน้ำสตูล",
+"en": "Kotchaphon Chuwichit",
+"code": "STN",
+"fin": "2:01.44",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G",
+"lvl": "ทอง"
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "ณัฐกฤตา สุขขัง",
+"age": 9,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Nattakitta Sukkhang",
+"code": "KRUO",
+"fin": "2:14.99",
+"hpl": 3,
+"pl": 7,
+"pts": 4,
+"lvl": "ทองแดง"
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "Kano Sugawara",
+"age": 9,
+"team": "ธัญญปุระ",
+"en": "Kano Sugawara",
+"code": "TPC",
+"fin": "2:11.98",
+"hpl": 2,
+"pl": 4,
+"pts": 7,
+"lvl": "เงิน"
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "กรกมล มรรคาเขต",
+"age": 9,
+"team": "ว่ายน้ำสตูล",
+"en": "Konkamon Madkaket",
+"code": "STN",
+"fin": "2:19.88",
+"hpl": 4,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "วรฤทัย เวียงพัฒนา",
+"age": 9,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Vorarutai Wiangphattana",
+"code": "KRUO",
+"fin": "2:06.73",
+"hpl": 1,
+"pl": 3,
+"pts": 10,
+"pod": "B",
+"lvl": "ทอง"
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "รินรดา ภูธรภักดี",
+"age": 9,
+"team": "เบญจมราชูทิศ",
+"en": "Rinrada Pootornpakdee",
+"code": "BMS",
+"fin": "NS"
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "ธัญสิริ แผ้วพันธ์ชู",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Thanyasiri Paewpanchoo",
+"code": "PSC",
+"fin": "2:31.61",
+"hpl": 5,
+"pl": 13,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 2,
+"name": "ณัชธิดา จันทร์สาย",
+"age": 9,
+"team": "3J Swim",
+"en": "Natthida Jansai",
+"code": "TJSC",
+"fin": "2:27.85",
+"hpl": 6,
+"pl": 12,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 3,
+"name": "ปารมี นรสิงห์",
+"age": 9,
+"team": "3J Swim",
+"en": "Paramee Norasing",
+"code": "TJSC",
+"fin": "2:13.45",
+"hpl": 2,
+"pl": 5,
+"pts": 6,
+"lvl": "เงิน"
+},
+{
+"ht": 3,
+"ln": 4,
+"name": "พิพรรษพร สุขเปรม",
+"age": 9,
+"team": "ศวมอ",
+"en": "Piphatporn Sukpram",
+"code": "PSUSC",
+"fin": "2:02.03",
+"hpl": 1,
+"pl": 2,
+"pts": 15,
+"pod": "S",
+"lvl": "ทอง"
+},
+{
+"ht": 3,
+"ln": 5,
+"name": "ปุณญาวดี นุ่นสุข",
+"age": 9,
+"team": "ว่ายน้ำปัตตานี",
+"en": "Punyawadee Nunsuk",
+"code": "PTNSC",
+"fin": "2:17.95",
+"hpl": 5,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 3,
+"ln": 6,
+"name": "ศุภรภัทร เทพชนะ",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "supornpath thepchana",
+"code": "PSC",
+"fin": "2:15.02",
+"hpl": 4,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 3,
+"ln": 7,
+"name": "พิมพ์กุล วิทยสมบูรณ์",
+"age": 9,
+"team": "พีอี สวิมมิ่ง",
+"en": "Pimkul Wittayasomboon",
+"code": "PEST",
+"fin": "2:14.67",
+"hpl": 3,
+"pl": 6,
+"pts": 5,
+"lvl": "ทองแดง"
+}
+],
+"at": "2026-12-07T12:57+07:00"
 }
 }
