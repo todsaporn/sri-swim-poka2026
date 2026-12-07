@@ -1,18 +1,23 @@
 {
-"at": "2026-12-07T11:44+07:00",
-"last": 324,
-"nxt": 325,
+"at": "2026-12-07T11:48+07:00",
+"cur": {
+"ev": 326,
+"done": 3,
+"n": 28,
+"heat": 1,
+"of": 4
+},
 "club": {
 "n": 42,
 "rk": 22,
-"p": 148,
-"after": 324,
+"p": 153,
+"after": 325,
 "top": [
 {
 "rk": 1,
 "n": "Oonrak Koh Samui Swim Team",
 "c": "ORKS",
-"p": 2282
+"p": 2307
 },
 {
 "rk": 2,
@@ -28,15 +33,15 @@
 },
 {
 "rk": 4,
-"n": "Water sport of Phangnga",
-"c": "WSP",
-"p": 982
+"n": "Joy to swim",
+"c": "JTS",
+"p": 1000
 },
 {
 "rk": 5,
-"n": "Joy to swim",
-"c": "JTS",
-"p": 978
+"n": "Water sport of Phangnga",
+"c": "WSP",
+"p": 985
 }
 ]
 }
