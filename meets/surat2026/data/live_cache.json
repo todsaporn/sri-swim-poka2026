@@ -69161,7 +69161,7 @@
 "at": "2026-12-07T13:50+07:00"
 },
 "339": {
-"final": false,
+"final": true,
 "det": true,
 "rows": [
 {
@@ -69173,7 +69173,9 @@
 "en": "Jiraphat Naowarat",
 "code": "BMS",
 "fin": "3:49.71",
-"hpl": 3
+"hpl": 3,
+"pl": 42,
+"pts": 0
 },
 {
 "ht": 1,
@@ -69184,7 +69186,9 @@
 "en": "Benjamin nicholas Barry",
 "code": "TRG",
 "fin": "3:29.47",
-"hpl": 2
+"hpl": 2,
+"pl": 36,
+"pts": 0
 },
 {
 "ht": 1,
@@ -69195,7 +69199,9 @@
 "en": "Thechaya Kowitaya",
 "code": "PSUSC",
 "fin": "3:01.97",
-"hpl": 1
+"hpl": 1,
+"pl": 22,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69206,7 +69212,9 @@
 "en": "Suraphat Keawdam",
 "code": "TRG",
 "fin": "3:12.99",
-"hpl": 4
+"hpl": 4,
+"pl": 30,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69217,7 +69225,9 @@
 "en": "Noppatee Aiedjuree",
 "code": "TRG",
 "fin": "3:16.41",
-"hpl": 5
+"hpl": 5,
+"pl": 32,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69228,7 +69238,9 @@
 "en": "Supawit Wachasit",
 "code": "PSUSC",
 "fin": "3:10.04",
-"hpl": 3
+"hpl": 3,
+"pl": 29,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69239,7 +69251,9 @@
 "en": "Phanuwish Kaewsawang",
 "code": "PEST",
 "fin": "3:41.00",
-"hpl": 8
+"hpl": 8,
+"pl": 39,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69250,7 +69264,9 @@
 "en": "Karn Thabsuwan",
 "code": "SONE",
 "fin": "2:54.16",
-"hpl": 1
+"hpl": 1,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69261,7 +69277,9 @@
 "en": "Elijah Villa Pongpallop",
 "code": "POKA",
 "fin": "3:37.60",
-"hpl": 7
+"hpl": 7,
+"pl": 38,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69272,7 +69290,9 @@
 "en": "Thanakrit Kammane",
 "code": "TSSC",
 "fin": "2:54.69",
-"hpl": 2
+"hpl": 2,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69283,7 +69303,9 @@
 "en": "Ratpinan Kotsaha",
 "code": "PEST",
 "fin": "3:21.84",
-"hpl": 6
+"hpl": 6,
+"pl": 35,
+"pts": 0
 },
 {
 "ht": 2,
@@ -69294,7 +69316,9 @@
 "en": "Hassadin Patrak",
 "code": "POKA",
 "fin": "3:41.18",
-"hpl": 9
+"hpl": 9,
+"pl": 40,
+"pts": 0
 },
 {
 "ht": 3,
@@ -69305,7 +69329,9 @@
 "en": "sorrawit bunrat",
 "code": "PHU",
 "fin": "4:41.50",
-"hpl": 4
+"hpl": 4,
+"pl": 29,
+"pts": 0
 },
 {
 "ht": 3,
@@ -69316,7 +69342,9 @@
 "en": "jirayu kaewmangkorn",
 "code": "PHU",
 "fin": "4:48.14",
-"hpl": 5
+"hpl": 5,
+"pl": 30,
+"pts": 0
 },
 {
 "ht": 3,
@@ -69358,7 +69386,9 @@
 "en": "ChunLok Law",
 "code": "TPC",
 "fin": "3:13.16",
-"hpl": 2
+"hpl": 2,
+"pl": 26,
+"pts": 0
 },
 {
 "ht": 3,
@@ -69369,7 +69399,9 @@
 "en": "Natthadet Dettipparak",
 "code": "PSUSC",
 "fin": "3:12.55",
-"hpl": 1
+"hpl": 1,
+"pl": 25,
+"pts": 0
 },
 {
 "ht": 3,
@@ -69380,7 +69412,9 @@
 "en": "natachanon chooprom",
 "code": "PHU",
 "fin": "5:14.85",
-"hpl": 6
+"hpl": 6,
+"pl": 31,
+"pts": 0
 },
 {
 "ht": 3,
@@ -69391,7 +69425,9 @@
 "en": "kittisak sukkasam",
 "code": "HSC",
 "fin": "3:27.78",
-"hpl": 3
+"hpl": 3,
+"pl": 28,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69402,7 +69438,9 @@
 "en": "Patchara Pattanpichai",
 "code": "WSP",
 "fin": "3:01.15",
-"hpl": 4
+"hpl": 4,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69413,7 +69451,9 @@
 "en": "Kraiwish Prapaipichit",
 "code": "1ST",
 "fin": "2:32.31",
-"hpl": 1
+"hpl": 1,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69444,7 +69484,9 @@
 "en": "Bunyasak SungKong",
 "code": "HSC",
 "fin": "2:51.79",
-"hpl": 3
+"hpl": 3,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69455,7 +69497,9 @@
 "en": "Pasathorn Tammawongsa",
 "code": "HSC",
 "fin": "3:16.92",
-"hpl": 5
+"hpl": 5,
+"pl": 33,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69466,7 +69510,9 @@
 "en": "Jirut Kanchanamethakul",
 "code": "HSC",
 "fin": "3:21.94",
-"hpl": 6
+"hpl": 6,
+"pl": 27,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69477,7 +69523,9 @@
 "en": "Pittinan Monchan",
 "code": "WSP",
 "fin": "2:42.43",
-"hpl": 2
+"hpl": 2,
+"pl": 22,
+"pts": 0
 },
 {
 "ht": 4,
@@ -69498,7 +69546,9 @@
 "en": "Hutsanai Boonkongsre",
 "code": "HSC",
 "fin": "3:05.11",
-"hpl": 3
+"hpl": 3,
+"pl": 23,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69509,7 +69559,9 @@
 "en": "Pichet Oakhaput",
 "code": "CS",
 "fin": "3:18.98",
-"hpl": 6
+"hpl": 6,
+"pl": 34,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69544,7 +69596,9 @@
 ],
 "agn": 42,
 "fin": "3:14.37",
-"hpl": 5
+"hpl": 5,
+"pl": 31,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69579,7 +69633,9 @@
 ],
 "agn": 32,
 "fin": "2:56.35",
-"hpl": 1
+"hpl": 1,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69590,7 +69646,9 @@
 "en": "Nattthaphat Nutcharin",
 "code": "CYS",
 "fin": "3:31.88",
-"hpl": 7
+"hpl": 7,
+"pl": 37,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69601,7 +69659,9 @@
 "en": "Witchaya Wiwattananon",
 "code": "TRG",
 "fin": "3:05.67",
-"hpl": 4
+"hpl": 4,
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69612,7 +69672,9 @@
 "en": "Natthakhun Khonpet",
 "code": "WSP",
 "fin": "3:04.76",
-"hpl": 2
+"hpl": 2,
+"pl": 25,
+"pts": 0
 },
 {
 "ht": 5,
@@ -69633,7 +69695,9 @@
 "en": "natapat Chantharat",
 "code": "PSC",
 "fin": "3:41.84",
-"hpl": 8
+"hpl": 8,
+"pl": 41,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69644,7 +69708,9 @@
 "en": "Nontapat Sopigul",
 "code": "TJSC",
 "fin": "3:19.41",
-"hpl": 7
+"hpl": 7,
+"pl": 26,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69655,7 +69721,9 @@
 "en": "Pilinthaphat S",
 "code": "PSC",
 "fin": "2:55.56",
-"hpl": 2
+"hpl": 2,
+"pl": 25,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69676,7 +69744,9 @@
 "en": "Thananthas Sodarak",
 "code": "PKT",
 "fin": "3:02.04",
-"hpl": 3
+"hpl": 3,
+"pl": 22,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69687,7 +69757,9 @@
 "en": "A Necha Madkaket",
 "code": "STN",
 "fin": "2:50.87",
-"hpl": 1
+"hpl": 1,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69698,7 +69770,9 @@
 "en": "Supakrit Hokhua",
 "code": "CS",
 "fin": "3:06.40",
-"hpl": 4
+"hpl": 4,
+"pl": 24,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69709,7 +69783,9 @@
 "en": "Nuttanan Suttichan",
 "code": "SONE",
 "fin": "3:20.72",
-"hpl": 8
+"hpl": 8,
+"pl": 27,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69720,7 +69796,9 @@
 "en": "Kritsadin Jadpratum",
 "code": "ORKS",
 "fin": "3:12.69",
-"hpl": 6
+"hpl": 6,
+"pl": 24,
+"pts": 0
 },
 {
 "ht": 6,
@@ -69731,7 +69809,9 @@
 "en": "Kantaphol Chiwamongkhonkarn",
 "code": "PSC",
 "fin": "3:07.62",
-"hpl": 5
+"hpl": 5,
+"pl": 27,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69766,7 +69846,9 @@
 ],
 "agn": 42,
 "fin": "3:08.16",
-"hpl": 8
+"hpl": 8,
+"pl": 28,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69777,7 +69859,9 @@
 "en": "thanwa T",
 "code": "TRG",
 "fin": "2:52.35",
-"hpl": 2
+"hpl": 2,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69788,7 +69872,9 @@
 "en": "Thanin Boonklung",
 "code": "SONE",
 "fin": "2:54.78",
-"hpl": 3
+"hpl": 3,
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69799,7 +69885,9 @@
 "en": "Patcharapon Pannarai",
 "code": "WSP",
 "fin": "3:04.04",
-"hpl": 7
+"hpl": 7,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69810,7 +69898,9 @@
 "en": "Kasidit Deephan",
 "code": "PSUSC",
 "fin": "2:50.05",
-"hpl": 1
+"hpl": 1,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69821,7 +69911,9 @@
 "en": "Aut Mahathaninwong",
 "code": "SONE",
 "fin": "3:03.43",
-"hpl": 6
+"hpl": 6,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69832,7 +69924,9 @@
 "en": "Anawin Chimwai",
 "code": "JUSP",
 "fin": "2:58.02",
-"hpl": 4
+"hpl": 4,
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69843,7 +69937,9 @@
 "en": "phakin kansuwan",
 "code": "PEST",
 "fin": "3:03.16",
-"hpl": 5
+"hpl": 5,
+"pl": 23,
+"pts": 0
 },
 {
 "ht": 7,
@@ -69854,7 +69950,9 @@
 "en": "Puttiwat Chankal",
 "code": "JTS",
 "fin": "3:16.01",
-"hpl": 9
+"hpl": 9,
+"pl": 25,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69865,7 +69963,9 @@
 "en": "Atiwit Ratchanut",
 "code": "PYP",
 "fin": "3:06.18",
-"hpl": 7
+"hpl": 7,
+"pl": 22,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69876,7 +69976,9 @@
 "en": "Thanakit Boonklung",
 "code": "SONE",
 "fin": "2:56.64",
-"hpl": 5
+"hpl": 5,
+"pl": 26,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69887,7 +69989,9 @@
 "en": "Anat Chotinaruemol",
 "code": "JUSP",
 "fin": "2:56.31",
-"hpl": 4
+"hpl": 4,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69908,7 +70012,9 @@
 "en": "Jaruvit Disaro",
 "code": "TRG",
 "fin": "3:04.12",
-"hpl": 6
+"hpl": 6,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69919,7 +70025,9 @@
 "en": "Gunn Sud-on",
 "code": "SKRU",
 "fin": "2:53.61",
-"hpl": 3
+"hpl": 3,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69930,7 +70038,9 @@
 "en": "Thanapat Yangleng",
 "code": "WSP",
 "fin": "2:40.33",
-"hpl": 1
+"hpl": 1,
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69941,7 +70051,9 @@
 "en": "Punyawat Chunhaviriyakul",
 "code": "TSSC",
 "fin": "2:48.54",
-"hpl": 2
+"hpl": 2,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 8,
@@ -69962,7 +70074,9 @@
 "en": "Patcharachai Leelawanit",
 "code": "TRG",
 "fin": "2:51.28",
-"hpl": 7
+"hpl": 7,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 9,
@@ -69973,7 +70087,9 @@
 "en": "pannathon thongnim",
 "code": "HSC",
 "fin": "2:43.49",
-"hpl": 1
+"hpl": 1,
+"pl": 8,
+"pts": 3
 },
 {
 "ht": 9,
@@ -69984,7 +70100,9 @@
 "en": "Suphasan Nomsuwannasri",
 "code": "RPSC",
 "fin": "2:50.40",
-"hpl": 6
+"hpl": 6,
+"pl": 24,
+"pts": 0
 },
 {
 "ht": 9,
@@ -69995,7 +70113,9 @@
 "en": "Pichaiyut Yutthapichainawin",
 "code": "JTS",
 "fin": "2:43.73",
-"hpl": 3
+"hpl": 3,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 9,
@@ -70006,7 +70126,9 @@
 "en": "Jamie Schmidt",
 "code": "TPC",
 "fin": "3:05.63",
-"hpl": 9
+"hpl": 9,
+"pl": 26,
+"pts": 0
 },
 {
 "ht": 9,
@@ -70017,7 +70139,9 @@
 "en": "Punnawich Panprommin",
 "code": "RPSC",
 "fin": "2:47.00",
-"hpl": 4
+"hpl": 4,
+"pl": 10,
+"pts": 1
 },
 {
 "ht": 9,
@@ -70028,7 +70152,9 @@
 "en": "Korawich Uparimonthon",
 "code": "ORKS",
 "fin": "2:43.64",
-"hpl": 2
+"hpl": 2,
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 9,
@@ -70039,7 +70165,9 @@
 "en": "Chitiphat Soamritkulchai",
 "code": "ORKS",
 "fin": "2:48.10",
-"hpl": 5
+"hpl": 5,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 9,
@@ -70050,7 +70178,9 @@
 "en": "Danuwich Chookaew",
 "code": "PSUSC",
 "fin": "2:59.25",
-"hpl": 8
+"hpl": 8,
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70061,7 +70191,9 @@
 "en": "Phuchai Nusuk",
 "code": "TJSC",
 "fin": "2:34.79",
-"hpl": 1
+"hpl": 1,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70072,7 +70204,9 @@
 "en": "Kamonthep Matura",
 "code": "POKA",
 "fin": "3:04.73",
-"hpl": 7
+"hpl": 7,
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70083,7 +70217,9 @@
 "en": "Jirayu Wingsok",
 "code": "PYP",
 "fin": "3:03.69",
-"hpl": 6
+"hpl": 6,
+"pl": 24,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70094,7 +70230,9 @@
 "en": "Putipong Sae tang",
 "code": "BTS",
 "fin": "2:52.31",
-"hpl": 5
+"hpl": 5,
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70105,7 +70243,9 @@
 "en": "Thanapad Bryan Segers",
 "code": "ORKS",
 "fin": "2:46.62",
-"hpl": 3
+"hpl": 3,
+"pl": 10,
+"pts": 1
 },
 {
 "ht": 10,
@@ -70116,7 +70256,9 @@
 "en": "Phutawan On-wan",
 "code": "STN",
 "fin": "2:36.73",
-"hpl": 2
+"hpl": 2,
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 10,
@@ -70127,7 +70269,9 @@
 "en": "Phichaiphat Thammmachat",
 "code": "POKA",
 "fin": "2:46.88",
-"hpl": 4
+"hpl": 4,
+"pl": 23,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70138,7 +70282,9 @@
 "en": "Jirat Suwanpan",
 "code": "TJSC",
 "fin": "3:08.18",
-"hpl": 8
+"hpl": 8,
+"pl": 23,
+"pts": 0
 },
 {
 "ht": 10,
@@ -70159,7 +70305,9 @@
 "en": "warinthon Popeeranon",
 "code": "PSC",
 "fin": "2:39.21",
-"hpl": 4
+"hpl": 4,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 11,
@@ -70170,7 +70318,9 @@
 "en": "Parattakorn Chaiyakit",
 "code": "TJSC",
 "fin": "2:35.54",
-"hpl": 2
+"hpl": 2,
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 11,
@@ -70181,7 +70331,9 @@
 "en": "Tawan Tangsakuljaroenphip-",
 "code": "CSSC",
 "fin": "2:48.19",
-"hpl": 8
+"hpl": 8,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 11,
@@ -70192,7 +70344,9 @@
 "en": "Panipak Chalermwitvorakul",
 "code": "KIS",
 "fin": "2:50.17",
-"hpl": 9
+"hpl": 9,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 11,
@@ -70203,7 +70357,9 @@
 "en": "Henley Kovshoff",
 "code": "TPC",
 "fin": "2:33.73",
-"hpl": 1
+"hpl": 1,
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 11,
@@ -70214,7 +70370,9 @@
 "en": "Thanakorn Nunpangyang",
 "code": "KAN",
 "fin": "2:43.31",
-"hpl": 6
+"hpl": 6,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 11,
@@ -70258,9 +70416,11 @@
 "43.88"
 ]
 ],
-"agn": 15,
+"agn": 19,
 "fin": "2:42.76",
-"hpl": 5
+"hpl": 5,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 11,
@@ -70271,7 +70431,9 @@
 "en": "Tanathep Nanin",
 "code": "HSC",
 "fin": "2:37.74",
-"hpl": 3
+"hpl": 3,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 12,
@@ -70282,7 +70444,9 @@
 "en": "Chanathon Tongleung",
 "code": "CS",
 "fin": "2:35.70",
-"hpl": 2
+"hpl": 2,
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 12,
@@ -70293,7 +70457,9 @@
 "en": "Nopphawat Petkul",
 "code": "JTS",
 "fin": "2:44.17",
-"hpl": 4
+"hpl": 4,
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 12,
@@ -70304,7 +70470,9 @@
 "en": "Danish Rebkhuankhiam",
 "code": "STN",
 "fin": "2:54.45",
-"hpl": 7
+"hpl": 7,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 12,
@@ -70315,7 +70483,9 @@
 "en": "Komchat Tawakul",
 "code": "PSUSC",
 "fin": "2:44.76",
-"hpl": 5
+"hpl": 5,
+"pl": 8,
+"pts": 3
 },
 {
 "ht": 12,
@@ -70326,7 +70496,9 @@
 "en": "Ingkarat Wiseswong",
 "code": "KIS",
 "fin": "2:39.18",
-"hpl": 3
+"hpl": 3,
+"pl": 6,
+"pts": 5
 },
 {
 "ht": 12,
@@ -70337,7 +70509,9 @@
 "en": "Natnan Kanittanam",
 "code": "PPSC",
 "fin": "2:47.59",
-"hpl": 6
+"hpl": 6,
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 12,
@@ -70368,7 +70542,9 @@
 "en": "Phongsakorn Boonkerd",
 "code": "WSP",
 "fin": "2:33.80",
-"hpl": 1
+"hpl": 1,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 13,
@@ -70379,7 +70555,9 @@
 "en": "Ronnayot Duangket",
 "code": "ORKS",
 "fin": "2:45.03",
-"hpl": 7
+"hpl": 7,
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 13,
@@ -70390,7 +70568,9 @@
 "en": "Punyapat Sangpud",
 "code": "PSC",
 "fin": "2:28.18",
-"hpl": 1
+"hpl": 1,
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 13,
@@ -70401,7 +70581,9 @@
 "en": "Nachat Thungmanee",
 "code": "TRG",
 "fin": "2:31.12",
-"hpl": 3
+"hpl": 3,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 13,
@@ -70412,7 +70594,9 @@
 "en": "Tinnaphop Eakpanit",
 "code": "PSUSC",
 "fin": "2:29.49",
-"hpl": 2
+"hpl": 2,
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 13,
@@ -70433,7 +70617,9 @@
 "en": "Dorothy Prampree",
 "code": "WSP",
 "fin": "2:33.34",
-"hpl": 4
+"hpl": 4,
+"pl": 4,
+"pts": 7
 },
 {
 "ht": 13,
@@ -70444,7 +70630,9 @@
 "en": "NIKITА SHCHENNIKOV",
 "code": "PCH",
 "fin": "2:36.76",
-"hpl": 5
+"hpl": 5,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 13,
@@ -70455,7 +70643,9 @@
 "en": "KRITTIPAT CHAROENPHOL",
 "code": "ORKS",
 "fin": "2:41.66",
-"hpl": 6
+"hpl": 6,
+"pl": 22,
+"pts": 0
 },
 {
 "ht": 13,
@@ -70466,7 +70656,9 @@
 "en": "Jaruwit Nilbodee",
 "code": "ORKS",
 "fin": "2:47.52",
-"hpl": 8
+"hpl": 8,
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 14,
@@ -70477,7 +70669,9 @@
 "en": "Patcharawong Charuphrukphan",
 "code": "TSSC",
 "fin": "2:35.16",
-"hpl": 7
+"hpl": 7,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 14,
@@ -70512,7 +70706,10 @@
 ],
 "agn": 42,
 "fin": "2:33.23",
-"hpl": 5
+"hpl": 5,
+"pl": 3,
+"pts": 10,
+"pod": "B"
 },
 {
 "ht": 14,
@@ -70523,7 +70720,9 @@
 "en": "Prissadee Rattanagoson",
 "code": "HSC",
 "fin": "2:28.54",
-"hpl": 2
+"hpl": 2,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 14,
@@ -70534,7 +70733,9 @@
 "en": "Natthaphat Rattanaseewong",
 "code": "POKA",
 "fin": "2:32.61",
-"hpl": 4
+"hpl": 4,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 14,
@@ -70545,7 +70746,9 @@
 "en": "Alberto Chansak Capellino",
 "code": "PCH",
 "fin": "2:34.96",
-"hpl": 6
+"hpl": 6,
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 14,
@@ -70556,7 +70759,9 @@
 "en": "Dethpapon Rungmee",
 "code": "KAN",
 "fin": "2:28.35",
-"hpl": 1
+"hpl": 1,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 14,
@@ -70567,7 +70772,9 @@
 "en": "Taentham Phiphitkun",
 "code": "1ST",
 "fin": "2:36.57",
-"hpl": 9
+"hpl": 9,
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 14,
@@ -70578,7 +70785,9 @@
 "en": "Master Paphangkon Jindapon",
 "code": "PSUSC",
 "fin": "2:36.36",
-"hpl": 8
+"hpl": 8,
+"pl": 6,
+"pts": 5
 },
 {
 "ht": 14,
@@ -70589,7 +70798,9 @@
 "en": "Songkran Wetprasit",
 "code": "JTS",
 "fin": "2:32.50",
-"hpl": 3
+"hpl": 3,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 15,
@@ -70600,7 +70811,9 @@
 "en": "Thanakrit Kankaew",
 "code": "TRG",
 "fin": "2:21.91",
-"hpl": 1
+"hpl": 1,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 15,
@@ -70633,9 +70846,11 @@
 "35.63"
 ]
 ],
-"agn": 15,
+"agn": 19,
 "fin": "2:33.31",
-"hpl": 7
+"hpl": 7,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 15,
@@ -70646,7 +70861,9 @@
 "en": "Teewasit Thongwilai",
 "code": "PSUSC",
 "fin": "2:32.65",
-"hpl": 6
+"hpl": 6,
+"pl": 4,
+"pts": 7
 },
 {
 "ht": 15,
@@ -70657,7 +70874,9 @@
 "en": "Mahesak Aengchun",
 "code": "KBST",
 "fin": "2:21.96",
-"hpl": 2
+"hpl": 2,
+"pl": 10,
+"pts": 1
 },
 {
 "ht": 15,
@@ -70668,7 +70887,10 @@
 "en": "Apiwich Karnwijit",
 "code": "JTS",
 "fin": "2:26.84",
-"hpl": 3
+"hpl": 3,
+"pl": 1,
+"pts": 25,
+"pod": "G"
 },
 {
 "ht": 15,
@@ -70679,7 +70901,9 @@
 "en": "Yanke Wang",
 "code": "TPC",
 "fin": "2:28.74",
-"hpl": 5
+"hpl": 5,
+"pl": 8,
+"pts": 3
 },
 {
 "ht": 15,
@@ -70700,7 +70924,9 @@
 "en": "Thanakrit Heepphet",
 "code": "RPSC",
 "fin": "2:37.40",
-"hpl": 8
+"hpl": 8,
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 15,
@@ -70711,7 +70937,9 @@
 "en": "Napakhin Chantakun",
 "code": "PSC",
 "fin": "2:28.33",
-"hpl": 4
+"hpl": 4,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70722,7 +70950,9 @@
 "en": "Neo Vechmongkol",
 "code": "KAN",
 "fin": "2:23.49",
-"hpl": 2
+"hpl": 2,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70733,7 +70963,9 @@
 "en": "Komjak Tawakul",
 "code": "PSUSC",
 "fin": "2:38.26",
-"hpl": 9
+"hpl": 9,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70744,7 +70976,9 @@
 "en": "Saranyapong Chaisit",
 "code": "KRUO",
 "fin": "2:24.52",
-"hpl": 3
+"hpl": 3,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70755,7 +70989,9 @@
 "en": "Pavarut Sunpechvittaya",
 "code": "JTS",
 "fin": "2:27.12",
-"hpl": 4
+"hpl": 4,
+"pl": 6,
+"pts": 5
 },
 {
 "ht": 16,
@@ -70766,7 +71002,9 @@
 "en": "Wuttipat Poonpakdee",
 "code": "BTS",
 "fin": "2:27.21",
-"hpl": 5
+"hpl": 5,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70777,7 +71015,9 @@
 "en": "Tonnam Wongsritrang",
 "code": "TRG",
 "fin": "2:22.81",
-"hpl": 1
+"hpl": 1,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70788,7 +71028,9 @@
 "en": "Wanraya Dechapisuth",
 "code": "SKRU",
 "fin": "2:29.11",
-"hpl": 6
+"hpl": 6,
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 16,
@@ -70799,7 +71041,9 @@
 "en": "Atinat Sarntawanpas",
 "code": "1ST",
 "fin": "2:31.08",
-"hpl": 7
+"hpl": 7,
+"pl": 10,
+"pts": 1
 },
 {
 "ht": 16,
@@ -70810,7 +71054,10 @@
 "en": "Krittapas Junpan",
 "code": "KRUO",
 "fin": "2:31.75",
-"hpl": 8
+"hpl": 8,
+"pl": 3,
+"pts": 10,
+"pod": "B"
 },
 {
 "ht": 17,
@@ -70821,7 +71068,10 @@
 "en": "Thitthamon Thongnag",
 "code": "JTS",
 "fin": "2:27.07",
-"hpl": 7
+"hpl": 7,
+"pl": 2,
+"pts": 15,
+"pod": "S"
 },
 {
 "ht": 17,
@@ -70832,7 +71082,9 @@
 "en": "Tapakorn Na Ayutthaya",
 "code": "WSP",
 "fin": "2:25.12",
-"hpl": 5
+"hpl": 5,
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 17,
@@ -70843,7 +71095,9 @@
 "en": "Pachara Bunyapaluck",
 "code": "TRG",
 "fin": "2:31.40",
-"hpl": 8
+"hpl": 8,
+"pl": 21,
+"pts": 0
 },
 {
 "ht": 17,
@@ -70854,7 +71108,9 @@
 "en": "Piyawat Chankal",
 "code": "JTS",
 "fin": "2:25.80",
-"hpl": 6
+"hpl": 6,
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 17,
@@ -70865,7 +71121,9 @@
 "en": "Chawanwit Nakkaew",
 "code": "KBST",
 "fin": "2:19.93",
-"hpl": 2
+"hpl": 2,
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 17,
@@ -70876,7 +71134,9 @@
 "en": "Pavel Khristenko",
 "code": "TPC",
 "fin": "2:13.57",
-"hpl": 1
+"hpl": 1,
+"pl": 4,
+"pts": 7
 },
 {
 "ht": 17,
@@ -70887,7 +71147,9 @@
 "en": "Achirapol Songmuang",
 "code": "JTS",
 "fin": "2:20.63",
-"hpl": 3
+"hpl": 3,
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 17,
@@ -70898,7 +71160,10 @@
 "en": "Bhumipat Sommart",
 "code": "KIS",
 "fin": "2:24.89",
-"hpl": 4
+"hpl": 4,
+"pl": 1,
+"pts": 25,
+"pod": "G"
 },
 {
 "ht": 17,
@@ -70909,7 +71174,10 @@
 "en": "Krittachai Taemtopol",
 "code": "JTS",
 "fin": "2:32.02",
-"hpl": 9
+"hpl": 9,
+"pl": 2,
+"pts": 15,
+"pod": "S"
 },
 {
 "ht": 18,
@@ -70920,7 +71188,10 @@
 "en": "Pannatorn Tussanapanu",
 "code": "JTS",
 "fin": "2:22.88",
-"hpl": 5
+"hpl": 5,
+"pl": 3,
+"pts": 10,
+"pod": "B"
 },
 {
 "ht": 18,
@@ -70931,7 +71202,9 @@
 "en": "Sakonlawat Srijating",
 "code": "KBST",
 "fin": "2:23.37",
-"hpl": 6
+"hpl": 6,
+"pl": 4,
+"pts": 7
 },
 {
 "ht": 18,
@@ -70942,7 +71215,9 @@
 "en": "Kornphong Phongsupphat",
 "code": "ORKS",
 "fin": "2:16.74",
-"hpl": 1
+"hpl": 1,
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 18,
@@ -70953,7 +71228,9 @@
 "en": "Kanchaphat Amnouy",
 "code": "ORKS",
 "fin": "2:26.09",
-"hpl": 7
+"hpl": 7,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 18,
@@ -70964,7 +71241,9 @@
 "en": "Juthawat Kantakom",
 "code": "1ST",
 "fin": "2:20.33",
-"hpl": 4
+"hpl": 4,
+"pl": 10,
+"pts": 1
 },
 {
 "ht": 18,
@@ -70985,7 +71264,10 @@
 "en": "Watcharakorn Thiankham",
 "code": "ORKS",
 "fin": "2:16.98",
-"hpl": 2
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
 },
 {
 "ht": 18,
@@ -70996,7 +71278,9 @@
 "en": "Siwasit Kueaklang",
 "code": "STN",
 "fin": "2:30.02",
-"hpl": 8
+"hpl": 8,
+"pl": 20,
+"pts": 0
 },
 {
 "ht": 18,
@@ -71007,7 +71291,9 @@
 "en": "Siravich Samra",
 "code": "STN",
 "fin": "2:20.02",
-"hpl": 3
+"hpl": 3,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71018,7 +71304,9 @@
 "en": "Lorenzo Chutipon Capellino",
 "code": "PCH",
 "fin": "2:23.04",
-"hpl": 7
+"hpl": 7,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71029,7 +71317,9 @@
 "en": "Phudis Songmueang",
 "code": "WSP",
 "fin": "2:24.30",
-"hpl": 8
+"hpl": 8,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71040,7 +71330,9 @@
 "en": "Tanayot Thongdang",
 "code": "TRG",
 "fin": "2:27.71",
-"hpl": 9
+"hpl": 9,
+"pl": 19,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71051,7 +71343,9 @@
 "en": "Phichaiphusit Chamnanwet",
 "code": "TSSC",
 "fin": "2:22.97",
-"hpl": 6
+"hpl": 6,
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71062,7 +71356,9 @@
 "en": "Punjatas Sereedeeloet",
 "code": "1ST",
 "fin": "2:19.71",
-"hpl": 2
+"hpl": 2,
+"pl": 8,
+"pts": 3
 },
 {
 "ht": 19,
@@ -71073,7 +71369,9 @@
 "en": "Pichaipusit Songsee",
 "code": "KRUO",
 "fin": "2:20.70",
-"hpl": 4
+"hpl": 4,
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71084,7 +71382,9 @@
 "en": "Phattarapon Pulsawad",
 "code": "WSP",
 "fin": "2:20.27",
-"hpl": 3
+"hpl": 3,
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71095,7 +71395,9 @@
 "en": "Chawanvit Walsusrt",
 "code": "WSP",
 "fin": "2:19.46",
-"hpl": 1
+"hpl": 1,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 19,
@@ -71106,7 +71408,9 @@
 "en": "Efim Krivousov",
 "code": "TPC",
 "fin": "2:21.52",
-"hpl": 5
+"hpl": 5,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 20,
@@ -71117,7 +71421,9 @@
 "en": "Nachaphon Thongwilai",
 "code": "PSUSC",
 "fin": "2:19.12",
-"hpl": 8
+"hpl": 8,
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 20,
@@ -71128,7 +71434,10 @@
 "en": "Andrew Potapov",
 "code": "ORKS",
 "fin": "2:14.40",
-"hpl": 1
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
 },
 {
 "ht": 20,
@@ -71139,7 +71448,10 @@
 "en": "komsan peuchpon",
 "code": "PPSC",
 "fin": "2:14.81",
-"hpl": 2
+"hpl": 2,
+"pl": 1,
+"pts": 25,
+"pod": "G"
 },
 {
 "ht": 20,
@@ -71160,7 +71472,9 @@
 "en": "Sira Prompech",
 "code": "PCH",
 "fin": "2:18.43",
-"hpl": 6
+"hpl": 6,
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 20,
@@ -71171,7 +71485,10 @@
 "en": "Jinnuo Song",
 "code": "1ST",
 "fin": "2:17.74",
-"hpl": 4
+"hpl": 4,
+"pl": 2,
+"pts": 15,
+"pod": "S"
 },
 {
 "ht": 20,
@@ -71182,7 +71499,9 @@
 "en": "Phanpong Angchotiphan",
 "code": "TRG",
 "fin": "2:18.91",
-"hpl": 7
+"hpl": 7,
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 20,
@@ -71193,7 +71512,9 @@
 "en": "Sirawit Bunchuay",
 "code": "PSUSC",
 "fin": "2:17.67",
-"hpl": 3
+"hpl": 3,
+"pl": 4,
+"pts": 7
 },
 {
 "ht": 20,
@@ -71204,7 +71525,9 @@
 "en": "Sakdithat Jindum",
 "code": "PSUSC",
 "fin": "2:17.77",
-"hpl": 5
+"hpl": 5,
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 21,
@@ -71215,7 +71538,9 @@
 "en": "Phuhiran Hirankun",
 "code": "PSUSC",
 "fin": "2:23.56",
-"hpl": 7
+"hpl": 7,
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 21,
@@ -71226,7 +71551,9 @@
 "en": "Tinnapop Chuaymanee",
 "code": "JTS",
 "fin": "2:19.04",
-"hpl": 6
+"hpl": 6,
+"pl": 6,
+"pts": 5
 },
 {
 "ht": 21,
@@ -71237,7 +71564,9 @@
 "en": "Puwara Watthiwongwat",
 "code": "BMS",
 "fin": "2:15.46",
-"hpl": 3
+"hpl": 3,
+"pl": 6,
+"pts": 5
 },
 {
 "ht": 21,
@@ -71248,7 +71577,9 @@
 "en": "Tinmapat Bunsanit Suknakorn",
 "code": "TSSC",
 "fin": "2:18.67",
-"hpl": 5
+"hpl": 5,
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 21,
@@ -71259,7 +71590,9 @@
 "en": "Pondpanot Wahluang",
 "code": "BMS",
 "fin": "2:13.56",
-"hpl": 1
+"hpl": 1,
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 21,
@@ -71270,7 +71603,9 @@
 "en": "Siripanyo Trirattanaprasoet",
 "code": "TRG",
 "fin": "2:23.90",
-"hpl": 8
+"hpl": 8,
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 21,
@@ -71281,7 +71616,10 @@
 "en": "Suthad Poovanich",
 "code": "PSUSC",
 "fin": "2:17.62",
-"hpl": 4
+"hpl": 4,
+"pl": 3,
+"pts": 10,
+"pod": "B"
 },
 {
 "ht": 21,
@@ -71292,7 +71630,9 @@
 "en": "Tienprapat Santikayawakul",
 "code": "KIS",
 "fin": "2:14.55",
-"hpl": 2
+"hpl": 2,
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 21,
@@ -71303,8 +71643,359 @@
 "en": "Pasis Chuchat",
 "code": "PCH",
 "fin": "NS"
+},
+{
+"ht": 22,
+"ln": 1,
+"name": "ณัฏฐศักดิ์ อังสิริกุล",
+"age": 14,
+"team": "KIS Barracudas",
+"en": "Nattasak Angsirikul",
+"code": "KIS",
+"fin": "NS"
+},
+{
+"ht": 22,
+"ln": 2,
+"name": "ณัฐพล เกษโกศล",
+"age": 28,
+"team": "ทางน้ำพังงา",
+"en": "Nuttapol Ketkosol",
+"code": "WSP",
+"fin": "2:14.04",
+"hpl": 5,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 22,
+"ln": 3,
+"name": "สรรพัชญ์ โสมสง",
+"age": 16,
+"team": "ทบ นครตรัง",
+"en": "Sanphat Somsong",
+"code": "TRG",
+"fin": "2:13.36",
+"hpl": 3,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 22,
+"ln": 4,
+"name": "พชรพล เอกมงคลบุญมี",
+"age": 15,
+"team": "เบตงสวิม",
+"en": "Phatcharaphon Akmongkhonbunmi",
+"code": "BTS",
+"fin": "2:13.62",
+"hpl": 4,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 22,
+"ln": 5,
+"name": "Matvei Krylov",
+"age": 15,
+"team": "ธัญญปุระ",
+"en": "Matvei Krylov",
+"code": "TPC",
+"fin": "DQ"
+},
+{
+"ht": 22,
+"ln": 6,
+"name": "เสฏฐวุฒิ ศรีจะทิ้ง",
+"age": 14,
+"team": "ว่ายน้ำกระบี",
+"en": "Sattawut Srijathing",
+"code": "KBST",
+"fin": "2:10.13",
+"hpl": 1,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 22,
+"ln": 7,
+"name": "ภูริต ปริเปรมกุล",
+"age": 16,
+"team": "เบตงสวิม",
+"en": "Purit Paripremkul",
+"code": "BTS",
+"fin": "2:16.77",
+"hpl": 7,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 22,
+"ln": 8,
+"name": "เตชิต จำเริญจิตต์",
+"age": 15,
+"team": "เคเจสวิมมิ่ง",
+"en": "Techit Jumrernjitt",
+"code": "KJS",
+"fin": "2:11.07",
+"hpl": 2,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 22,
+"ln": 9,
+"name": "ยศวริศ หอมหวล",
+"age": 16,
+"team": "ทางน้ำพังงา",
+"en": "Yoswarit Homhual",
+"code": "WSP",
+"fin": "2:15.25",
+"hpl": 6,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 23,
+"ln": 1,
+"name": "Taenkhun Phiphitkun",
+"age": 15,
+"team": "F1RST",
+"en": "Taenkhun Phiphitkun",
+"code": "1ST",
+"fin": "2:10.33",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 23,
+"ln": 2,
+"name": "สิขเรศ กาพัทธพงค์",
+"age": 18,
+"team": "ศวมอ",
+"en": "Sikhared Kaphatthaphong",
+"code": "PSUSC",
+"fin": "2:12.33",
+"hpl": 9,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 23,
+"ln": 3,
+"name": "ธนาพล ดิสโร",
+"age": 17,
+"team": "ทบ นครตรัง",
+"en": "Tanapol Disaro",
+"code": "TRG",
+"fin": "2:09.66",
+"hpl": 4,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 23,
+"ln": 4,
+"name": "ปฏิภาณ พืชผล",
+"age": 15,
+"team": "ว่ายน้ำพังงา",
+"en": "patiparn peuchpon",
+"code": "PPSC",
+"fin": "2:06.28",
+"hpl": 1,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 23,
+"ln": 5,
+"name": "ปภังกร แก้วฤาชัย",
+"age": 14,
+"team": "ธัญญปุระ",
+"en": "paphangkorn kaewruechai",
+"code": "TPC",
+"fin": "2:08.54",
+"hpl": 2,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 23,
+"ln": 6,
+"name": "วทัญŜู ทองแก้ว",
+"age": 15,
+"team": "ว่ายน้ำภูเก็ต",
+"en": "Watunyoo Thongkaew",
+"code": "PKT",
+"fin": "2:08.72",
+"hpl": 3,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 23,
+"ln": 7,
+"name": "ภาณุพล ศรีภักดี",
+"age": 17,
+"team": "Suratthani One",
+"en": "Phanuphon Siphakdi",
+"code": "SONE",
+"fin": "2:11.07",
+"hpl": 6,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 23,
+"ln": 8,
+"name": "ทักษ์ ยศมา",
+"age": 15,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Thaks Yosma",
+"code": "KRUO",
+"fin": "2:11.80",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 23,
+"ln": 9,
+"name": "กันตพัฒน์ ทองสุวรรณ",
+"age": 14,
+"team": "เบญจมราชูทิศ",
+"en": "Kantapat Thongsuwan",
+"code": "BMS",
+"fin": "2:11.82",
+"hpl": 8,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 24,
+"ln": 1,
+"name": "นรภัทร เทวะบุรี",
+"age": 15,
+"team": "เบญจมราชูทิศ",
+"en": "Norrapat Tawaburi",
+"code": "BMS",
+"fin": "2:16.39",
+"hpl": 7,
+"pl": 11,
+"pts": 0
+},
+{
+"ht": 24,
+"ln": 2,
+"name": "นะโม เจย์ เรนย์โนลด์",
+"age": 16,
+"team": "อุ่นรัก สมุย",
+"en": "Namor Jay Reynolds",
+"code": "ORKS",
+"fin": "NS"
+},
+{
+"ht": 24,
+"ln": 3,
+"name": "Denis Smirnov",
+"age": 14,
+"team": "ธัญญปุระ",
+"en": "Denis Smirnov",
+"code": "TPC",
+"fin": "2:20.11",
+"hpl": 8,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 24,
+"ln": 4,
+"name": "ณัฏฐนนทน์ สุขอร่าม",
+"age": 15,
+"team": "ศวมอ",
+"en": "Nattanontn Sookaram",
+"code": "PSUSC",
+"fin": "2:11.90",
+"hpl": 5,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 24,
+"ln": 5,
+"name": "Aaran Cummings",
+"age": 15,
+"team": "F1RST",
+"en": "Aaran Cummings",
+"code": "1ST",
+"fin": "2:00.10",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 24,
+"ln": 6,
+"name": "ภูริณัฐ วันนาพ่อ",
+"age": 15,
+"team": "อุ่นรัก สมุย",
+"en": "Purinat Wannaphor",
+"code": "ORKS",
+"fin": "2:04.70",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 24,
+"ln": 7,
+"name": "ณัฐภัทร เอียดเหลือ",
+"age": 18,
+"team": "ศวมอ",
+"en": "Natthapat Aieadlua",
+"code": "PSUSC",
+"fin": "2:05.97",
+"hpl": 3,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 24,
+"ln": 8,
+"name": "รัตน์ฐภูมิ พุ่มเกลี้ยง",
+"age": 16,
+"team": "เบญจมราชูทิศ",
+"en": "Ratthaphoom Poomkliang",
+"code": "BMS",
+"fin": "2:06.22",
+"hpl": 4,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 24,
+"ln": 9,
+"name": "ปฏิพัทธ์ รักสวัสดิ์",
+"age": 23,
+"team": "Suratthani One",
+"en": "Patipat Raksawat",
+"code": "SONE",
+"fin": "2:13.63",
+"hpl": 6,
+"pl": 7,
+"pts": 4
 }
 ],
-"at": "2026-12-07T14:53+07:00"
+"at": "2026-12-07T14:58+07:00"
 }
 }
