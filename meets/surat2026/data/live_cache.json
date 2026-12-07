@@ -69032,5 +69032,172 @@
 }
 ],
 "at": "2026-12-07T13:46+07:00"
+},
+"338": {
+"final": true,
+"det": false,
+"rows": [
+{
+"ht": 1,
+"ln": 1,
+"name": "ปัณฑิตา โนนน้อย",
+"age": 16,
+"team": "ว่ายน้ำพังงา",
+"en": "Panthita Nonnoi",
+"code": "PPSC",
+"fin": "1:57.44",
+"hpl": 9,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 1,
+"ln": 2,
+"name": "ฤดีรัตน์ คงครอง",
+"age": 16,
+"team": "เบญจมราชูทิศ",
+"en": "Rudeerat Kongkrong",
+"code": "BMS",
+"fin": "1:35.42",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "Kaylinn Kihleng",
+"age": 16,
+"team": "ธัญญปุระ",
+"en": "Kaylinn Kihleng",
+"code": "TPC",
+"fin": "1:24.74",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "อริญชยา สาริยา",
+"age": 16,
+"team": "PCH Swim",
+"en": "Arinchaya Sariya",
+"code": "PCH",
+"fin": "1:24.75",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "ศศิชา ลิลี่ ปาร์คเกอร์",
+"age": 16,
+"team": "แคท สวิม",
+"en": "Sasicha Lily Parker",
+"code": "CS",
+"fin": "1:21.76",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "จินดาภรณ์ ชูชาติ",
+"age": 16,
+"team": "PCH Swim",
+"en": "Jindaporn Chuchat",
+"code": "PCH",
+"fin": "1:26.50",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "ปราชญาวีร์ พร้อมปฐมวงศ์",
+"age": 17,
+"team": "ทบ นครตรัง",
+"en": "Praatchayawee Promptpatomwongt",
+"code": "TRG",
+"fin": "1:25.41",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 1,
+"ln": 8,
+"name": "อัญชิสา วงศ์หาญ",
+"age": 16,
+"team": "เบญจมราชูทิศ",
+"en": "Anchisa Wonghan",
+"code": "BMS",
+"fin": "1:31.42",
+"hpl": 6,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 1,
+"ln": 9,
+"name": "◌ิธิติมา ทองศรีแก้ว",
+"age": 18,
+"team": "ว่ายน้ำพังงา",
+"en": "Thitima Thongsikaeo",
+"code": "PPSC",
+"fin": "1:56.86",
+"hpl": 8,
+"pl": 8,
+"pts": 3
+}
+],
+"at": "2026-12-07T13:50+07:00"
+},
+"339": {
+"final": false,
+"det": true,
+"rows": [
+{
+"ht": 1,
+"ln": 4,
+"name": "จิรภัทร เนาวรัตน์",
+"age": 10,
+"team": "เบญจมราชูทิศ",
+"en": "Jiraphat Naowarat",
+"code": "BMS",
+"fin": "3:49.71",
+"hpl": 3
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "เบญจมินทร์ นิโคลัส แบร์รี่",
+"age": 10,
+"team": "ทบ นครตรัง",
+"en": "Benjamin nicholas Barry",
+"code": "TRG",
+"fin": "3:29.47",
+"hpl": 2
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ธีร์ชย โกวิทยา",
+"age": 10,
+"team": "ศวมอ",
+"en": "Thechaya Kowitaya",
+"code": "PSUSC",
+"fin": "3:01.97",
+"hpl": 1
+}
+],
+"at": "2026-12-07T13:50+07:00"
 }
 }
