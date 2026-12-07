@@ -1,29 +1,24 @@
 {
-"at": "2026-12-07T10:29+07:00",
-"cur": {
-"ev": 313,
-"done": 24,
-"n": 40,
-"heat": 4,
-"of": 5
-},
+"at": "2026-12-07T10:34+07:00",
+"last": 314,
+"nxt": 315,
 "club": {
 "n": 42,
 "rk": 22,
 "p": 148,
-"after": 312,
+"after": 313,
 "top": [
 {
 "rk": 1,
 "n": "Oonrak Koh Samui Swim Team",
 "c": "ORKS",
-"p": 2129
+"p": 2133
 },
 {
 "rk": 2,
 "n": "PSU Swimming Center",
 "c": "PSUSC",
-"p": 2012
+"p": 2027
 },
 {
 "rk": 3,
