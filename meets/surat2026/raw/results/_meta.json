@@ -714,9 +714,9 @@
 "url": "https://www.cnxswimming.com/wp-content/uploads/2026/12/2_301.pdf"
 },
 "302": {
-"bytes": 380247,
-"etag": "\"6b161e22-5cd57\"",
-"lm": "Mon, 07 Dec 2026 02:46:58 GMT",
+"bytes": 380237,
+"etag": "\"6b1620de-5cd4d\"",
+"lm": "Mon, 07 Dec 2026 02:58:38 GMT",
 "url": "https://www.cnxswimming.com/wp-content/uploads/2026/12/2_302.pdf"
 },
 "303": {
@@ -730,5 +730,11 @@
 "etag": "\"6b161e28-52a38\"",
 "lm": "Mon, 07 Dec 2026 02:47:04 GMT",
 "url": "https://www.cnxswimming.com/wp-content/uploads/2026/12/2_304.pdf"
+},
+"305": {
+"bytes": 340683,
+"etag": "\"6b162124-532cb\"",
+"lm": "Mon, 07 Dec 2026 02:59:48 GMT",
+"url": "https://www.cnxswimming.com/wp-content/uploads/2026/12/2_305.pdf"
 }
 }
