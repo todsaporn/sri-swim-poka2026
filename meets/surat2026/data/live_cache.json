@@ -69577,7 +69577,7 @@
 "41.78"
 ]
 ],
-"agn": 30,
+"agn": 31,
 "fin": "2:56.35",
 "hpl": 1
 },
@@ -70258,7 +70258,7 @@
 "43.88"
 ]
 ],
-"agn": 6,
+"agn": 8,
 "fin": "2:42.76",
 "hpl": 5
 },
@@ -70590,8 +70590,229 @@
 "code": "JTS",
 "fin": "2:32.50",
 "hpl": 3
+},
+{
+"ht": 15,
+"ln": 1,
+"name": "ธนกฤต แก่นแก้ว",
+"age": 15,
+"team": "ทบ นครตรัง",
+"en": "Thanakrit Kankaew",
+"code": "TRG",
+"fin": "2:21.91",
+"hpl": 1
+},
+{
+"ht": 15,
+"ln": 2,
+"name": "ปุญญพัฒน์ มงกุฎทอง",
+"age": 14,
+"team": "ศรีอรุโณทัย",
+"en": "Punyaphat Mongkudthong",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"35.80",
+"35.80"
+],
+[
+100,
+"-",
+"-"
+],
+[
+150,
+"1:57.68",
+"-"
+],
+[
+200,
+"2:33.31",
+"35.63"
+]
+],
+"agn": 8,
+"fin": "2:33.31",
+"hpl": 7
+},
+{
+"ht": 15,
+"ln": 3,
+"name": "ธีร์วศิษฐ์ ทองวิไล",
+"age": 11,
+"team": "ศวมอ",
+"en": "Teewasit Thongwilai",
+"code": "PSUSC",
+"fin": "2:32.65",
+"hpl": 6
+},
+{
+"ht": 15,
+"ln": 4,
+"name": "มเหสักข์ เอ่งฉ้วน",
+"age": 14,
+"team": "ว่ายน้ำกระบี",
+"en": "Mahesak Aengchun",
+"code": "KBST",
+"fin": "2:21.96",
+"hpl": 2
+},
+{
+"ht": 15,
+"ln": 5,
+"name": "อภิวิชญ์ การวิจิตร",
+"age": 11,
+"team": "จอยทูสวิม",
+"en": "Apiwich Karnwijit",
+"code": "JTS",
+"fin": "2:26.84",
+"hpl": 3
+},
+{
+"ht": 15,
+"ln": 6,
+"name": "Yanke Wang",
+"age": 12,
+"team": "ธัญญปุระ",
+"en": "Yanke Wang",
+"code": "TPC",
+"fin": "2:28.74",
+"hpl": 5
+},
+{
+"ht": 15,
+"ln": 7,
+"name": "เผ่าทอง ทองฟุก",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Phaothong Thongfook",
+"code": "WSP",
+"fin": "NS"
+},
+{
+"ht": 15,
+"ln": 8,
+"name": "ธนกฤษ หีบเพชร",
+"age": 15,
+"team": "สภอ ระนอง",
+"en": "Thanakrit Heepphet",
+"code": "RPSC",
+"fin": "2:37.40",
+"hpl": 8
+},
+{
+"ht": 15,
+"ln": 9,
+"name": "ณภคิน ฉันทกุล",
+"age": 15,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Napakhin Chantakun",
+"code": "PSC",
+"fin": "2:28.33",
+"hpl": 4
+},
+{
+"ht": 16,
+"ln": 1,
+"name": "นีโอ เวชมงคล",
+"age": 17,
+"team": "KAN Swim",
+"en": "Neo Vechmongkol",
+"code": "KAN",
+"fin": "2:23.49",
+"hpl": 2
+},
+{
+"ht": 16,
+"ln": 2,
+"name": "คมจักร เทวกุล",
+"age": 12,
+"team": "ศวมอ",
+"en": "Komjak Tawakul",
+"code": "PSUSC",
+"fin": "2:38.26",
+"hpl": 9
+},
+{
+"ht": 16,
+"ln": 3,
+"name": "ศรัณยพงศ์ ชัยสิทธิ์",
+"age": 14,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Saranyapong Chaisit",
+"code": "KRUO",
+"fin": "2:24.52",
+"hpl": 3
+},
+{
+"ht": 16,
+"ln": 4,
+"name": "ปวรุตม์ สรรเพชญวิทยา",
+"age": 12,
+"team": "จอยทูสวิม",
+"en": "Pavarut Sunpechvittaya",
+"code": "JTS",
+"fin": "2:27.12",
+"hpl": 4
+},
+{
+"ht": 16,
+"ln": 5,
+"name": "วุฒิภัทร พูลภักดี",
+"age": 14,
+"team": "เบตงสวิม",
+"en": "Wuttipat Poonpakdee",
+"code": "BTS",
+"fin": "2:27.21",
+"hpl": 5
+},
+{
+"ht": 16,
+"ln": 6,
+"name": "ต้นน้ำ วงศ์ศรีตรัง",
+"age": 16,
+"team": "ทบ นครตรัง",
+"en": "Tonnam Wongsritrang",
+"code": "TRG",
+"fin": "2:22.81",
+"hpl": 1
+},
+{
+"ht": 16,
+"ln": 7,
+"name": "วันรยา เดชาพิสุทธิ",
+"age": 15,
+"team": "ราชภัฏสงขลา",
+"en": "Wanraya Dechapisuth",
+"code": "SKRU",
+"fin": "2:29.11",
+"hpl": 6
+},
+{
+"ht": 16,
+"ln": 8,
+"name": "Atinat Sarntawanpas",
+"age": 12,
+"team": "F1RST",
+"en": "Atinat Sarntawanpas",
+"code": "1ST",
+"fin": "2:31.08",
+"hpl": 7
+},
+{
+"ht": 16,
+"ln": 9,
+"name": "กฤตภาส จันทร์ปาน",
+"age": 11,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Krittapas Junpan",
+"code": "KRUO",
+"fin": "2:31.75",
+"hpl": 8
 }
 ],
-"at": "2026-12-07T14:36+07:00"
+"at": "2026-12-07T14:40+07:00"
 }
 }
