@@ -64136,5 +64136,110 @@
 }
 ],
 "at": "2026-12-07T11:11+07:00"
+},
+"323": {
+"final": false,
+"det": true,
+"rows": [
+{
+"ht": 2,
+"ln": 1,
+"name": "ชะวโรจน์ ชัยชิตาทร",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "CHAWAROJ CHAICHITATORN",
+"code": "SSC",
+"agn": 7,
+"fin": "2:39.55",
+"hpl": 6,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "Xinyang Gao",
+"age": 9,
+"team": "ธัญญปุระ",
+"en": "Xinyang Gao",
+"code": "TPC",
+"fin": "2:13.96",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "ศศิน มิตรปวงชน",
+"age": 9,
+"team": "ครูภู",
+"en": "Sasin Mitpuangchon",
+"code": "PHU",
+"fin": "3:55.06",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "ภัชเฌอปินก์ เพชรคง",
+"age": 9,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "phatcherpin petkong",
+"code": "HSC",
+"fin": "2:08.93",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B",
+"lvl": "ทองแดง"
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "นภัสกร แซ่ตั้ง",
+"age": 9,
+"team": "เบตงสวิม",
+"en": "Napatsakorn Sae-tang",
+"code": "BTS",
+"fin": "1:44.35",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G",
+"lvl": "ทอง"
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "นันทวัฒน์ ธรรมสุวรรน์",
+"age": 9,
+"team": "ปิยะพัฒน์",
+"en": "Nanthawat Tammasuwan",
+"code": "PYP",
+"fin": "2:18.33",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "Anand Agar",
+"age": 9,
+"team": "ธัญญปุระ",
+"en": "Anand Agar",
+"code": "TPC",
+"fin": "2:06.08",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S",
+"lvl": "เงิน"
+}
+],
+"at": "2026-12-07T11:19+07:00"
 }
 }
