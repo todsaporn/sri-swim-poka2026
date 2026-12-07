@@ -58451,7 +58451,7 @@
 "307": {
 "ev": 307,
 "rec": null,
-"printed": "2026-12-07T10:00+07:00",
+"printed": "2026-12-07T10:04+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -58464,7 +58464,7 @@
 "code": "PHU",
 "fin": "1:11.79",
 "hpl": 3,
-"pl": 20,
+"pl": 28,
 "pts": 0
 },
 {
@@ -58477,7 +58477,7 @@
 "code": "TOON",
 "fin": "1:04.61",
 "hpl": 1,
-"pl": 18,
+"pl": 26,
 "pts": 0
 },
 {
@@ -58488,10 +58488,7 @@
 "team": "ครูภู",
 "en": "natachanon chooprom",
 "code": "PHU",
-"fin": "1:30.51",
-"hpl": 4,
-"pl": 21,
-"pts": 0
+"fin": "DQ"
 },
 {
 "ht": 1,
@@ -58503,7 +58500,7 @@
 "code": "PHU",
 "fin": "1:05.24",
 "hpl": 2,
-"pl": 19,
+"pl": 27,
 "pts": 0
 },
 {
@@ -58516,7 +58513,7 @@
 "code": "HSC",
 "fin": "52.06",
 "hpl": 8,
-"pl": 16,
+"pl": 24,
 "pts": 0
 },
 {
@@ -58529,8 +58526,8 @@
 "code": "PSUSC",
 "fin": "41.95",
 "hpl": 3,
-"pl": 9,
-"pts": 2
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 2,
@@ -58541,11 +58538,11 @@
 "en": "Chakkaphat Sisamniam",
 "code": "SSC",
 "pb": true,
-"agn": 22,
+"agn": 30,
 "fin": "41.07",
 "hpl": 2,
-"pl": 6,
-"pts": 5
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 2,
@@ -58571,7 +58568,7 @@
 "code": "JTS",
 "fin": "46.06",
 "hpl": 5,
-"pl": 12,
+"pl": 20,
 "pts": 0
 },
 {
@@ -58584,8 +58581,8 @@
 "code": "TRG",
 "fin": "45.33",
 "hpl": 4,
-"pl": 10,
-"pts": 1
+"pl": 18,
+"pts": 0
 },
 {
 "ht": 2,
@@ -58597,7 +58594,7 @@
 "code": "TJSC",
 "fin": "49.53",
 "hpl": 7,
-"pl": 15,
+"pl": 23,
 "pts": 0
 },
 {
@@ -58610,7 +58607,7 @@
 "code": "SONE",
 "fin": "49.23",
 "hpl": 6,
-"pl": 14,
+"pl": 22,
 "pts": 0
 },
 {
@@ -58623,7 +58620,7 @@
 "code": "PHU",
 "fin": "1:48.77",
 "hpl": 9,
-"pl": 22,
+"pl": 29,
 "pts": 0
 },
 {
@@ -58636,7 +58633,7 @@
 "code": "ORKS",
 "fin": "52.62",
 "hpl": 9,
-"pl": 17,
+"pl": 25,
 "pts": 0
 },
 {
@@ -58649,7 +58646,7 @@
 "code": "SONE",
 "fin": "46.93",
 "hpl": 8,
-"pl": 13,
+"pl": 21,
 "pts": 0
 },
 {
@@ -58662,9 +58659,8 @@
 "code": "MRSC",
 "fin": "40.11",
 "hpl": 1,
-"pl": 2,
-"pts": 15,
-"pod": "S"
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 3,
@@ -58676,9 +58672,8 @@
 "code": "ORKS",
 "fin": "40.44",
 "hpl": 2,
-"pl": 3,
-"pts": 10,
-"pod": "B"
+"pl": 10,
+"pts": 1
 },
 {
 "ht": 3,
@@ -58690,8 +58685,8 @@
 "code": "ORKS",
 "fin": "40.80",
 "hpl": 3,
-"pl": 4,
-"pts": 7
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 3,
@@ -58703,8 +58698,8 @@
 "code": "WSP",
 "fin": "41.87",
 "hpl": 6,
-"pl": 8,
-"pts": 3
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 3,
@@ -58716,7 +58711,7 @@
 "code": "CSSC",
 "fin": "45.41",
 "hpl": 7,
-"pl": 11,
+"pl": 19,
 "pts": 0
 },
 {
@@ -58729,8 +58724,8 @@
 "code": "HSC",
 "fin": "40.91",
 "hpl": 4,
-"pl": 5,
-"pts": 6
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 3,
@@ -58742,11 +58737,128 @@
 "code": "PYP",
 "fin": "41.07",
 "hpl": 5,
+"pl": 13,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 1,
+"name": "ปุริม ลิ้มสุวัฒนกุล",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Purim Limsuwattanakul",
+"code": "PYP",
+"fin": "41.82",
+"hpl": 8,
+"pl": 15,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 2,
+"name": "วรพัทธ์ ชอบผล",
+"age": 11,
+"team": "สมาคม",
+"en": "Woraphat Chobpol",
+"code": "TASA",
+"fin": "41.88",
+"hpl": 9
+},
+{
+"ht": 4,
+"ln": 3,
+"name": "สิทธิเดช อ่องวงศ์วัฒนา",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Sitthidet Ongwongwattana",
+"code": "HSC",
+"fin": "38.08",
+"hpl": 7,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 4,
+"ln": 4,
+"name": "Taentham Phiphitkun",
+"age": 11,
+"team": "F1RST",
+"en": "Taentham Phiphitkun",
+"code": "1ST",
+"fin": "37.54",
+"hpl": 5,
 "pl": 6,
 "pts": 5
+},
+{
+"ht": 4,
+"ln": 5,
+"name": "กฤตภาส จันทร์ปาน",
+"age": 11,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Krittapas Junpan",
+"code": "KRUO",
+"fin": "34.38",
+"hpl": 1,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 4,
+"ln": 6,
+"name": "ปภังกร จินดาพล",
+"age": 11,
+"team": "ศวมอ",
+"en": "Master Paphangkon Jindapon",
+"code": "PSUSC",
+"fin": "34.45",
+"hpl": 2,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 4,
+"ln": 7,
+"name": "ภาคิน ศรีชาย",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Pakin Srichai",
+"code": "PYP",
+"fin": "35.83",
+"hpl": 3,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 4,
+"ln": 8,
+"name": "จิรัฎฐ์ สุวรรณปาน",
+"age": 11,
+"team": "3J Swim",
+"en": "Jirat Suwanpan",
+"code": "TJSC",
+"fin": "37.97",
+"hpl": 6,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 4,
+"ln": 9,
+"name": "กมลเทพ มะธุระ",
+"age": 11,
+"team": "โภคา",
+"en": "Kamonthep Matura",
+"code": "POKA",
+"fin": "36.35",
+"hpl": 4,
+"pl": 5,
+"pts": 6
 }
 ],
 "live": true,
-"final": false
+"final": true
 }
 }
