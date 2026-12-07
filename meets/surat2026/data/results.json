@@ -69631,7 +69631,7 @@
 "339": {
 "ev": 339,
 "rec": null,
-"printed": "2026-12-07T13:50+07:00",
+"printed": "2026-12-07T13:54+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -69666,6 +69666,202 @@
 "code": "PSUSC",
 "fin": "3:01.97",
 "hpl": 1
+},
+{
+"ht": 2,
+"ln": 1,
+"name": "สุรภัสสร์ แก้วดำ",
+"age": 10,
+"team": "ทบ นครตรัง",
+"en": "Suraphat Keawdam",
+"code": "TRG",
+"fin": "3:12.99",
+"hpl": 4
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "นภทีป์ เอียดจุรี",
+"age": 10,
+"team": "ทบ นครตรัง",
+"en": "Noppatee Aiedjuree",
+"code": "TRG",
+"fin": "3:16.41",
+"hpl": 5
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "สุปวิธ เวชสิทธิ์",
+"age": 10,
+"team": "ศวมอ",
+"en": "Supawit Wachasit",
+"code": "PSUSC",
+"fin": "3:10.04",
+"hpl": 3
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "ภาณุวิชญ์ แก้วสว่าง",
+"age": 10,
+"team": "พีอี สวิมมิ่ง",
+"en": "Phanuwish Kaewsawang",
+"code": "PEST",
+"fin": "3:41.00",
+"hpl": 8
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "กานต์ ทาบสุวรรณ",
+"age": 10,
+"team": "Suratthani One",
+"en": "Karn Thabsuwan",
+"code": "SONE",
+"fin": "2:54.16",
+"hpl": 1
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "เอไลจา วิลล่า พงศ์พัลลภ",
+"age": 10,
+"team": "โภคา",
+"en": "Elijah Villa Pongpallop",
+"code": "POKA",
+"fin": "3:37.60",
+"hpl": 7
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "ธนกฤต คำมณี",
+"age": 10,
+"team": "ติณสูลานนท์",
+"en": "Thanakrit Kammane",
+"code": "TSSC",
+"fin": "2:54.69",
+"hpl": 2
+},
+{
+"ht": 2,
+"ln": 8,
+"name": "รัตน์พินัน คชสง่า",
+"age": 10,
+"team": "พีอี สวิมมิ่ง",
+"en": "Ratpinan Kotsaha",
+"code": "PEST",
+"fin": "3:21.84",
+"hpl": 6
+},
+{
+"ht": 2,
+"ln": 9,
+"name": "หัสดิน เพชรรัก",
+"age": 10,
+"team": "โภคา",
+"en": "Hassadin Patrak",
+"code": "POKA",
+"fin": "3:41.18",
+"hpl": 9
+},
+{
+"ht": 3,
+"ln": 1,
+"name": "สรวิทย์ บุญรัตน์",
+"age": 11,
+"team": "ครูภู",
+"en": "sorrawit bunrat",
+"code": "PHU",
+"fin": "4:41.50",
+"hpl": 4
+},
+{
+"ht": 3,
+"ln": 2,
+"name": "จิรายุ แก้วมังกร",
+"age": 11,
+"team": "ครูภู",
+"en": "jirayu kaewmangkorn",
+"code": "PHU",
+"fin": "4:48.14",
+"hpl": 5
+},
+{
+"ht": 3,
+"ln": 3,
+"name": "ณัฐวัตร จันมุณี",
+"age": 11,
+"team": "ครูภู",
+"en": "Nattavat Jummunee",
+"code": "PHU",
+"fin": "DQ",
+"reason": "รหัส 7A ผิดกติกาการออกตัว / การแข่งขัน"
+},
+{
+"ht": 3,
+"ln": 4,
+"name": "ภวณฐ เตชะภัทรกุล",
+"age": 12,
+"team": "ศวมอ",
+"en": "Pawanod Techaphattharakun",
+"code": "PSUSC",
+"fin": "NS"
+},
+{
+"ht": 3,
+"ln": 5,
+"name": "วิริทธิ์พล เพชรศรีช่วง",
+"age": 14,
+"team": "ทบ นครตรัง",
+"en": "Wirithphon Phetsreechoung",
+"code": "TRG",
+"fin": "NS"
+},
+{
+"ht": 3,
+"ln": 6,
+"name": "ChunLok Law",
+"age": 12,
+"team": "ธัญญปุระ",
+"en": "ChunLok Law",
+"code": "TPC",
+"fin": "3:13.16",
+"hpl": 2
+},
+{
+"ht": 3,
+"ln": 7,
+"name": "นัทธเดช เดชทิพรักษ์",
+"age": 12,
+"team": "ศวมอ",
+"en": "Natthadet Dettipparak",
+"code": "PSUSC",
+"fin": "3:12.55",
+"hpl": 1
+},
+{
+"ht": 3,
+"ln": 8,
+"name": "ณฐชนน พูพรหม",
+"age": 11,
+"team": "ครูภู",
+"en": "natachanon chooprom",
+"code": "PHU",
+"fin": "5:14.85",
+"hpl": 6
+},
+{
+"ht": 3,
+"ln": 9,
+"name": "กิตศักดื์ สุขเกษม",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "kittisak sukkasam",
+"code": "HSC",
+"fin": "3:27.78",
+"hpl": 3
 }
 ],
 "live": true,
