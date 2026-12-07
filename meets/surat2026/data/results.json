@@ -69631,7 +69631,7 @@
 "339": {
 "ev": 339,
 "rec": null,
-"printed": "2026-12-07T14:11+07:00",
+"printed": "2026-12-07T14:15+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -70012,7 +70012,7 @@
 "44.73"
 ]
 ],
-"agn": 19,
+"agn": 26,
 "fin": "3:14.37",
 "hpl": 5
 },
@@ -70047,7 +70047,7 @@
 "41.78"
 ]
 ],
-"agn": 10,
+"agn": 16,
 "fin": "2:56.35",
 "hpl": 1
 },
@@ -70202,6 +70202,226 @@
 "code": "PSC",
 "fin": "3:07.62",
 "hpl": 5
+},
+{
+"ht": 7,
+"ln": 1,
+"name": "วชิรวิชญ์ วัฒนสุภิญโญ",
+"age": 10,
+"team": "ศรีอรุโณทัย",
+"en": "Vachirawit Wattanasupinyo",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"43.17",
+"43.17"
+],
+[
+100,
+"1:34.43",
+"51.26"
+],
+[
+150,
+"2:25.22",
+"50.79"
+],
+[
+200,
+"3:08.16",
+"42.94"
+]
+],
+"agn": 26,
+"fin": "3:08.16",
+"hpl": 8
+},
+{
+"ht": 7,
+"ln": 2,
+"name": "ธันวา",
+"age": 11,
+"team": "ทบ นครตรัง",
+"en": "thanwa T",
+"code": "TRG",
+"fin": "2:52.35",
+"hpl": 2
+},
+{
+"ht": 7,
+"ln": 3,
+"name": "ธนิน บุญคลัง",
+"age": 12,
+"team": "Suratthani One",
+"en": "Thanin Boonklung",
+"code": "SONE",
+"fin": "2:54.78",
+"hpl": 3
+},
+{
+"ht": 7,
+"ln": 4,
+"name": "พัชรพล พรรณราย",
+"age": 11,
+"team": "ทางน้ำพังงา",
+"en": "Patcharapon Pannarai",
+"code": "WSP",
+"fin": "3:04.04",
+"hpl": 7
+},
+{
+"ht": 7,
+"ln": 5,
+"name": "กษิดิศ ดีพันธ์",
+"age": 10,
+"team": "ศวมอ",
+"en": "Kasidit Deephan",
+"code": "PSUSC",
+"fin": "2:50.05",
+"hpl": 1
+},
+{
+"ht": 7,
+"ln": 6,
+"name": "อัต มหาธนินวงศ์",
+"age": 11,
+"team": "Suratthani One",
+"en": "Aut Mahathaninwong",
+"code": "SONE",
+"fin": "3:03.43",
+"hpl": 6
+},
+{
+"ht": 7,
+"ln": 7,
+"name": "อนาวิล ฉิมวัย",
+"age": 10,
+"team": "เจยู สปริ้นท์",
+"en": "Anawin Chimwai",
+"code": "JUSP",
+"fin": "2:58.02",
+"hpl": 4
+},
+{
+"ht": 7,
+"ln": 8,
+"name": "ภาคิน กรรณสุวรรณ์",
+"age": 10,
+"team": "พีอี สวิมมิ่ง",
+"en": "phakin kansuwan",
+"code": "PEST",
+"fin": "3:03.16",
+"hpl": 5
+},
+{
+"ht": 7,
+"ln": 9,
+"name": "พุทธิวัฒน์ ชาญกล",
+"age": 11,
+"team": "จอยทูสวิม",
+"en": "Puttiwat Chankal",
+"code": "JTS",
+"fin": "3:16.01",
+"hpl": 9
+},
+{
+"ht": 8,
+"ln": 1,
+"name": "อติวิชญ์ ราชนุช",
+"age": 11,
+"team": "ปิยะพัฒน์",
+"en": "Atiwit Ratchanut",
+"code": "PYP",
+"fin": "3:06.18",
+"hpl": 7
+},
+{
+"ht": 8,
+"ln": 2,
+"name": "ธนกฤติ บุญคลัง",
+"age": 13,
+"team": "Suratthani One",
+"en": "Thanakit Boonklung",
+"code": "SONE",
+"fin": "2:56.64",
+"hpl": 5
+},
+{
+"ht": 8,
+"ln": 3,
+"name": "อณัฎ โชตินฤมล",
+"age": 10,
+"team": "เจยู สปริ้นท์",
+"en": "Anat Chotinaruemol",
+"code": "JUSP",
+"fin": "2:56.31",
+"hpl": 4
+},
+{
+"ht": 8,
+"ln": 4,
+"name": "ชารีฟ สามารถ",
+"age": 10,
+"team": "ว่ายน้ำสตูล",
+"en": "Charip Samat",
+"code": "STN",
+"fin": "NS"
+},
+{
+"ht": 8,
+"ln": 5,
+"name": "จารุวิทย์ ดิสโร",
+"age": 11,
+"team": "ทบ นครตรัง",
+"en": "Jaruvit Disaro",
+"code": "TRG",
+"fin": "3:04.12",
+"hpl": 6
+},
+{
+"ht": 8,
+"ln": 6,
+"name": "กัญจณ์ สุดอ่อน",
+"age": 10,
+"team": "ราชภัฏสงขลา",
+"en": "Gunn Sud-on",
+"code": "SKRU",
+"fin": "2:53.61",
+"hpl": 3
+},
+{
+"ht": 8,
+"ln": 7,
+"name": "ธนภัทร ยั้งเล่ง",
+"age": 13,
+"team": "ทางน้ำพังงา",
+"en": "Thanapat Yangleng",
+"code": "WSP",
+"fin": "2:40.33",
+"hpl": 1
+},
+{
+"ht": 8,
+"ln": 8,
+"name": "ปุณยวัจน์ ชุณหวิริยะกุล",
+"age": 10,
+"team": "ติณสูลานนท์",
+"en": "Punyawat Chunhaviriyakul",
+"code": "TSSC",
+"fin": "2:48.54",
+"hpl": 2
+},
+{
+"ht": 8,
+"ln": 9,
+"name": "ธนากร แซ่หลาย",
+"age": 11,
+"team": "Marine Swim",
+"en": "TANAKON SAELAI",
+"code": "MRSC",
+"fin": "NS"
 }
 ],
 "live": true,
