@@ -69631,7 +69631,7 @@
 "339": {
 "ev": 339,
 "rec": null,
-"printed": "2026-12-07T14:02+07:00",
+"printed": "2026-12-07T14:07+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -69862,6 +69862,346 @@
 "code": "HSC",
 "fin": "3:27.78",
 "hpl": 3
+},
+{
+"ht": 4,
+"ln": 1,
+"name": "พชร พัฒนพิชัย",
+"age": 14,
+"team": "ทางน้ำพังงา",
+"en": "Patchara Pattanpichai",
+"code": "WSP",
+"fin": "3:01.15",
+"hpl": 4
+},
+{
+"ht": 4,
+"ln": 2,
+"name": "Kraiwish Prapaipichit",
+"age": 15,
+"team": "F1RST",
+"en": "Kraiwish Prapaipichit",
+"code": "1ST",
+"fin": "2:32.31",
+"hpl": 1
+},
+{
+"ht": 4,
+"ln": 3,
+"name": "จิตติพัฒน์ แฉ่ฉาย",
+"age": 18,
+"team": "PCH Swim",
+"en": "Jittiphat cheachay",
+"code": "PCH",
+"fin": "NS"
+},
+{
+"ht": 4,
+"ln": 4,
+"name": "ณัฐปภัสร์ วรากรวรพงศ์",
+"age": 12,
+"team": "สมาคม",
+"en": "Natpapas Warakornworapong",
+"code": "TASA",
+"fin": "NS"
+},
+{
+"ht": 4,
+"ln": 5,
+"name": "บุญยศักดิ์ ซุ่นคง",
+"age": 11,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Bunyasak SungKong",
+"code": "HSC",
+"fin": "2:51.79",
+"hpl": 3
+},
+{
+"ht": 4,
+"ln": 6,
+"name": "พสธร ธรรมวงศ์ษา",
+"age": 10,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Pasathorn Tammawongsa",
+"code": "HSC",
+"fin": "3:16.92",
+"hpl": 5
+},
+{
+"ht": 4,
+"ln": 7,
+"name": "จิรัฎฐ์ กาญจนเมธากุล",
+"age": 12,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Jirut Kanchanamethakul",
+"code": "HSC",
+"fin": "3:21.94",
+"hpl": 6
+},
+{
+"ht": 4,
+"ln": 8,
+"name": "พิตตินันท์ มันจันทร์",
+"age": 15,
+"team": "ทางน้ำพังงา",
+"en": "Pittinan Monchan",
+"code": "WSP",
+"fin": "2:42.43",
+"hpl": 2
+},
+{
+"ht": 4,
+"ln": 9,
+"name": "วิโรจน์ ส่งไชโย",
+"age": 14,
+"team": "เคเจสวิมมิ่ง",
+"en": "Wirot Songchaiyo",
+"code": "KJS",
+"fin": "NS"
+},
+{
+"ht": 5,
+"ln": 1,
+"name": "หัสนัย บุญกองสี",
+"age": 12,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Hutsanai Boonkongsre",
+"code": "HSC",
+"fin": "3:05.11",
+"hpl": 3
+},
+{
+"ht": 5,
+"ln": 2,
+"name": "พิเชฐ อรรคบุตร์",
+"age": 10,
+"team": "แคท สวิม",
+"en": "Pichet Oakhaput",
+"code": "CS",
+"fin": "3:18.98",
+"hpl": 6
+},
+{
+"ht": 5,
+"ln": 3,
+"name": "เกรียงไกร ขอนแก่น",
+"age": 10,
+"team": "ศรีอรุโณทัย",
+"en": "Kriangkrai Khonkaen",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"46.54",
+"46.54"
+],
+[
+100,
+"1:39.33",
+"52.79"
+],
+[
+150,
+"2:29.64",
+"50.31"
+],
+[
+200,
+"3:14.37",
+"44.73"
+]
+],
+"agn": 19,
+"fin": "3:14.37",
+"hpl": 5
+},
+{
+"ht": 5,
+"ln": 4,
+"name": "จักรภัทร ศรีสำเนียม",
+"age": 11,
+"team": "ศรีอรุโณทัย",
+"en": "Chakkaphat Sisamniam",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"42.50",
+"42.50"
+],
+[
+100,
+"1:28.35",
+"45.85"
+],
+[
+150,
+"2:14.57",
+"46.22"
+],
+[
+200,
+"2:56.35",
+"41.78"
+]
+],
+"agn": 10,
+"fin": "2:56.35",
+"hpl": 1
+},
+{
+"ht": 5,
+"ln": 5,
+"name": "ณัฐพัชร์ นุชรินทร์",
+"age": 10,
+"team": "ว่ายน้ำไชยา",
+"en": "Nattthaphat Nutcharin",
+"code": "CYS",
+"fin": "3:31.88",
+"hpl": 7
+},
+{
+"ht": 5,
+"ln": 6,
+"name": "วิชญะ วิวัฒนานนท์",
+"age": 11,
+"team": "ทบ นครตรัง",
+"en": "Witchaya Wiwattananon",
+"code": "TRG",
+"fin": "3:05.67",
+"hpl": 4
+},
+{
+"ht": 5,
+"ln": 7,
+"name": "ณัฐคุณ คงเพ็ชร์",
+"age": 10,
+"team": "ทางน้ำพังงา",
+"en": "Natthakhun Khonpet",
+"code": "WSP",
+"fin": "3:04.76",
+"hpl": 2
+},
+{
+"ht": 5,
+"ln": 8,
+"name": "ภูมิเดช ขุนเดื่อ",
+"age": 10,
+"team": "ศวมอ",
+"en": "Phumidech Khundue",
+"code": "PSUSC",
+"fin": "DQ"
+},
+{
+"ht": 5,
+"ln": 9,
+"name": "ณฐภัทร จันทรัตน์",
+"age": 10,
+"team": "ว่ายน้ำพัทลุง",
+"en": "natapat Chantharat",
+"code": "PSC",
+"fin": "3:41.84",
+"hpl": 8
+},
+{
+"ht": 6,
+"ln": 1,
+"name": "นนทพัทธ์ โสภิกุล",
+"age": 11,
+"team": "3J Swim",
+"en": "Nontapat Sopigul",
+"code": "TJSC",
+"fin": "3:19.41",
+"hpl": 7
+},
+{
+"ht": 6,
+"ln": 2,
+"name": "ปิลินทภัทร สุขแก้ว",
+"age": 13,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Pilinthaphat S",
+"code": "PSC",
+"fin": "2:55.56",
+"hpl": 2
+},
+{
+"ht": 6,
+"ln": 3,
+"name": "ธรรมลักษณ์ เฮ่งเจริญ",
+"age": 11,
+"team": "ทางน้ำพังงา",
+"en": "Thammalak Hengcharoen",
+"code": "WSP",
+"fin": "NS"
+},
+{
+"ht": 6,
+"ln": 4,
+"name": "ธนันต์ทัศน์ โสดารักษ์",
+"age": 12,
+"team": "ว่ายน้ำภูเก็ต",
+"en": "Thananthas Sodarak",
+"code": "PKT",
+"fin": "3:02.04",
+"hpl": 3
+},
+{
+"ht": 6,
+"ln": 5,
+"name": "อเนชา มรรคาเขต",
+"age": 12,
+"team": "ว่ายน้ำสตูล",
+"en": "A Necha Madkaket",
+"code": "STN",
+"fin": "2:50.87",
+"hpl": 1
+},
+{
+"ht": 6,
+"ln": 6,
+"name": "ศุภกฤต ฮกฮั่ว",
+"age": 12,
+"team": "แคท สวิม",
+"en": "Supakrit Hokhua",
+"code": "CS",
+"fin": "3:06.40",
+"hpl": 4
+},
+{
+"ht": 6,
+"ln": 7,
+"name": "ณัฏฐนันท์ สุทธิจันทร์",
+"age": 11,
+"team": "Suratthani One",
+"en": "Nuttanan Suttichan",
+"code": "SONE",
+"fin": "3:20.72",
+"hpl": 8
+},
+{
+"ht": 6,
+"ln": 8,
+"name": "กฤษดินทร์ จาดประทุม",
+"age": 11,
+"team": "อุ่นรัก สมุย",
+"en": "Kritsadin Jadpratum",
+"code": "ORKS",
+"fin": "3:12.69",
+"hpl": 6
+},
+{
+"ht": 6,
+"ln": 9,
+"name": "กันตพล ชีวมงคลกานต์",
+"age": 10,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Kantaphol Chiwamongkhonkarn",
+"code": "PSC",
+"fin": "3:07.62",
+"hpl": 5
 }
 ],
 "live": true,
