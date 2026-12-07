@@ -72472,7 +72472,7 @@
 "340": {
 "ev": 340,
 "rec": null,
-"printed": "2026-12-07T15:06+07:00",
+"printed": "2026-12-07T15:10+07:00",
 "unparsed": [],
 "rows": [
 {
@@ -72505,9 +72505,8 @@
 "code": "CS",
 "fin": "3:39.94",
 "hpl": 4,
-"pl": 3,
-"pts": 10,
-"pod": "B"
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 1,
@@ -72561,9 +72560,8 @@
 "code": "TRG",
 "fin": "3:18.88",
 "hpl": 3,
-"pl": 2,
-"pts": 15,
-"pod": "S"
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 1,
@@ -72575,8 +72573,8 @@
 "code": "BMS",
 "fin": "3:40.81",
 "hpl": 5,
-"pl": 4,
-"pts": 7
+"pl": 8,
+"pts": 3
 },
 {
 "ht": 2,
@@ -72608,8 +72606,8 @@
 "code": "SONE",
 "fin": "3:44.21",
 "hpl": 4,
-"pl": 5,
-"pts": 6
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 2,
@@ -72621,9 +72619,8 @@
 "code": "TPC",
 "fin": "3:27.88",
 "hpl": 2,
-"pl": 1,
-"pts": 25,
-"pod": "G"
+"pl": 4,
+"pts": 7
 },
 {
 "ht": 2,
@@ -72635,9 +72632,8 @@
 "code": "TPC",
 "fin": "3:39.86",
 "hpl": 3,
-"pl": 2,
-"pts": 15,
-"pod": "S"
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 2,
@@ -72682,6 +72678,125 @@
 "pl": 2,
 "pts": 15,
 "pod": "S"
+},
+{
+"ht": 3,
+"ln": 1,
+"name": "อามีราฮานีฟา ดือเระ",
+"age": 10,
+"team": "ว่ายน้ำปัตตานี",
+"en": "Amirahanifah Duereh",
+"code": "PTNSC",
+"fin": "3:51.45",
+"hpl": 8,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 3,
+"ln": 2,
+"name": "ณัฐิดา บุญสุข",
+"age": 10,
+"team": "อุ่นรัก สมุย",
+"en": "Natthida Boonsuk",
+"code": "ORKS",
+"fin": "3:08.54",
+"hpl": 4,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 3,
+"ln": 3,
+"name": "เบญญาภา ซุ่นคง",
+"age": 10,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Benyapa Sungkong",
+"code": "HSC",
+"fin": "3:07.85",
+"hpl": 3,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 3,
+"ln": 4,
+"name": "ณญดา เดชะ",
+"age": 11,
+"team": "ทุ่งแจ้ง",
+"en": "Nayada Decha",
+"code": "TJS",
+"fin": "3:18.44",
+"hpl": 6,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 3,
+"ln": 5,
+"name": "Emmelyn Schmidt",
+"age": 10,
+"team": "ธัญญปุระ",
+"en": "Emmelyn Schmidt",
+"code": "TPC",
+"fin": "3:25.80",
+"hpl": 7,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 3,
+"ln": 6,
+"name": "ณัฐณิชา โค",
+"age": 11,
+"team": "ศวมอ",
+"en": "Natnicha Koh",
+"code": "PSUSC",
+"fin": "2:49.54",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 3,
+"ln": 7,
+"name": "กัญญ์ณณัฏฐ์ จินดำ",
+"age": 11,
+"team": "ศวมอ",
+"en": "Kannanat Jindum",
+"code": "PSUSC",
+"fin": "3:02.66",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 3,
+"ln": 8,
+"name": "เขมินทรา อินยอด",
+"age": 10,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Kamintra Inyod",
+"code": "HSC",
+"fin": "3:17.42",
+"hpl": 5,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 3,
+"ln": 9,
+"name": "ปริยาภัทร ปัญจวงศ์",
+"age": 12,
+"team": "ทบ นครตรัง",
+"en": "Priyapat Panjawong",
+"code": "TRG",
+"fin": "NS"
 }
 ],
 "live": true,
