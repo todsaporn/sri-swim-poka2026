@@ -64138,9 +64138,100 @@
 "at": "2026-12-07T11:11+07:00"
 },
 "323": {
-"final": false,
+"final": true,
 "det": true,
 "rows": [
+{
+"ht": 1,
+"ln": 2,
+"name": "อัษฎา อังกูรวรัญŜู",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Asada Augkunwaranyu",
+"code": "PSC",
+"fin": "NS"
+},
+{
+"ht": 1,
+"ln": 3,
+"name": "เพียงพร เศวตะดุล",
+"age": 9,
+"team": "สภอ ระนอง",
+"en": "Phiangphon Sevatadul",
+"code": "RPSC",
+"fin": "2:06.75",
+"hpl": 2,
+"pl": 29,
+"pts": 0,
+"lvl": "เงิน"
+},
+{
+"ht": 1,
+"ln": 4,
+"name": "นภัสรพี ฉีดเสน",
+"age": 9,
+"team": "เบตงสวิม",
+"en": "Naphatraphi Cheedsen",
+"code": "BTS",
+"fin": "1:52.08",
+"hpl": 1,
+"pl": 18,
+"pts": 0,
+"lvl": "ทอง"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "อิบนูอับบาส หวังใบ",
+"age": 9,
+"team": "ว่ายน้ำสตูล",
+"en": "Ibnuabbas Wangbai",
+"code": "STN",
+"fin": "2:11.22",
+"hpl": 4,
+"pl": 32,
+"pts": 0
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ปฏิพัทธ์ บุญร่วม",
+"age": 9,
+"team": "Marine Swim",
+"en": "Phatiphat Boonruam",
+"code": "MRSC",
+"fin": "2:25.96",
+"hpl": 5,
+"pl": 35,
+"pts": 0
+},
+{
+"ht": 1,
+"ln": 7,
+"name": "กันทรากร จรรยาเลิศ",
+"age": 9,
+"team": "ศรีอรุโณทัย",
+"en": "Kantarakorn Junyalert",
+"code": "SSC",
+"sp": [
+[
+50,
+"1:01.59",
+"1:01.59"
+],
+[
+100,
+"2:08.70",
+"1:07.11"
+]
+],
+"agn": 39,
+"fin": "2:08.70",
+"hpl": 3,
+"pl": 30,
+"pts": 0,
+"lvl": "ทองแดง"
+},
 {
 "ht": 2,
 "ln": 1,
@@ -64149,10 +64240,10 @@
 "team": "ศรีอรุโณทัย",
 "en": "CHAWAROJ CHAICHITATORN",
 "code": "SSC",
-"agn": 13,
+"agn": 39,
 "fin": "2:39.55",
-"hpl": 6,
-"pl": 11,
+"hpl": 5,
+"pl": 37,
 "pts": 0
 },
 {
@@ -64165,8 +64256,8 @@
 "code": "TPC",
 "fin": "2:13.96",
 "hpl": 4,
-"pl": 7,
-"pts": 4
+"pl": 33,
+"pts": 0
 },
 {
 "ht": 2,
@@ -64177,8 +64268,8 @@
 "en": "Sasin Mitpuangchon",
 "code": "PHU",
 "fin": "3:55.06",
-"hpl": 7,
-"pl": 13,
+"hpl": 6,
+"pl": 39,
 "pts": 0
 },
 {
@@ -64191,8 +64282,8 @@
 "code": "HSC",
 "fin": "2:08.93",
 "hpl": 3,
-"pl": 6,
-"pts": 5,
+"pl": 31,
+"pts": 0,
 "lvl": "ทองแดง"
 },
 {
@@ -64205,9 +64296,8 @@
 "code": "BTS",
 "fin": "1:44.35",
 "hpl": 1,
-"pl": 1,
-"pts": 25,
-"pod": "G",
+"pl": 9,
+"pts": 2,
 "lvl": "ทอง"
 },
 {
@@ -64218,10 +64308,7 @@
 "team": "ปิยะพัฒน์",
 "en": "Nanthawat Tammasuwan",
 "code": "PYP",
-"fin": "2:18.33",
-"hpl": 5,
-"pl": 9,
-"pts": 2
+"fin": "DQ"
 },
 {
 "ht": 2,
@@ -64233,8 +64320,8 @@
 "code": "TPC",
 "fin": "2:06.08",
 "hpl": 2,
-"pl": 5,
-"pts": 6,
+"pl": 28,
+"pts": 0,
 "lvl": "เงิน"
 },
 {
@@ -64246,8 +64333,8 @@
 "en": "Purumate Chanpram",
 "code": "RPSC",
 "fin": "3:01.42",
-"hpl": 6,
-"pl": 12,
+"hpl": 5,
+"pl": 38,
 "pts": 0
 },
 {
@@ -64258,12 +64345,7 @@
 "team": "ว่ายน้ำพัทลุง",
 "en": "Phatthalung Saenee",
 "code": "PSC",
-"fin": "1:53.34",
-"hpl": 1,
-"pl": 2,
-"pts": 15,
-"pod": "S",
-"lvl": "ทอง"
+"fin": "DQ"
 },
 {
 "ht": 3,
@@ -64274,9 +64356,10 @@
 "en": "Jomthub Ninlaor",
 "code": "TJS",
 "fin": "2:16.04",
-"hpl": 4,
-"pl": 8,
-"pts": 3
+"hpl": 3,
+"pl": 34,
+"pts": 0,
+"lvl": "ทองแดง"
 },
 {
 "ht": 3,
@@ -64287,11 +64370,10 @@
 "en": "Phakin Thongsastra",
 "code": "PCH",
 "fin": "1:57.16",
-"hpl": 2,
-"pl": 3,
-"pts": 10,
-"pod": "B",
-"lvl": "เงิน"
+"hpl": 1,
+"pl": 23,
+"pts": 0,
+"lvl": "ทอง"
 },
 {
 "ht": 3,
@@ -64302,10 +64384,10 @@
 "en": "Nutthakit Sutthijan",
 "code": "SONE",
 "fin": "2:02.25",
-"hpl": 3,
-"pl": 4,
-"pts": 7,
-"lvl": "ทองแดง"
+"hpl": 2,
+"pl": 27,
+"pts": 0,
+"lvl": "เงิน"
 },
 {
 "ht": 3,
@@ -64326,11 +64408,332 @@
 "en": "Ekphichai Yodsurang",
 "code": "PYP",
 "fin": "2:27.91",
+"hpl": 4,
+"pl": 36,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 1,
+"name": "จิรพิภัทร พิมพ์ทอง",
+"age": 9,
+"team": "แคท สวิม",
+"en": "Jirapiphat Pimtong",
+"code": "CS",
+"fin": "1:59.49",
+"hpl": 7,
+"pl": 26,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 2,
+"name": "ธารณ์ หงอสกุล",
+"age": 9,
+"team": "KIS Barracudas",
+"en": "Thann Ngosakul",
+"code": "KIS",
+"fin": "1:55.55",
+"hpl": 4,
+"pl": 21,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 3,
+"name": "ปลื้มปิติ จันทสุวรรณ์",
+"age": 9,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Pluempiti Jantasuwan",
+"code": "HSC",
+"fin": "1:49.72",
+"hpl": 1,
+"pl": 15,
+"pts": 0,
+"lvl": "ทอง"
+},
+{
+"ht": 4,
+"ln": 4,
+"name": "สินมหัต แก้วมิตร",
+"age": 9,
+"team": "PCH Swim",
+"en": "Sinmahat Kaewmit",
+"code": "PCH",
+"fin": "1:50.81",
+"hpl": 2,
+"pl": 16,
+"pts": 0,
+"lvl": "เงิน"
+},
+{
+"ht": 4,
+"ln": 5,
+"name": "แจ๊คซัน อธิป อาคเกอร์",
+"age": 9,
+"team": "อุ่นรัก สมุย",
+"en": "Jaxson Athip Asker",
+"code": "ORKS",
+"fin": "NS"
+},
+{
+"ht": 4,
+"ln": 6,
+"name": "กฤตานน สาแรก",
+"age": 9,
+"team": "แคท สวิม",
+"en": "Kritanon Sareak",
+"code": "CS",
+"fin": "1:58.12",
+"hpl": 6,
+"pl": 25,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 7,
+"name": "มาติน เกษตรกาลาม์",
+"age": 9,
+"team": "เจยู สปริ้นท์",
+"en": "Matyn Kasetkala",
+"code": "JUSP",
+"fin": "1:56.92",
 "hpl": 5,
+"pl": 22,
+"pts": 0
+},
+{
+"ht": 4,
+"ln": 8,
+"name": "ภัทรกฤช อินทสระ",
+"age": 9,
+"team": "ศวมอ",
+"en": "Phatarakrit Intrasara",
+"code": "PSUSC",
+"fin": "1:52.90",
+"hpl": 3,
+"pl": 19,
+"pts": 0,
+"lvl": "ทองแดง"
+},
+{
+"ht": 5,
+"ln": 1,
+"name": "ปราณณวัฒน์ ปานพรหมมินทร์",
+"age": 9,
+"team": "สภอ ระนอง",
+"en": "Prannawat Panprommin",
+"code": "RPSC",
+"fin": "1:39.12",
+"hpl": 1,
+"pl": 4,
+"pts": 7,
+"lvl": "ทอง"
+},
+{
+"ht": 5,
+"ln": 2,
+"name": "ณัฐพนธ์ ทิพย์บุญทรัพย์",
+"age": 9,
+"team": "เบตงสวิม",
+"en": "Nuttaphon Tipbunsab",
+"code": "BTS",
+"fin": "1:53.54",
+"hpl": 7,
+"pl": 20,
+"pts": 0
+},
+{
+"ht": 5,
+"ln": 3,
+"name": "กาบาง ฌอง",
+"age": 9,
+"team": "KIS Barracudas",
+"en": "Gabin Jean",
+"code": "KIS",
+"fin": "1:47.10",
+"hpl": 2,
 "pl": 10,
-"pts": 1
+"pts": 1,
+"lvl": "เงิน"
+},
+{
+"ht": 5,
+"ln": 4,
+"name": "พุฒิเมธ นุกูลวุฒิโอภาส",
+"age": 9,
+"team": "ว่ายน้ำพังงา",
+"en": "Putthimate Nukunwutthiopas",
+"code": "PPSC",
+"fin": "1:47.47",
+"hpl": 3,
+"pl": 11,
+"pts": 0,
+"lvl": "ทองแดง"
+},
+{
+"ht": 5,
+"ln": 5,
+"name": "ปัญญพัฒน์ หันหาบุญ",
+"age": 9,
+"team": "ทุ่งแจ้ง",
+"en": "Punyapat Hunhabun",
+"code": "TJS",
+"fin": "1:47.48",
+"hpl": 4,
+"pl": 12,
+"pts": 0
+},
+{
+"ht": 5,
+"ln": 6,
+"name": "นัธทวัฒน์ พันมะณี",
+"age": 9,
+"team": "PCH Swim",
+"en": "Nattawat Panmanee",
+"code": "PCH",
+"fin": "1:57.95",
+"hpl": 8,
+"pl": 24,
+"pts": 0
+},
+{
+"ht": 5,
+"ln": 7,
+"name": "ปุณณวิช สมพงศ์",
+"age": 9,
+"team": "จอยทูสวิม",
+"en": "Punnawit Sompong",
+"code": "JTS",
+"fin": "1:49.41",
+"hpl": 6,
+"pl": 14,
+"pts": 0
+},
+{
+"ht": 5,
+"ln": 8,
+"name": "รัฐคุณว์ บุญเสน",
+"age": 9,
+"team": "ว่ายน้ำกระบี",
+"en": "Ratthakhun Bunsen",
+"code": "KBST",
+"fin": "1:48.07",
+"hpl": 5,
+"pl": 13,
+"pts": 0
+},
+{
+"ht": 6,
+"ln": 1,
+"name": "นภัทร ศรีชาย",
+"age": 9,
+"team": "ปิยะพัฒน์",
+"en": "Napat Srechai",
+"code": "PYP",
+"fin": "1:41.56",
+"hpl": 6,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 6,
+"ln": 2,
+"name": "กฤษณพล วงศ์หาญ",
+"age": 9,
+"team": "เบญจมราชูทิศ",
+"en": "Krisanapol Wonghan",
+"code": "BMS",
+"fin": "1:42.01",
+"hpl": 7,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 6,
+"ln": 3,
+"name": "กฤติเดช บุศยะรัฐ",
+"age": 9,
+"team": "ว่ายน้ำพังงา",
+"en": "Krittidech Butsayarat",
+"code": "PPSC",
+"fin": "1:37.34",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B",
+"lvl": "ทองแดง"
+},
+{
+"ht": 6,
+"ln": 4,
+"name": "อนาวินทร์ เกื้อธนารักษ์",
+"age": 9,
+"team": "แคท สวิม",
+"en": "Anawin Kuathanarak",
+"code": "CS",
+"fin": "1:31.03",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G",
+"lvl": "ทอง"
+},
+{
+"ht": 6,
+"ln": 5,
+"name": "ภูผา ตั้งสกุลเจริญพิพัฒน์",
+"age": 9,
+"team": "ฉลามสมุย",
+"en": "Phupha Tangsakul​jaroenphi-",
+"code": "CSSC",
+"fin": "1:35.48",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S",
+"lvl": "เงิน"
+},
+{
+"ht": 6,
+"ln": 6,
+"name": "พนธฤน เชี่ยวพานิชย์",
+"age": 9,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Pontarin Chewparnich",
+"code": "KRUO",
+"fin": "1:40.42",
+"hpl": 4,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 6,
+"ln": 7,
+"name": "วิณณ์ สวยสมพล",
+"age": 9,
+"team": "KAN Swim",
+"en": "Wynn Suaysompol",
+"code": "KAN",
+"fin": "1:41.35",
+"hpl": 5,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 6,
+"ln": 8,
+"name": "วีรพงษ์ ถาวงกลาง",
+"age": 9,
+"team": "ธีราศรม",
+"en": "Weeraphong Thawongklang",
+"code": "TRS",
+"fin": "1:50.84",
+"hpl": 8,
+"pl": 17,
+"pts": 0
 }
 ],
-"at": "2026-12-07T11:23+07:00"
+"at": "2026-12-07T11:27+07:00"
 }
 }
