@@ -64149,11 +64149,11 @@
 "team": "ศรีอรุโณทัย",
 "en": "CHAWAROJ CHAICHITATORN",
 "code": "SSC",
-"agn": 7,
+"agn": 13,
 "fin": "2:39.55",
 "hpl": 6,
-"pl": 6,
-"pts": 5
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 2,
@@ -64165,8 +64165,8 @@
 "code": "TPC",
 "fin": "2:13.96",
 "hpl": 4,
-"pl": 4,
-"pts": 7
+"pl": 7,
+"pts": 4
 },
 {
 "ht": 2,
@@ -64178,8 +64178,8 @@
 "code": "PHU",
 "fin": "3:55.06",
 "hpl": 7,
-"pl": 7,
-"pts": 4
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 2,
@@ -64191,9 +64191,8 @@
 "code": "HSC",
 "fin": "2:08.93",
 "hpl": 3,
-"pl": 3,
-"pts": 10,
-"pod": "B",
+"pl": 6,
+"pts": 5,
 "lvl": "ทองแดง"
 },
 {
@@ -64221,8 +64220,8 @@
 "code": "PYP",
 "fin": "2:18.33",
 "hpl": 5,
-"pl": 5,
-"pts": 6
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 2,
@@ -64234,12 +64233,104 @@
 "code": "TPC",
 "fin": "2:06.08",
 "hpl": 2,
+"pl": 5,
+"pts": 6,
+"lvl": "เงิน"
+},
+{
+"ht": 3,
+"ln": 1,
+"name": "ปุรุเมธ จันทรพราม",
+"age": 9,
+"team": "สภอ ระนอง",
+"en": "Purumate Chanpram",
+"code": "RPSC",
+"fin": "3:01.42",
+"hpl": 6,
+"pl": 12,
+"pts": 0
+},
+{
+"ht": 3,
+"ln": 2,
+"name": "พัทลุง เสนีย์",
+"age": 9,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Phatthalung Saenee",
+"code": "PSC",
+"fin": "1:53.34",
+"hpl": 1,
 "pl": 2,
 "pts": 15,
 "pod": "S",
+"lvl": "ทอง"
+},
+{
+"ht": 3,
+"ln": 3,
+"name": "จอมทัพ นิลละออ",
+"age": 9,
+"team": "ทุ่งแจ้ง",
+"en": "Jomthub Ninlaor",
+"code": "TJS",
+"fin": "2:16.04",
+"hpl": 4,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 3,
+"ln": 4,
+"name": "ภาคิน ทองศาสตรา",
+"age": 9,
+"team": "PCH Swim",
+"en": "Phakin Thongsastra",
+"code": "PCH",
+"fin": "1:57.16",
+"hpl": 2,
+"pl": 3,
+"pts": 10,
+"pod": "B",
 "lvl": "เงิน"
+},
+{
+"ht": 3,
+"ln": 5,
+"name": "ณัฏฐกิตติ์ สุทธิจันทร์",
+"age": 9,
+"team": "Suratthani One",
+"en": "Nutthakit Sutthijan",
+"code": "SONE",
+"fin": "2:02.25",
+"hpl": 3,
+"pl": 4,
+"pts": 7,
+"lvl": "ทองแดง"
+},
+{
+"ht": 3,
+"ln": 6,
+"name": "กิตติภูมิ บุณยัษเฐียร",
+"age": 9,
+"team": "แคท สวิม",
+"en": "Kittipoom Boonyasathian",
+"code": "CS",
+"fin": "NS"
+},
+{
+"ht": 3,
+"ln": 7,
+"name": "เอกพิชัย ยอดสุรางค์",
+"age": 9,
+"team": "ปิยะพัฒน์",
+"en": "Ekphichai Yodsurang",
+"code": "PYP",
+"fin": "2:27.91",
+"hpl": 5,
+"pl": 10,
+"pts": 1
 }
 ],
-"at": "2026-12-07T11:19+07:00"
+"at": "2026-12-07T11:23+07:00"
 }
 }
