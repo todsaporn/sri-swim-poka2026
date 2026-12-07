@@ -67389,7 +67389,7 @@
 "at": "2026-12-07T13:09+07:00"
 },
 "332": {
-"final": false,
+"final": true,
 "det": true,
 "rows": [
 {
@@ -67402,7 +67402,7 @@
 "code": "BMS",
 "fin": "2:14.74",
 "hpl": 4,
-"pl": 21,
+"pl": 28,
 "pts": 0
 },
 {
@@ -67415,7 +67415,7 @@
 "code": "HSC",
 "fin": "1:58.38",
 "hpl": 1,
-"pl": 14,
+"pl": 21,
 "pts": 0
 },
 {
@@ -67438,7 +67438,7 @@
 "code": "TPC",
 "fin": "2:03.40",
 "hpl": 2,
-"pl": 17,
+"pl": 24,
 "pts": 0
 },
 {
@@ -67461,10 +67461,10 @@
 "1:05.41"
 ]
 ],
-"agn": 21,
+"agn": 28,
 "fin": "2:03.80",
 "hpl": 3,
-"pl": 18,
+"pl": 25,
 "pts": 0
 },
 {
@@ -67477,7 +67477,7 @@
 "code": "CS",
 "fin": "2:08.82",
 "hpl": 9,
-"pl": 20,
+"pl": 27,
 "pts": 0
 },
 {
@@ -67490,7 +67490,7 @@
 "code": "HSC",
 "fin": "2:02.47",
 "hpl": 6,
-"pl": 15,
+"pl": 22,
 "pts": 0
 },
 {
@@ -67503,7 +67503,7 @@
 "code": "SONE",
 "fin": "1:51.08",
 "hpl": 4,
-"pl": 12,
+"pl": 19,
 "pts": 0
 },
 {
@@ -67516,7 +67516,7 @@
 "code": "PASC",
 "fin": "1:51.32",
 "hpl": 5,
-"pl": 13,
+"pl": 20,
 "pts": 0
 },
 {
@@ -67529,8 +67529,8 @@
 "code": "1ST",
 "fin": "1:48.96",
 "hpl": 3,
-"pl": 10,
-"pts": 1
+"pl": 17,
+"pts": 0
 },
 {
 "ht": 2,
@@ -67542,8 +67542,8 @@
 "code": "PEST",
 "fin": "1:46.40",
 "hpl": 2,
-"pl": 8,
-"pts": 3
+"pl": 15,
+"pts": 0
 },
 {
 "ht": 2,
@@ -67555,8 +67555,8 @@
 "code": "ORKS",
 "fin": "1:42.03",
 "hpl": 1,
-"pl": 4,
-"pts": 7
+"pl": 11,
+"pts": 0
 },
 {
 "ht": 2,
@@ -67568,7 +67568,7 @@
 "code": "PTNSC",
 "fin": "2:03.81",
 "hpl": 8,
-"pl": 19,
+"pl": 26,
 "pts": 0
 },
 {
@@ -67581,7 +67581,7 @@
 "code": "PSC",
 "fin": "2:02.57",
 "hpl": 7,
-"pl": 16,
+"pl": 23,
 "pts": 0
 },
 {
@@ -67594,7 +67594,7 @@
 "code": "PKT",
 "fin": "1:50.57",
 "hpl": 8,
-"pl": 11,
+"pl": 18,
 "pts": 0
 },
 {
@@ -67607,9 +67607,8 @@
 "code": "CS",
 "fin": "1:41.87",
 "hpl": 2,
-"pl": 2,
-"pts": 15,
-"pod": "S"
+"pl": 9,
+"pts": 2
 },
 {
 "ht": 3,
@@ -67621,8 +67620,8 @@
 "code": "PSUSC",
 "fin": "1:46.44",
 "hpl": 7,
-"pl": 9,
-"pts": 2
+"pl": 16,
+"pts": 0
 },
 {
 "ht": 3,
@@ -67634,8 +67633,8 @@
 "code": "KBST",
 "fin": "1:43.95",
 "hpl": 6,
-"pl": 7,
-"pts": 4
+"pl": 14,
+"pts": 0
 },
 {
 "ht": 3,
@@ -67647,8 +67646,8 @@
 "code": "TJS",
 "fin": "1:43.48",
 "hpl": 5,
-"pl": 6,
-"pts": 5
+"pl": 13,
+"pts": 0
 },
 {
 "ht": 3,
@@ -67660,9 +67659,8 @@
 "code": "ORKS",
 "fin": "1:39.14",
 "hpl": 1,
-"pl": 1,
-"pts": 25,
-"pod": "G"
+"pl": 5,
+"pts": 6
 },
 {
 "ht": 3,
@@ -67684,8 +67682,8 @@
 "code": "SONE",
 "fin": "1:42.96",
 "hpl": 4,
-"pl": 5,
-"pts": 6
+"pl": 12,
+"pts": 0
 },
 {
 "ht": 3,
@@ -67697,11 +67695,298 @@
 "code": "WSP",
 "fin": "1:41.96",
 "hpl": 3,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 4,
+"ln": 1,
+"name": "กศิณ์นันท์ นิติวงศ์ภร",
+"age": 10,
+"team": "ทบ นครตรัง",
+"en": "Kasinun Nitiwongpond",
+"code": "TRG",
+"fin": "NS"
+},
+{
+"ht": 4,
+"ln": 2,
+"name": "ภูวษา วิณิชยกุล",
+"age": 10,
+"team": "PCH Swim",
+"en": "Phuwasa Vinitchayakun",
+"code": "PCH",
+"fin": "1:41.64",
+"hpl": 7,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 4,
+"ln": 3,
+"name": "ณัฐนรี วิเศษศรี",
+"age": 10,
+"team": "ศวมอ",
+"en": "Natnaree Wisedsri",
+"code": "PSUSC",
+"fin": "NS"
+},
+{
+"ht": 4,
+"ln": 4,
+"name": "เขมจิรา แดงดิตเดรี",
+"age": 10,
+"team": "ว่ายน้ำหาดใหญ่",
+"en": "Khemchira Dangditdaree",
+"code": "HSC",
+"fin": "1:38.23",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 4,
+"ln": 5,
+"name": "ธนิดา สิริภัทรกมล",
+"age": 10,
+"team": "KAN Swim",
+"en": "Thanida Siriphatarakamol",
+"code": "KAN",
+"fin": "1:32.52",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 4,
+"ln": 6,
+"name": "ณฐมน เสนีชัย",
+"age": 10,
+"team": "ว่ายน้ำพังงา",
+"en": "Natamon Saneechai",
+"code": "PPSC",
+"fin": "1:32.60",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 4,
+"ln": 7,
+"name": "รินรดา พรมเพ็ง",
+"age": 10,
+"team": "อุ่นรัก สมุย",
+"en": "Rinrada Prompeng",
+"code": "ORKS",
+"fin": "1:39.37",
+"hpl": 5,
+"pl": 6,
+"pts": 5
+},
+{
+"ht": 4,
+"ln": 8,
+"name": "ศศิวิมล ทองเผือก",
+"age": 10,
+"team": "อุ่นรัก สมุย",
+"en": "Sasiwimol Thongpueak",
+"code": "ORKS",
+"fin": "1:36.86",
+"hpl": 3,
 "pl": 3,
 "pts": 10,
 "pod": "B"
+},
+{
+"ht": 4,
+"ln": 9,
+"name": "อาทิตยา ครรชิต",
+"age": 10,
+"team": "ครูโอสุราษฎร์ฯ",
+"en": "Artitaya Khanchai",
+"code": "KRUO",
+"fin": "1:40.34",
+"hpl": 6,
+"pl": 7,
+"pts": 4
 }
 ],
-"at": "2026-12-07T13:13+07:00"
+"at": "2026-12-07T13:17+07:00"
+},
+"333": {
+"final": false,
+"det": true,
+"rows": [
+{
+"ht": 1,
+"ln": 4,
+"name": "คาเทริน่า กเนซดอฟสกายา",
+"age": 11,
+"team": "สมุย ดอลฟิน",
+"en": "Katerina Gnezdovskaya",
+"code": "SMD",
+"fin": "NS"
+},
+{
+"ht": 1,
+"ln": 5,
+"name": "Imani Siaji",
+"age": 11,
+"team": "ธัญญปุระ",
+"en": "Imani Siaji",
+"code": "TPC",
+"fin": "2:22.10",
+"hpl": 2,
+"pl": 10,
+"pts": 1
+},
+{
+"ht": 1,
+"ln": 6,
+"name": "ZiLing Wang",
+"age": 11,
+"team": "ธัญญปุระ",
+"en": "ZiLing Wang",
+"code": "TPC",
+"fin": "2:09.99",
+"hpl": 1,
+"pl": 9,
+"pts": 2
+},
+{
+"ht": 2,
+"ln": 1,
+"name": "ณิชาภัทร จึงเจริญสุข",
+"age": 11,
+"team": "ศรีอรุโณทัย",
+"en": "Nichapat Jungjaroensuk",
+"code": "SSC",
+"pb": true,
+"sp": [
+[
+50,
+"57.85",
+"57.85"
+],
+[
+100,
+"2:05.24",
+"1:07.39"
+]
+],
+"agn": 10,
+"fin": "2:05.24",
+"hpl": 8,
+"pl": 8,
+"pts": 3
+},
+{
+"ht": 2,
+"ln": 2,
+"name": "ณัฐณิชา โค",
+"age": 11,
+"team": "ศวมอ",
+"en": "Natnicha Koh",
+"code": "PSUSC",
+"fin": "1:44.64",
+"hpl": 1,
+"pl": 1,
+"pts": 25,
+"pod": "G"
+},
+{
+"ht": 2,
+"ln": 3,
+"name": "ณญดา เดชะ",
+"age": 11,
+"team": "ทุ่งแจ้ง",
+"en": "Nayada Decha",
+"code": "TJS",
+"fin": "1:51.04",
+"hpl": 3,
+"pl": 3,
+"pts": 10,
+"pod": "B"
+},
+{
+"ht": 2,
+"ln": 4,
+"name": "ขวัญหิรัญ หิรัญกุล",
+"age": 11,
+"team": "ว่ายน้ำสตูล",
+"en": "Khwanhirun Hirunkun",
+"code": "STN",
+"fin": "1:52.86",
+"hpl": 5,
+"pl": 5,
+"pts": 6
+},
+{
+"ht": 2,
+"ln": 5,
+"name": "กัญญ์ณณัฏฐ์ จินดำ",
+"age": 11,
+"team": "ศวมอ",
+"en": "Kannanat Jindum",
+"code": "PSUSC",
+"fin": "1:47.66",
+"hpl": 2,
+"pl": 2,
+"pts": 15,
+"pod": "S"
+},
+{
+"ht": 2,
+"ln": 6,
+"name": "เกณิกา สอนเถื่อน",
+"age": 11,
+"team": "ว่ายน้ำยะลา",
+"en": "Kanika Sornthuen",
+"code": "YALA",
+"fin": "NS"
+},
+{
+"ht": 2,
+"ln": 7,
+"name": "พิชามญชุ์ ไทรเขื่อนขันธ์",
+"age": 11,
+"team": "สภอ ระนอง",
+"en": "Pichamon Saikuankan",
+"code": "RPSC",
+"fin": "1:54.49",
+"hpl": 7,
+"pl": 7,
+"pts": 4
+},
+{
+"ht": 2,
+"ln": 8,
+"name": "ณัฐพัชร์ รองสวัสดิ์",
+"age": 11,
+"team": "ว่ายน้ำสตูล",
+"en": "Nutthapat Rongsawat",
+"code": "STN",
+"fin": "1:52.81",
+"hpl": 4,
+"pl": 4,
+"pts": 7
+},
+{
+"ht": 2,
+"ln": 9,
+"name": "สิรินธร์ภัทร สุขแก้ว",
+"age": 11,
+"team": "ว่ายน้ำพัทลุง",
+"en": "Siribthaphat Sookkaew",
+"code": "PSC",
+"fin": "1:53.59",
+"hpl": 6,
+"pl": 6,
+"pts": 5
+}
+],
+"at": "2026-12-07T13:17+07:00"
 }
 }
