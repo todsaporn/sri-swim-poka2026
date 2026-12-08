@@ -8680,6 +8680,24 @@
 "fin": "2:01.14"
 },
 {
+"tie": true,
+"pl": 38,
+"name": "ธราธิป หมายแร่",
+"age": 10,
+"team": "Charam Samui Sport Club",
+"seed": "NT",
+"fin": "2:01.99"
+},
+{
+"tie": true,
+"pl": 38,
+"name": "ณฐภัทร จันทรัตน์",
+"age": 10,
+"team": "Phatthalung Swimming Club",
+"seed": "2:04.96",
+"fin": "2:01.99"
+},
+{
 "pl": null,
 "name": "ชารีฟ สามารถ",
 "age": 10,
@@ -11662,7 +11680,7 @@
 "en": "Vorarutai Wiangphattana",
 "code": "KRUO",
 "fin": "1:35.86",
-"pl": 9,
+"pl": 8,
 "pts": 2,
 "hpl": 1,
 "lvl": "ทอง"
@@ -12190,7 +12208,7 @@
 "en": "Mata Hongkaew",
 "code": "PKT",
 "fin": "1:35.86",
-"pl": 9,
+"pl": 8,
 "pts": 2,
 "hpl": 7
 },
@@ -12274,6 +12292,26 @@
 "seed": "1:39.71",
 "fin": "1:35.77",
 "pts": 4
+},
+{
+"tie": true,
+"pl": 8,
+"name": "มาตา หงษ์แก้ว",
+"age": 9,
+"team": "Phuket Swimming Club",
+"seed": "1:39.23",
+"fin": "1:35.86",
+"pts": 2
+},
+{
+"tie": true,
+"pl": 8,
+"name": "วรฤทัย เวียงพัฒนา",
+"age": 9,
+"team": "Kuo O Suratthani",
+"seed": "NT",
+"fin": "1:35.86",
+"pts": 2
 },
 {
 "pl": 10,
@@ -13746,6 +13784,26 @@
 "seed": "1:30.06",
 "fin": "1:29.09",
 "pts": 2
+},
+{
+"tie": true,
+"pl": 10,
+"name": "วรวลัญช์ เพ็งจันทร์",
+"age": 11,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "1:40.68",
+"fin": "1:29.13",
+"pts": 1
+},
+{
+"tie": true,
+"pl": 10,
+"name": "ศิรภัสสร ทองคำ",
+"age": 11,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "1:30.20",
+"fin": "1:29.13",
+"pts": 1
 },
 {
 "pl": 12,
@@ -21086,7 +21144,7 @@
 "fin": "37.48",
 "pl": 9,
 "pts": 2,
-"hpl": 2
+"hpl": 1
 },
 {
 "ht": 2,
@@ -21320,6 +21378,26 @@
 "seed": "38.03",
 "fin": "36.88",
 "pts": 3
+},
+{
+"tie": true,
+"pl": 9,
+"name": "จาอี้ ชู",
+"age": 13,
+"team": "Psu Swimming Center",
+"seed": "39.01",
+"fin": "37.48",
+"pts": 2
+},
+{
+"tie": true,
+"pl": 9,
+"name": "เดชปพน รุ่งมี",
+"age": 13,
+"team": "K.A.N Swimming Club Phuket",
+"seed": "39.93",
+"fin": "37.48",
+"pts": 2
 },
 {
 "pl": 11,
@@ -24117,8 +24195,8 @@
 "pl": 2,
 "pts": 15,
 "pod": "S",
-"hpl": 3,
-"lvl": "ทองแดง"
+"hpl": 2,
+"lvl": "เงิน"
 }
 ],
 "live": true,
@@ -24133,6 +24211,26 @@
 "seed": "49.01",
 "fin": "49.79",
 "pts": 25
+},
+{
+"tie": true,
+"pl": 2,
+"name": "พิชญ์ชาสินิน สิงห์โต",
+"age": 8,
+"team": "Phangnga Province Swim Club",
+"seed": "54.18",
+"fin": "51.18",
+"pts": 15
+},
+{
+"tie": true,
+"pl": 2,
+"name": "คุณัญญา ทองเผือก",
+"age": 8,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "57.33",
+"fin": "51.18",
+"pts": 15
 },
 {
 "pl": 4,
@@ -24611,7 +24709,7 @@
 "en": "NATTANICHA TRITHAITEERA",
 "code": "JTS",
 "fin": "55.32",
-"pl": 20,
+"pl": 18,
 "pts": 0,
 "hpl": 1,
 "lvl": "ทอง"
@@ -24688,7 +24786,7 @@
 "en": "Hatsaporn Jittbunjong",
 "code": "WSP",
 "fin": "55.32",
-"pl": 20,
+"pl": 18,
 "pts": 0,
 "hpl": 5
 },
@@ -25123,6 +25221,24 @@
 "team": "Joy to Swim",
 "seed": "53.24",
 "fin": "54.19"
+},
+{
+"tie": true,
+"pl": 18,
+"name": "หรรษพร จิตรบรรจง",
+"age": 9,
+"team": "Water Sport of Phangnga",
+"seed": "56.39",
+"fin": "55.32"
+},
+{
+"tie": true,
+"pl": 18,
+"name": "ณัฐณิชา ไตรไทยธีระ",
+"age": 9,
+"team": "Joy to Swim",
+"seed": "59.33",
+"fin": "55.32"
 },
 {
 "pl": 20,
@@ -27443,6 +27559,24 @@
 "team": "Phangnga Province Swim Club",
 "seed": "43.70",
 "fin": "45.17"
+},
+{
+"tie": true,
+"pl": 17,
+"name": "ณัฐิดา จิตรบรรจง",
+"age": 12,
+"team": "Water Sport of Phangnga",
+"seed": "52.91",
+"fin": "45.43"
+},
+{
+"tie": true,
+"pl": 17,
+"name": "พิมพ์มาดา นะราแก้ว",
+"age": 12,
+"team": "Water Sport of Phangnga",
+"seed": "45.96",
+"fin": "45.43"
 },
 {
 "pl": 19,
@@ -32719,6 +32853,24 @@
 "fin": "1:21.04"
 },
 {
+"tie": true,
+"pl": 12,
+"name": "ปราณณวัฒน์ ปานพรหมมินทร์",
+"age": 9,
+"team": "Ranong Police Swimming Club",
+"seed": "1:30.03",
+"fin": "1:21.76"
+},
+{
+"tie": true,
+"pl": 12,
+"name": "ภูผา ตั้งสกุลเจริญพิพัฒน์",
+"age": 9,
+"team": "Charam Samui Sport Club",
+"seed": "1:23.00",
+"fin": "1:21.76"
+},
+{
 "pl": 14,
 "name": "ปุณณวิช สมพงศ์",
 "age": 9,
@@ -33246,7 +33398,7 @@
 "fin": "1:31.43",
 "pl": 36,
 "pts": 0,
-"hpl": 8
+"hpl": 7
 },
 {
 "ht": 3,
@@ -33932,6 +34084,24 @@
 "fin": "1:30.47"
 },
 {
+"tie": true,
+"pl": 36,
+"name": "เบญจมินทร์ นิโคลัส แบร์รี่",
+"age": 10,
+"team": "Trang Municipality",
+"seed": "1:35.31",
+"fin": "1:31.43"
+},
+{
+"tie": true,
+"pl": 36,
+"name": "เอื้ออังกูรย์ เกียรติเรือง -",
+"age": 10,
+"team": "Benjamarachutit Swim Team",
+"seed": "1:34.26",
+"fin": "1:31.43"
+},
+{
 "pl": 38,
 "name": "ภาณุวิชญ์ แก้วสว่าง",
 "age": 10,
@@ -34204,7 +34374,7 @@
 "fin": "1:27.66",
 "pl": 26,
 "pts": 0,
-"hpl": 7
+"hpl": 6
 },
 {
 "ht": 3,
@@ -34747,6 +34917,24 @@
 "team": "Psu Swimming Center",
 "seed": "1:39.96",
 "fin": "1:25.42"
+},
+{
+"tie": true,
+"pl": 26,
+"name": "กฤษดินทร์ จาดประทุม",
+"age": 11,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "1:25.54",
+"fin": "1:27.66"
+},
+{
+"tie": true,
+"pl": 26,
+"name": "ณัฏฐนันท์ สุทธิจันทร์",
+"age": 11,
+"team": "Suratthani One Swim Team",
+"seed": "1:30.08",
+"fin": "1:27.66"
 },
 {
 "pl": 28,
@@ -37638,7 +37826,7 @@
 "fin": "1:03.80",
 "pl": 16,
 "pts": 0,
-"hpl": 7
+"hpl": 6
 },
 {
 "ht": 2,
@@ -37917,6 +38105,24 @@
 "team": "Trang Municipality",
 "seed": "1:08.75",
 "fin": "1:03.75"
+},
+{
+"tie": true,
+"pl": 16,
+"name": "สิริปัญโญ ตรีรัตนประเสริฐ",
+"age": 18,
+"team": "Trang Municipality",
+"seed": "1:02.38",
+"fin": "1:03.80"
+},
+{
+"tie": true,
+"pl": 16,
+"name": "พสิษฐ์ ชูชาติ",
+"age": 18,
+"team": "Phuket Country Home Swim Team",
+"seed": "1:01.55",
+"fin": "1:03.80"
 },
 {
 "pl": 18,
@@ -43217,7 +43423,7 @@
 "fin": "1:07.75",
 "pl": 4,
 "pts": 7,
-"hpl": 5
+"hpl": 4
 },
 {
 "ht": 2,
@@ -43276,6 +43482,26 @@
 "seed": "1:06.13",
 "fin": "1:06.20",
 "pts": 10
+},
+{
+"tie": true,
+"pl": 4,
+"name": "ปาลิตา เป็ดสุวรรณ",
+"age": 15,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "1:03.86",
+"fin": "1:07.75",
+"pts": 7
+},
+{
+"tie": true,
+"pl": 4,
+"name": "ปัณฑิตา คงนุ่น",
+"age": 15,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "1:06.04",
+"fin": "1:07.75",
+"pts": 7
 },
 {
 "pl": 6,
@@ -51409,6 +51635,24 @@
 "team": "Hatyai Swimming Club",
 "seed": "48.38",
 "fin": "42.19"
+},
+{
+"tie": true,
+"pl": 12,
+"name": "ปุณณวิช สมพงศ์",
+"age": 9,
+"team": "Joy to Swim",
+"seed": "42.72",
+"fin": "42.36"
+},
+{
+"tie": true,
+"pl": 12,
+"name": "ธารณ์ หงอสกุล",
+"age": 9,
+"team": "Kis Barracudas",
+"seed": "54.00",
+"fin": "42.36"
 },
 {
 "pl": 14,
@@ -60496,7 +60740,7 @@
 "fin": "40.69",
 "pl": 18,
 "pts": 0,
-"hpl": 7
+"hpl": 6
 },
 {
 "ht": 3,
@@ -60829,6 +61073,24 @@
 "team": "Satun Municipality Swimming",
 "seed": "43.47",
 "fin": "40.42"
+},
+{
+"tie": true,
+"pl": 18,
+"name": "ดารินทร แสนภักดี",
+"age": 12,
+"team": "Psu Swimming Center",
+"seed": "39.74",
+"fin": "40.69"
+},
+{
+"tie": true,
+"pl": 18,
+"name": "ริฟฟาน่า มรรคาเขต",
+"age": 12,
+"team": "Satun Municipality Swimming",
+"seed": "42.28",
+"fin": "40.69"
 },
 {
 "pl": 20,
@@ -67422,6 +67684,24 @@
 "pts": 1
 },
 {
+"tie": true,
+"pl": 11,
+"name": "วชิรวิทย์ ผลพนม",
+"age": 8,
+"team": "P.E.Swimming Team",
+"seed": "42.75",
+"fin": "40.78"
+},
+{
+"tie": true,
+"pl": 11,
+"name": "ยุทธชวินทร์ ถนนทอง",
+"age": 8,
+"team": "Phuket Swimming Club",
+"seed": "51.31",
+"fin": "40.78"
+},
+{
 "pl": 13,
 "name": "ธนานพ แสงดาว",
 "age": 8,
@@ -71655,7 +71935,7 @@
 "fin": "28.36",
 "pl": 4,
 "pts": 7,
-"hpl": 5
+"hpl": 4
 },
 {
 "ht": 3,
@@ -71701,6 +71981,26 @@
 "seed": "29.61",
 "fin": "28.23",
 "pts": 10
+},
+{
+"tie": true,
+"pl": 4,
+"name": "วัชรากร เทียรขำ",
+"age": 13,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "30.05",
+"fin": "28.36",
+"pts": 7
+},
+{
+"tie": true,
+"pl": 4,
+"name": "ชวัลวิทย์ นาคแก้ว",
+"age": 13,
+"team": "Krabi Swimming Team",
+"seed": "29.30",
+"fin": "28.36",
+"pts": 7
 },
 {
 "pl": 6,
@@ -72194,7 +72494,7 @@
 "pl": 2,
 "pts": 15,
 "pod": "S",
-"hpl": 3
+"hpl": 2
 },
 {
 "ht": 3,
@@ -72219,6 +72519,26 @@
 "seed": "26.01",
 "fin": "27.07",
 "pts": 25
+},
+{
+"tie": true,
+"pl": 2,
+"name": "Pavel Khristenko",
+"age": 14,
+"team": "Thanyapura Phuket",
+"seed": "28.56",
+"fin": "27.21",
+"pts": 15
+},
+{
+"tie": true,
+"pl": 2,
+"name": "กันตพัฒน์ ทองสุวรรณ",
+"age": 14,
+"team": "Benjamarachutit Swim Team",
+"seed": "26.32",
+"fin": "27.21",
+"pts": 15
 },
 {
 "pl": 4,
@@ -74966,6 +75286,24 @@
 "team": "Water Sport of Phangnga",
 "seed": "48.03",
 "fin": "42.22"
+},
+{
+"tie": true,
+"pl": 17,
+"name": "พิชญ์ชาสินิน สิงห์โต",
+"age": 8,
+"team": "Phangnga Province Swim Club",
+"seed": "44.31",
+"fin": "42.53"
+},
+{
+"tie": true,
+"pl": 17,
+"name": "ญาณิสา จุลเสนีชร",
+"age": 8,
+"team": "Ranong Police Swimming Club",
+"seed": "52.84",
+"fin": "42.53"
 },
 {
 "pl": 19,
@@ -84500,7 +84838,7 @@
 "fin": "2:04.43",
 "pl": 23,
 "pts": 0,
-"hpl": 5
+"hpl": 4
 },
 {
 "ht": 4,
@@ -84590,8 +84928,8 @@
 "fin": "1:45.24",
 "pl": 10,
 "pts": 1,
-"hpl": 3,
-"lvl": "ทองแดง"
+"hpl": 2,
+"lvl": "เงิน"
 },
 {
 "ht": 4,
@@ -84803,6 +85141,26 @@
 "pts": 2
 },
 {
+"tie": true,
+"pl": 10,
+"name": "มาตา หงษ์แก้ว",
+"age": 9,
+"team": "Phuket Swimming Club",
+"seed": "1:54.57",
+"fin": "1:45.24",
+"pts": 1
+},
+{
+"tie": true,
+"pl": 10,
+"name": "ณัฐกฤตา สุขขัง",
+"age": 9,
+"team": "Kuo O Suratthani",
+"seed": "1:50.83",
+"fin": "1:45.24",
+"pts": 1
+},
+{
 "pl": 12,
 "name": "ปวริศา ศรีโดน",
 "age": 9,
@@ -84889,6 +85247,24 @@
 "team": "Satun Municipality Swimming",
 "seed": "NT",
 "fin": "1:59.85"
+},
+{
+"tie": true,
+"pl": 23,
+"name": "ปุณญาวดี นุ่นสุข",
+"age": 9,
+"team": "Pattani Swimming",
+"seed": "2:14.52",
+"fin": "2:04.43"
+},
+{
+"tie": true,
+"pl": 23,
+"name": "รินรดา แสนภักดี",
+"age": 9,
+"team": "Water Sport of Phangnga",
+"seed": "1:58.63",
+"fin": "2:04.43"
 },
 {
 "pl": 25,
@@ -93710,7 +94086,7 @@
 "pb": true,
 "agn": 44,
 "fin": "44.31",
-"pl": 14,
+"pl": 12,
 "pts": 0,
 "hpl": 3,
 "lvl": "ทองแดง"
@@ -93764,7 +94140,7 @@
 "en": "Putthimate Nukunwutthiopas",
 "code": "PPSC",
 "fin": "44.31",
-"pl": 14,
+"pl": 12,
 "pts": 0,
 "hpl": 3,
 "lvl": "ทองแดง"
@@ -94040,6 +94416,24 @@
 "team": "Phatthalung Swimming Club",
 "seed": "47.98",
 "fin": "42.98"
+},
+{
+"tie": true,
+"pl": 12,
+"name": "กันทรากร จรรยาเลิศ",
+"age": 9,
+"team": "Sriarunothai Swimming Club",
+"seed": "50.07",
+"fin": "44.31"
+},
+{
+"tie": true,
+"pl": 12,
+"name": "พุฒิเมธ นุกูลวุฒิโอภาส",
+"age": 9,
+"team": "Phangnga Province Swim Club",
+"seed": "43.37",
+"fin": "44.31"
 },
 {
 "pl": 14,
@@ -95841,6 +96235,24 @@
 "team": "Hatyai Swimming Club",
 "seed": "46.58",
 "fin": "40.91"
+},
+{
+"tie": true,
+"pl": 13,
+"name": "อติวิชญ์ ราชนุช",
+"age": 11,
+"team": "Piyapat",
+"seed": "47.42",
+"fin": "41.07"
+},
+{
+"tie": true,
+"pl": 13,
+"name": "จักรภัทร ศรีสำเนียม",
+"age": 11,
+"team": "Sriarunothai Swimming Club",
+"seed": "51.65",
+"fin": "41.07"
 },
 {
 "pl": 15,
@@ -98450,6 +98862,24 @@
 "pts": 1
 },
 {
+"tie": true,
+"pl": 11,
+"name": "ศิระ พรหมเพ็ชร",
+"age": 15,
+"team": "Phuket Country Home Swim Team",
+"seed": "32.74",
+"fin": "30.21"
+},
+{
+"tie": true,
+"pl": 11,
+"name": "Kraiwish Prapaipichit",
+"age": 15,
+"team": "F1rst Swim Team",
+"seed": "28.83",
+"fin": "30.21"
+},
+{
 "pl": 13,
 "name": "Taenkhun Phiphitkun",
 "age": 15,
@@ -98512,6 +98942,24 @@
 "team": "Phatthalung Swimming Club",
 "seed": "34.53",
 "fin": "34.57"
+},
+{
+"tie": true,
+"pl": 21,
+"name": "พงศกร บุญเกิด",
+"age": 15,
+"team": "Water Sport of Phangnga",
+"seed": "37.69",
+"fin": "35.39"
+},
+{
+"tie": true,
+"pl": 21,
+"name": "เผ่าทอง ทองฟุก",
+"age": 15,
+"team": "Water Sport of Phangnga",
+"seed": "33.26",
+"fin": "35.39"
 },
 {
 "pl": 23,
@@ -98860,7 +99308,7 @@
 "fin": "28.35",
 "pl": 5,
 "pts": 6,
-"hpl": 5
+"hpl": 4
 },
 {
 "ht": 3,
@@ -98928,6 +99376,46 @@
 "seed": "28.82",
 "fin": "28.18",
 "pts": 7
+},
+{
+"tie": true,
+"pl": 5,
+"name": "นะโม เจย์ เรนย์โนลด์",
+"age": 16,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "28.60",
+"fin": "28.35",
+"pts": 6
+},
+{
+"tie": true,
+"pl": 5,
+"name": "ชิติพัทธ์ ประมงค์",
+"age": 19,
+"team": "Psu Swimming Center",
+"seed": "28.10",
+"fin": "28.35",
+"pts": 6
+},
+{
+"tie": true,
+"pl": 7,
+"name": "สรรพัชญ์ โสมสง",
+"age": 16,
+"team": "Trang Municipality",
+"seed": "30.50",
+"fin": "29.08",
+"pts": 4
+},
+{
+"tie": true,
+"pl": 7,
+"name": "ภาณุพล ศรีภักดี",
+"age": 17,
+"team": "Suratthani One Swim Team",
+"seed": "28.93",
+"fin": "29.08",
+"pts": 4
 },
 {
 "pl": 9,
@@ -99973,7 +100461,7 @@
 "en": "NATCHUTA PAOSAKUL",
 "code": "MRSC",
 "fin": "1:10.45",
-"pl": 25,
+"pl": 24,
 "pts": 0,
 "hpl": 2,
 "lvl": "เงิน"
@@ -100025,10 +100513,10 @@
 "code": "SSC",
 "agn": 30,
 "fin": "1:10.45",
-"pl": 25,
+"pl": 24,
 "pts": 0,
-"hpl": 3,
-"lvl": "ทองแดง"
+"hpl": 2,
+"lvl": "เงิน"
 },
 {
 "ht": 1,
@@ -100562,6 +101050,24 @@
 "team": "Ranong Police Swimming Club",
 "seed": "1:19.45",
 "fin": "1:03.39"
+},
+{
+"tie": true,
+"pl": 24,
+"name": "พิมพ์ลภัส อินตัน",
+"age": 8,
+"team": "Sriarunothai Swimming Club",
+"seed": "NT",
+"fin": "1:10.45"
+},
+{
+"tie": true,
+"pl": 24,
+"name": "ณัฐชุตา ปาวสกุล",
+"age": 8,
+"team": "Marine Swimming Club",
+"seed": "NT",
+"fin": "1:10.45"
 },
 {
 "pl": 26,
@@ -102122,6 +102628,26 @@
 "seed": "42.62",
 "fin": "40.13",
 "pts": 4
+},
+{
+"tie": true,
+"pl": 8,
+"name": "Nunnapin Romsala",
+"age": 10,
+"team": "F1rst Swim Team",
+"seed": "40.24",
+"fin": "41.15",
+"pts": 3
+},
+{
+"tie": true,
+"pl": 8,
+"name": "Tatpicha Wongwicharn",
+"age": 10,
+"team": "F1rst Swim Team",
+"seed": "40.70",
+"fin": "41.15",
+"pts": 3
 },
 {
 "pl": 10,
@@ -119865,7 +120391,7 @@
 "code": "PCH",
 "fin": "2:34.39",
 "pl": 8,
-"pts": 3,
+"pts": 2,
 "hpl": 8
 },
 {
@@ -119999,7 +120525,7 @@
 "code": "ORKS",
 "fin": "2:34.39",
 "pl": 8,
-"pts": 3,
+"pts": 2,
 "hpl": 9
 },
 {
@@ -120230,7 +120756,7 @@
 "ln": 7,
 "pl": 10,
 "pts": 1,
-"hpl": 2
+"hpl": 1
 },
 {
 "name": "ณัฐชยา รอดริน",
@@ -120241,7 +120767,7 @@
 "ln": 8,
 "pl": 24,
 "pts": 0,
-"hpl": 6
+"hpl": 5
 },
 {
 "name": "พิชชา กาหลั่ยภูมิ",
@@ -120252,7 +120778,7 @@
 "ln": 4,
 "pl": 27,
 "pts": 0,
-"hpl": 8
+"hpl": 7
 },
 {
 "name": "อริสา ธรรมณรงค์",
@@ -120263,7 +120789,7 @@
 "ln": 3,
 "pl": 29,
 "pts": 0,
-"hpl": 5
+"hpl": 4
 },
 {
 "name": "กศิณ์นันท์ นิติวงศ์ภร",
@@ -120310,7 +120836,7 @@
 "ln": 5,
 "pl": 29,
 "pts": 0,
-"hpl": 4
+"hpl": 3
 },
 {
 "name": "ณัฐชยา แผ้วพันธ์ชู",
@@ -120321,7 +120847,7 @@
 "ln": 6,
 "pl": 37,
 "pts": 0,
-"hpl": 11
+"hpl": 10
 },
 {
 "name": "ดากานดา รัตนะ",
@@ -120505,6 +121031,24 @@
 "team": "Satun Municipality Swimming",
 "seed": "2:49.60",
 "fin": "3:00.87"
+},
+{
+"tie": true,
+"pl": 17,
+"name": "ศศิวิมล ทองเผือก",
+"age": 10,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "3:14.97",
+"fin": "3:02.23"
+},
+{
+"tie": true,
+"pl": 17,
+"name": "ภรณ์ชนก คำพลี",
+"age": 10,
+"team": "Satun Municipality Swimming",
+"seed": "3:04.11",
+"fin": "3:02.23"
 },
 {
 "pl": 19,
@@ -121572,6 +122116,26 @@
 "seed": "2:36.76",
 "fin": "2:33.64",
 "pts": 4
+},
+{
+"tie": true,
+"pl": 8,
+"name": "อัญญาฎา ศักดิ์เกิด",
+"age": 15,
+"team": "Phuket Country Home Swim Team",
+"seed": "2:32.54",
+"fin": "2:34.39",
+"pts": 2
+},
+{
+"tie": true,
+"pl": 8,
+"name": "พัทธนันท์ ศิริแก้ว",
+"age": 15,
+"team": "Oonrak Koh Samui Swim Team",
+"seed": "2:28.17",
+"fin": "2:34.39",
+"pts": 2
 },
 {
 "pl": 10,

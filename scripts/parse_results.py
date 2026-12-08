@@ -20,9 +20,9 @@ NOR = re.compile(r'^(?P<ht>\d+) (?P<ln>\d+) (?P<name>.+?) (?P<fin>DQ|SC|NS|DNS|D
 NO = re.compile(rf'^(?P<ht>\d+) (?P<ln>\d+) (?P<name>.+?) (?P<age>\d{{1,2}}) (?P<team>\S.*?) (?P<fin>DQ|SC|NS|DNS|DFS|DNF)(?: (?P<pts>\d+))?.*$')
 # HY-TEK relay results: "3 Sriarunothai Swimming Club A NT 2:13.91 [pts]"
 HYREL = re.compile(rf'^(?P<pl>\d+|-+) (?P<team>[A-Za-z][A-Za-z .&\'-]+?) (?P<rel>[A-D]) (?P<seed>NT|{TM}) (?P<fin>{TM}|DQ|DNS|NS|DFS|SCR)(?P<rec>#)?(?: (?:{TM}))?(?: (?P<pts>\d+(?:\.\d+)?))?$')
-# HY-TEK individual results (e.g. surat2026): "pl name [initial] age team seed [X]final [pts]"; '---' = no place.
+# HY-TEK individual results (e.g. surat2026): "[*]pl name [initial] age team seed [X]final [pts]"; '---' = no place.
 # No heat/lane columns, so these go to 'hy' and merge_results.py lays them over the live rows (which know heat/lane).
-HYIND = re.compile(rf'^(?P<pl>\d+|-{{2,}}) (?P<name>.+?)(?: [A-Z])? (?P<age>\d{{1,2}}) (?P<team>\S.*?) (?P<seed>NT|NS|{TM}) (?P<exh>X)?(?P<fin>(?:{TM})|DQ|NS|DNS|DFS|DNF|SCR)(?P<rec>[#*]+)?(?: (?P<pts>\d+(?:\.\d+)?))?$')
+HYIND = re.compile(rf'^(?P<tie>\*)?(?P<pl>\d+|-{{2,}}) (?P<name>.+?)(?: [A-Z])? (?P<age>\d{{1,2}}) (?P<team>\S.*?) (?P<seed>NT|NS|{TM}) (?P<exh>X)?(?P<fin>(?:{TM})|DQ|NS|DNS|DFS|DNF|SCR)(?P<rec>[#*]+)?(?: (?P<pts>\d+(?:\.\d+)?))?$')
 def ntime(t):
     t = re.sub(r'^0+(?=\d)', '', t)          # 01:26.62 -> 1:26.62
     if t.startswith('0:'): t = t[2:]
@@ -99,6 +99,7 @@ def parse(pdf):
             g['age'] = int(g['age']); g['fin'] = ntime(g['fin']) if re.match(TM, g['fin']) else g['fin']
             if g.get('pts'): g['pts'] = int(float(g['pts']))
             if g.get('exh'): g['exh'] = True
+            if g.get('tie'): g['tie'] = True   # '*24' = tied place
             hy.append(g); last = g; continue
         if r:
             g = {k: v for k, v in r.groupdict().items() if v}
