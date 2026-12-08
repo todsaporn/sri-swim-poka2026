@@ -43,6 +43,10 @@
   "url": "https://ktesayrfgodtdoaanzpg.supabase.co",
   "key": "sb_publishable_i9LrZVACqgEOWYRmpylTLA_VUY-t0zr"
  },
+ "medal_fix": [
+  {"ev": 213, "name": "ณัฐลัดดา พิมเสน", "lvl": "เงิน"},
+  {"ev": 314, "name": "พิมพ์ลภัส อินตัน", "lvl": "เงิน"}
+ ],
  "rules": {
   "points": [
    25,

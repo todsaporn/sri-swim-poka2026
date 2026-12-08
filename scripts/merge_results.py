@@ -6,6 +6,9 @@
   place in heat and the per-heat medal are worked out again. The live feed misses DQs, so without this a disqualified
   swimmer keeps a medal and everyone behind them in the heat gets the wrong colour.
 Runs after fetch_live.py in the workflow, also when that fails.
+
+The PDF correction is on only when config rules.pdf_correct is true. Otherwise the live rows are kept as they are and
+only the medals listed in config 'medal_fix' ([{ev, name, lvl}]) are changed.
 """
 import json, os, re, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -85,18 +88,33 @@ def apply_pdf(ev, live_rows, hy):
     heat_medals(ev, out)
     return out, n
 
+PDF_ON = RULES.get('pdf_correct', False)
+MFIX = CFG.get('medal_fix', [])
+def fix_medals(ev, rows):
+    n = 0
+    for f in MFIX:
+        if int(f['ev']) != int(ev): continue
+        for r in rows:
+            if nth(f['name']) in nth(r.get('name')):
+                if f.get('lvl'): r['lvl'] = f['lvl']
+                else: r.pop('lvl', None)
+                n += 1
+    return n
+
 fixed = {}
 for k in sorted(set(cache) | {k for k, v in res.items() if v.get('hy')}, key=int):
     cur = res.get(k, {})
     if cur.get('rows') and not cur.get('live'): continue        # a complete (CNX-layout) PDF wins as it is
     live = cache.get(k)
     rows = live['rows'] if live else []
-    hy = cur.get('hy')
+    hy = cur.get('hy') if PDF_ON else None
     if hy:
         rows, n = apply_pdf(k, rows, hy)
         if n: fixed[k] = n
+    else: rows = [dict(r) for r in rows]
+    if fix_medals(k, rows): fixed[k] = fixed.get(k, 0) + 1
     res[k] = dict(ev=int(k), rec=cur.get('rec'), printed=cur.get('printed') or (live or {}).get('at'), unparsed=cur.get('unparsed', []),
-                  rows=rows, live=bool(live), final=bool(hy) or bool((live or {}).get('final')), **({'pdf': True} if hy else {}))
-    if hy: res[k]['hy'] = hy
+                  rows=rows, live=bool(live), final=bool(cur.get('hy')) or bool((live or {}).get('final')), **({'pdf': True} if hy else {}))
+    if cur.get('hy'): res[k]['hy'] = cur['hy']
 json.dump(res, open(RJ, 'w'), ensure_ascii=False, indent=0)
-print('merged:', len(res), 'events; corrected from PDF:', fixed)
+print('merged:', len(res), 'events; corrected:', fixed)
