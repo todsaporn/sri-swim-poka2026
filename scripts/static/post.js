@@ -357,7 +357,7 @@
     const NAVY = '#0a2a5e', NAVY2 = '#1450a3', GOLD = '#c8952a', GOLD2 = '#f3d27a', GOLDD = '#9c6f12', INK = '#22385a', MUT = '#5d6f86', WHITE = '#ffffff';
     const img = async s => { try { return await loadImg(s) } catch (e) { return null } };
     const cert = (typeof DATA !== 'undefined' && DATA.meet && DATA.meet.cert) || {};
-    const [school, club, coach, ban, circ, spon, tasa] = await Promise.all([img('seal-sri.png'), img('logo.png'), img(COACH.img), img(cert.banner || 'meet-banner.jpg'), circleImg(info), cert.sponsors ? img(cert.sponsors) : null, PM().certLogo ? img(PM().certLogo) : null]);
+    const [school, club, coach, ban, circ, spon, tasa, mph] = await Promise.all([img('seal-sri.png'), img('logo.png'), img(COACH.img), img(cert.banner || 'meet-banner.jpg'), circleImg(info), cert.sponsors ? img(cert.sponsors) : null, PM().certLogo ? img(PM().certLogo) : null, cert.medalPhoto ? img(cert.medalPhoto) : null]);
     let g;
     // paper
     g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#fffdf7'); g.addColorStop(1, '#eef5fb'); x.fillStyle = g; x.fillRect(0, 0, W, H);
@@ -431,7 +431,7 @@
       x.textAlign = 'left' }
 
     // body: drawn on its own layer, then centred between the meet band and the footer
-    const P0 = PM(), FH = spon ? 190 : 140, FY = H - FH, TOP = 360 + (P0.venueC ? 30 : 0) + (P0.certNote ? (P0.certLogo || P0.certSub ? 66 : 30) : 0), BOT = FY - 22, MID = (X0 + X1) / 2;
+    const P0 = PM(), FH = (spon ? 190 : 140) + (mph ? 20 : 0), FY = H - FH, TOP = 360 + (P0.venueC ? 30 : 0) + (P0.certNote ? (P0.certLogo || P0.certSub ? 66 : 30) : 0), BOT = FY - 22, MID = (X0 + X1) / 2;
     const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d');
     let y = TOP;
     // name with prefix, white halo
@@ -471,8 +471,13 @@
 
     // footer: coach credit
     x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
-    { const r = 46, cy = FY + (spon ? 62 : 72); x.font = K(700, 36); const nw = x.measureText(COACH.name).width; x.font = K(500, 22); const lw = x.measureText('ฝึกสอนโดย').width;
-      const tot = r * 2 + 22 + lw + 14 + nw, cx = MID - tot / 2 + r;
+    { const r = 46, cy = FY + (spon ? 62 : 72) + (mph ? 10 : 0); x.font = K(700, 36); const nw = x.measureText(COACH.name).width; x.font = K(500, 22); const lw = x.measureText('ฝึกสอนโดย').width;
+      let cmid = MID;
+      if (mph) { const h = 116, w = h * mph.width / mph.height, y0 = cy - h / 2;   // the meet's medals, small photo card
+        x.save(); x.shadowColor = 'rgba(10,42,94,.25)'; x.shadowBlur = 14; x.shadowOffsetY = 4; x.fillStyle = WHITE; rr(x, X0 - 6, y0 - 6, w + 12, h + 12, 16); x.fill(); x.restore();
+        x.save(); rr(x, X0, y0, w, h, 12); x.clip(); x.drawImage(mph, X0, y0, w, h); x.restore(); x.strokeStyle = GOLD; x.lineWidth = 2; rr(x, X0, y0, w, h, 12); x.stroke();
+        cmid = (X0 + w + 20 + X1) / 2 }
+      const tot = r * 2 + 22 + lw + 14 + nw, cx = cmid - tot / 2 + r;
       x.save(); x.beginPath(); x.arc(cx, cy, r + 5, 0, 7); g = x.createLinearGradient(cx - r, cy - r, cx + r, cy + r); g.addColorStop(0, GOLD2); g.addColorStop(1, GOLD); x.fillStyle = g; x.shadowColor = 'rgba(0,0,0,.2)'; x.shadowBlur = 10; x.fill(); x.restore();
       if (coach) { x.save(); x.beginPath(); x.arc(cx, cy, r, 0, 7); x.clip(); x.drawImage(coach, cx - r, cy - r, r * 2, r * 2); x.restore() }
       x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillStyle = MUT; x.font = K(500, 22); x.fillText('ฝึกสอนโดย', cx + r + 22, cy + 2); x.fillStyle = NAVY; x.font = K(700, 36); x.fillText(COACH.name, cx + r + 22 + lw + 14, cy + 2); x.textBaseline = 'alphabetic' }
