@@ -35,7 +35,7 @@ ev=None; heat=None; out=[]; events={}
 for L in lines:
     its=sorted(L['its'],key=lambda i:i['x'])
     full=clean(' '.join(i['t'] for i in its))
-    m=re.match(r'Event (\d+) (Boys|Girls) (.+?) (\d+) (?:SC|LC) Meter (.+)$',full)
+    m=re.match(r'Event (\d+) (Boys|Girls|Mixed|Men|Women) (.+?) (\d+) (?:SC|LC) Meter (.+)$',full)
     if m:
         ev=dict(no=int(m[1]),gender=m[2],age=m[3],dist=int(m[4]),stroke=m[5]); events[ev['no']]=ev; heat=None; continue
     m=re.match(r'Heat (\d+) of (\d+) Finals Starts at (.+)$',full)
