@@ -29,6 +29,7 @@ jobs:
           python scripts/fetch_results.py
           python scripts/parse_results.py
           python scripts/fetch_live.py || echo 'live results failed'
+          python scripts/merge_results.py
       - name: Build site (all meets)
         run: |
           python scripts/fetch_assets.py || true

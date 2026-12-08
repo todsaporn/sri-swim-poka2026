@@ -20,6 +20,9 @@ NOR = re.compile(r'^(?P<ht>\d+) (?P<ln>\d+) (?P<name>.+?) (?P<fin>DQ|SC|NS|DNS|D
 NO = re.compile(rf'^(?P<ht>\d+) (?P<ln>\d+) (?P<name>.+?) (?P<age>\d{{1,2}}) (?P<team>\S.*?) (?P<fin>DQ|SC|NS|DNS|DFS|DNF)(?: (?P<pts>\d+))?.*$')
 # HY-TEK relay results: "3 Sriarunothai Swimming Club A NT 2:13.91 [pts]"
 HYREL = re.compile(rf'^(?P<pl>\d+|-+) (?P<team>[A-Za-z][A-Za-z .&\'-]+?) (?P<rel>[A-D]) (?P<seed>NT|{TM}) (?P<fin>{TM}|DQ|DNS|NS|DFS|SCR)(?P<rec>#)?(?: (?:{TM}))?(?: (?P<pts>\d+(?:\.\d+)?))?$')
+# HY-TEK individual results (e.g. surat2026): "pl name [initial] age team seed [X]final [pts]"; '---' = no place.
+# No heat/lane columns, so these go to 'hy' and merge_results.py lays them over the live rows (which know heat/lane).
+HYIND = re.compile(rf'^(?P<pl>\d+|-{{2,}}) (?P<name>.+?)(?: [A-Z])? (?P<age>\d{{1,2}}) (?P<team>\S.*?) (?P<seed>NT|NS|{TM}) (?P<exh>X)?(?P<fin>(?:{TM})|DQ|NS|DNS|DFS|DNF|SCR)(?P<rec>[#*]+)?(?: (?P<pts>\d+(?:\.\d+)?))?$')
 def ntime(t):
     t = re.sub(r'^0+(?=\d)', '', t)          # 01:26.62 -> 1:26.62
     if t.startswith('0:'): t = t[2:]
@@ -66,7 +69,7 @@ def lines_of(pdf):
     return out
 
 def parse(pdf):
-    L = lines_of(pdf); ev = None; rows = []; last = None; rec = None; unparsed = []
+    L = lines_of(pdf); ev = None; rows = []; last = None; rec = None; unparsed = []; hy = []
     head = ' '.join(L[:4]); printed = None
     m = re.search(r'(\d{4}-\d\d-\d\d) (\d{1,2}):(\d\d):\d\d', head)
     if m: printed = f"{m[1]}T{int(m[2]):02d}:{m[3]}"
@@ -89,6 +92,14 @@ def parse(pdf):
         if last and last.get('rel') and re.match(r'^1\) ', ln):
             last['swimmers'] = re.sub(r' [A-Z] (\d+)', r' (\1)', ln); continue
         r = OK.match(ln) or NO.match(ln) or OKR.match(ln) or NOR.match(ln)
+        h = None if r else HYIND.match(ln)
+        if h:
+            g = {k: v for k, v in h.groupdict().items() if v}
+            g['pl'] = int(g['pl']) if g['pl'].isdigit() else None
+            g['age'] = int(g['age']); g['fin'] = ntime(g['fin']) if re.match(TM, g['fin']) else g['fin']
+            if g.get('pts'): g['pts'] = int(float(g['pts']))
+            if g.get('exh'): g['exh'] = True
+            hy.append(g); last = g; continue
         if r:
             g = {k: v for k, v in r.groupdict().items() if v}
             for k in ('pl', 'hpl', 'ht', 'ln', 'pts', 'cum', 'age'):
@@ -103,17 +114,18 @@ def parse(pdf):
             unparsed.append(ln)
         if last and last.get('fin') in ('DQ', 'DNF') and 'reason' not in last and re.match(r'^\d+\.\d+ ', ln):
             last['reason'] = ln
-    return ev, rows, L, rec, printed, unparsed
+    return ev, rows, L, rec, printed, unparsed, hy
 
 if __name__ == '__main__':
     res = {}
     for f in sorted(glob.glob('raw/results/*.pdf'), key=lambda f: int(re.findall(r'\d+', os.path.basename(f))[0])):
         n = int(re.findall(r'\d+', os.path.basename(f))[0])
         try:
-            ev, rows, L, rec, printed, unparsed = parse(f)
+            ev, rows, L, rec, printed, unparsed, hy = parse(f)
         except Exception as e:
             print('fail', f, e); continue
         open(f[:-4] + '.txt', 'w').write('\n'.join(L))
         res[n] = {'ev': ev or n, 'rows': rows, 'rec': rec, 'printed': printed, 'unparsed': unparsed}
-        print(n, 'rows', len(rows))
+        if hy: res[n]['hy'] = hy
+        print(n, 'rows', len(rows), 'hy', len(hy))
     json.dump(res, open('data/results.json', 'w'), ensure_ascii=False, indent=0)
