@@ -320,6 +320,18 @@
     rr(x, -s * .1, s * .16, s * .2, s * .3, s * .04); fs_(x, '#f4a63b'); rr(x, -s * .42, s * .46, s * .84, s * .3, s * .08); fs_(x, '#5b86b8');
     x.beginPath(); x.arc(0, -s * .36, s * .16, 0, 7); fs_(x, '#fff3c4');
   }
+  function icCap(x, s) {   // swim cap seen from the side: dome, rolled rim, wave emblem (no goggles: those read as wheels)
+    const dome = () => { x.beginPath(); x.moveTo(-s * .82, s * .38); x.bezierCurveTo(-s * .95, -s * .75, s * .75, -s * .95, s * .86, s * .2); x.quadraticCurveTo(s * .05, s * .62, -s * .82, s * .38); x.closePath() };
+    dome(); x.fillStyle = '#4f8fe6'; x.fill();
+    x.save(); dome(); x.clip(); x.fillStyle = '#3a74c7'; x.beginPath(); x.moveTo(-s, s * .25); x.quadraticCurveTo(0, s * .7, s, s * .05); x.lineTo(s, s); x.lineTo(-s, s); x.closePath(); x.fill();
+    x.strokeStyle = 'rgba(255,255,255,.75)'; x.lineWidth = s * .09; x.beginPath(); x.arc(-s * .12, -s * .05, s * .52, Math.PI * 1.08, Math.PI * 1.42); x.stroke(); x.restore();
+    dome(); x.strokeStyle = OUT; x.lineWidth = s * .09; x.stroke();
+    x.beginPath(); x.moveTo(-s * .8, s * .36); x.quadraticCurveTo(s * .05, s * .6, s * .84, s * .2); x.lineWidth = s * .2; x.stroke(); x.lineWidth = s * .1; x.strokeStyle = '#f6e27a'; x.stroke();
+    x.strokeStyle = '#fff'; x.lineWidth = s * .08; x.beginPath(); for (let k = 0; k <= 12; k++) { const px = -s * .05 + k * s * .045, py = -s * .08 + Math.sin(k * .9) * s * .06; k ? x.lineTo(px, py) : x.moveTo(px, py) } x.stroke();
+    x.beginPath(); for (let k = 0; k <= 12; k++) { const px = -s * .02 + k * s * .045, py = s * .08 + Math.sin(k * .9) * s * .06; k ? x.lineTo(px, py) : x.moveTo(px, py) } x.stroke();
+    x.strokeStyle = OUT; x.lineWidth = s * .09;
+    [[-s * .62, -s * .62, s * .07], [-s * .78, -s * .4, s * .05]].forEach(([dx, dy, r]) => { x.beginPath(); x.arc(dx, dy, r, 0, 7); x.fillStyle = '#c9f0fb'; x.fill(); x.lineWidth = s * .05; x.stroke() });
+  }
   function icSwimmer(x, s) {
     x.beginPath(); x.moveTo(-s * .62, s * .55); x.quadraticCurveTo(-s * .6, s * .02, -s * .22, s * .02); x.lineTo(s * .22, s * .02); x.quadraticCurveTo(s * .6, s * .02, s * .62, s * .55); x.closePath(); fs_(x, '#ff7fa8');
     x.beginPath(); x.arc(0, -s * .38, s * .34, 0, 7); fs_(x, '#ffd9c7');
@@ -374,7 +386,7 @@
 
     // swim stickers fill the panel above and below the photo
     const TROPH = info.rk && info.rk <= TZ();   // trophy winners get a rosette where the ladder sticker sits
-    [[112, 1090, 140, -.14, icGoggles], [282, 1160, 100, .12, icWatch], [452, 1128, 128, .08, icTrophy], [628, 1046, 120, -.12, icLadder]].filter(t => !TROPH || t[4] !== icLadder).forEach(([cx, cy, sz, rot, f]) => stk(x, cx, cy, sz, rot, f));
+    [[112, 1090, 140, -.14, icGoggles], [282, 1160, 100, .12, icWatch], [452, 1128, 128, -.06, icCap], [628, 1046, 120, -.12, icLadder]].filter(t => !TROPH || t[4] !== icLadder).forEach(([cx, cy, sz, rot, f]) => stk(x, cx, cy, sz, rot, f));
     x.lineWidth = 1; x.strokeStyle = '#000';
     [[96, 420, 8], [672, 380, 7], [70, 760, 6], [250, 975, 8], [560, 950, 10], [690, 1180, 6]].forEach(([bx, by, br]) => { x.beginPath(); x.arc(bx, by, br, 0, 7); x.fillStyle = 'rgba(255,255,255,.55)'; x.fill(); x.strokeStyle = 'rgba(255,255,255,.9)'; x.lineWidth = 2; x.stroke() });
     // athlete: full-body cut-out / framed photo / round portrait (same choices as the posts)
