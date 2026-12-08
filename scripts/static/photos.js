@@ -220,6 +220,9 @@
 
   function coverCircle(x, im, PX, PY, PR) { const s = Math.min(im.width, im.height), sx = (im.width - s) / 2, sy = im.height > im.width ? Math.min((im.height - s) * .15, im.height - s) : (im.height - s) / 2; x.drawImage(im, sx, sy, s, s, PX - PR, PY - PR, PR * 2, PR * 2) }
 
+  const clsLong = c => { c = String(c).trim(); const m = c.match(/^(อ|ป|ม)\.?\s*(\d.*)$/); const L = { 'อ': 'ชั้นอนุบาล ', 'ป': 'ชั้นประถมศึกษาปีที่ ', 'ม': 'ชั้นมัธยมศึกษาปีที่ ' };
+    return m ? L[m[1]] + m[2] : (/^ชั้น/.test(c) ? c : 'ชั้น ' + c) };
+
   // celebration certificate — "Pool & Podium": water panel with the athlete on the left, editorial right column
   // (club identity first, athlete name as hero, medal tally, results), coach credit + meet in the footer
   async function drawCelebrate(x, W, H, info) {
@@ -297,7 +300,7 @@
     y += 104; { const ns = fit(info.name, CW, 108, 60, 700); g = x.createLinearGradient(0, y - ns, 0, y); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fillText(info.name, X0, y) }
     // category chips
     y += 34; { let cx = X0; const chip = (t, fill, col, stroke) => { x.font = K(500, 26); const w = x.measureText(t).width + 44, h = 50; if (fill) { x.fillStyle = fill; rr(x, cx, y, w, h, 25); x.fill() } if (stroke) { x.strokeStyle = stroke; x.lineWidth = 2; rr(x, cx + 1, y + 1, w - 2, h - 2, 24); x.stroke() } x.fillStyle = col; x.textBaseline = 'middle'; x.fillText(t, cx + 22, y + h / 2 + 2); x.textBaseline = 'alphabetic'; cx += w + 12 };
-      chip('นักกีฬา' + (info.catL || '').trim(), NAVY, WHITE); if (info.cls) chip('ชั้น ' + info.cls, null, NAVY, 'rgba(10,42,94,.35)') }
+      chip('นักกีฬา' + (info.catL || '').trim(), NAVY, WHITE); if (info.cls) chip(clsLong(info.cls), WHITE, NAVY, 'rgba(200,149,42,.7)') }
     y += 50;
 
     // achievements
