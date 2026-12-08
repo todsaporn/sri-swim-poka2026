@@ -142,7 +142,11 @@
   "capd": "📅 5–7 ธันวาคม 2569 · 📍 สระว่ายน้ำ ม.สงขลานครินทร์ วิทยาเขตสุราษฎร์ธานี",
   "dates": "ระหว่างวันที่ 5–7 ธันวาคม 2569",
   "title": "SPEEDO Suratthani Swimming 2026",
-  "ribbonC": "SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026"
+  "ribbonC": "SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026",
+  "venueC": "ณ สระว่ายน้ำ ศูนย์กีฬาและสุขภาพ มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตสุราษฎร์ธานี",
+  "certNote": "รับรองสถิติโดย สมาคมกีฬาทางน้ำแห่งประเทศไทย",
+  "certSub": "Thailand Aquatic Sports Association · www.thaiaquatics.or.th",
+  "certLogo": "tasa.png"
  },
  "rules_url": "https://www.thaiaquatics.or.th/DocCompetition/FileDocument-2026-09-19SURATSWIM_2026.pdf",
  "rules_text": [
@@ -176,6 +180,7 @@
   "credit": [
    "สนามแข่งขัน สระว่ายน้ำ 50 เมตร ศูนย์กีฬาและสุขภาพ มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตสุราษฎร์ธานี",
    "รับรองสถิติโดยสมาคมกีฬาทางน้ำแห่งประเทศไทย"
-  ]
+  ],
+  "sponsors": "sponsors.png"
  }
 }
