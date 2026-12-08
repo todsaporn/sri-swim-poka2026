@@ -222,7 +222,7 @@
   // certificate themed with the meet's own banner art (meet-banner.jpg, per-meet asset)
   async function drawBanner(x, W, H, info, F, T) {
     const NAVY = '#0a2a6b', RED = '#e4332b', AQUA = '#12a9d6', INK = '#22364d', MUT = '#55687c', GOLD = '#c99a2e';
-    const CX = 1090, RW = 1150, BH = 470;
+    const CX = 1110, RW = 1150, BH = 450, FH = 160;
     let g = x.createLinearGradient(0, BH, 0, H); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#e9f4fb'); x.fillStyle = g; x.fillRect(0, 0, W, H);
     // banner band
     try { const im = await loadImg(info.cert.banner || 'meet-banner.jpg'); const cr = info.cert.crop || [0, 0, im.width, im.height * .55];
@@ -240,50 +240,55 @@
     try { const lg = await loadImg(info.logo || 'logo.png'); x.save(); x.beginPath(); x.arc(TX, 118, 74, 0, 7); x.fillStyle = '#fff'; x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = 16; x.fill(); x.restore(); x.drawImage(lg, TX - 66, 52, 132, 132) } catch (e) { }
     x.textAlign = 'center'; x.fillStyle = '#ffffff'; x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 10;
     x.font = F(700, 76); x.fillText('ประกาศนียบัตร', TX, 278);
-    x.font = T(600, 26); x.fillText('ชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย', TX, 322);
+    x.font = T(600, 30); x.fillText('ชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย', TX, 326);
     x.font = T(500, 21); x.fillStyle = 'rgba(255,255,255,.9)'; x.fillText(info.dates || '', TX, 360); x.shadowBlur = 0;
-    // photo, overlapping the band
-    const PX = 300, PY = BH + 215, PR = 150;
-    x.save(); x.beginPath(); x.arc(PX, PY, PR + 16, 0, 7); g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#dbe8f5'); x.fillStyle = g; x.shadowColor = 'rgba(6,24,64,.35)'; x.shadowBlur = 24; x.fill(); x.restore();
-    x.save(); x.beginPath(); x.arc(PX, PY, PR + 6, 0, 7); x.strokeStyle = RED; x.lineWidth = 6; x.stroke(); x.restore();
-    x.save(); x.beginPath(); x.arc(PX, PY, PR, 0, 7); x.clip();
-    if (info.photo || PH[info.name]) { try { const im = await loadImg(info.photo || PH[info.name]); x.fillStyle = '#eaf2f9'; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); coverCircle(x, im, PX, PY, PR) } catch (e) { } }
-    else { g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, info.g === 'F' ? '#f08bb8' : '#5aa2ee'); g.addColorStop(1, info.g === 'F' ? '#b93374' : '#1f5fb8'); x.fillStyle = g; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); x.fillStyle = '#fff'; x.font = F(700, 120); x.textBaseline = 'middle'; x.textAlign = 'center'; x.fillText(initials(info.name), PX, PY + 8); x.textBaseline = 'alphabetic' }
+    // photo (left): portrait 3:4 card, fits both face and full-body pictures
+    const LT = BH + 34, LB = H - FH - 28, PH_ = LB - LT, PW_ = Math.round(PH_ * .75), PX0 = 90, PY0 = LT;
+    x.save(); x.shadowColor = 'rgba(6,24,64,.30)'; x.shadowBlur = 26; x.fillStyle = '#fff'; rr(x, PX0 - 12, PY0 - 12, PW_ + 24, PH_ + 24, 28); x.fill(); x.restore();
+    x.save(); rr(x, PX0, PY0, PW_, PH_, 20); x.clip();
+    const src = info.photo || PH[info.name];
+    if (src) { try { const im = await loadImg(src); g = x.createLinearGradient(0, PY0, 0, PY0 + PH_); g.addColorStop(0, '#dbeaf7'); g.addColorStop(1, '#9cc6e8'); x.fillStyle = g; x.fillRect(PX0, PY0, PW_, PH_);
+        const k = Math.max(PW_ / im.width, PH_ / im.height), dw = im.width * k, dh = im.height * k; x.drawImage(im, PX0 + (PW_ - dw) / 2, PY0 + Math.min(0, (PH_ - dh) * .2), dw, dh) } catch (e) { } }
+    else { g = x.createLinearGradient(PX0, PY0, PX0 + PW_, PY0 + PH_); g.addColorStop(0, info.g === 'F' ? '#f08bb8' : '#5aa2ee'); g.addColorStop(1, info.g === 'F' ? '#b93374' : '#1f5fb8'); x.fillStyle = g; x.fillRect(PX0, PY0, PW_, PH_); x.fillStyle = '#fff'; x.font = F(700, 170); x.textBaseline = 'middle'; x.textAlign = 'center'; x.fillText(initials(info.name), PX0 + PW_ / 2, PY0 + PH_ / 2); x.textBaseline = 'alphabetic' }
     x.restore();
-    // left column under the photo: points + rank
-    x.textAlign = 'center';
-    let ly = PY + PR + 62; x.fillStyle = MUT; x.font = T(500, 22); x.fillText('คะแนนสะสม', PX, ly);
-    x.fillStyle = NAVY; x.font = F(700, 64); x.fillText(String(info.pts || 0), PX, ly + 66);
-    if (info.rk) { const TZc = info.tz || 6, inz = info.rk <= TZc; ly += 120;
-      x.fillStyle = inz ? '#fff7e0' : '#eef3f8'; rr(x, PX - 165, ly - 36, 330, 92, 18); x.fill(); x.strokeStyle = inz ? GOLD : '#c9d6e3'; x.lineWidth = 2; x.stroke();
-      x.fillStyle = inz ? '#8a6300' : MUT; x.font = F(700, 34); x.fillText(`${inz ? '🏆 ' : ''}อันดับ ${info.rk}`, PX, ly + 4);
-      x.font = T(500, 19); x.fillText(`คะแนนรวมรุ่น ${info.catShort || ''}${info.prov ? ' (ระหว่างแข่ง)' : ''}`, PX, ly + 38) }
-    // right column
-    let y = BH + 92; x.fillStyle = MUT; x.font = T(500, 28); x.fillText('มอบให้ไว้เพื่อแสดงว่า', CX, y);
-    y += 86; x.fillStyle = NAVY; let ns = 84; x.font = F(700, ns); while (x.measureText(info.name).width > RW && ns > 50) { ns -= 4; x.font = F(700, ns) } x.fillText(info.name, CX, y);
-    y += 48; x.fillStyle = AQUA; x.font = T(600, 30); x.fillText(`นักกีฬารุ่น${info.catL || ''} · ทีมว่ายน้ำศรีอรุโณทัย`, CX, y);
-    y += 46; x.fillStyle = INK; x.font = T(500, 26); wrap(x, `ได้เข้าร่วมการแข่งขัน ${info.meet || ''}`, RW).forEach(l => { x.fillText(l, CX, y); y += 36 });
-    // medals row
-    y += 30; const discs = [['เหรียญทอง', info.med[0], '#ffe07a', '#c8901a'], ['เหรียญเงิน', info.med[1], '#eef2f6', '#8b98a6'], ['เหรียญทองแดง', info.med[2], '#f3b58a', '#9a5525']];
-    const gap = 200, x0 = CX - gap; discs.forEach((d, i) => disc(x, x0 + i * gap, y + 40, 42, d[2], d[3], d[0], d[1], MUT)); y += 140;
-    // best results
-    const rs = (info.results || []).slice(0, 6);
-    if (rs.length) { const colW = 470, cols = rs.length > 3 ? 2 : 1, rows = Math.ceil(rs.length / cols), bw = cols * colW + (cols - 1) * 36, bx = CX - bw / 2;
-      x.fillStyle = '#ffffff'; rr(x, bx - 26, y - 16, bw + 52, rows * 42 + 26, 16); x.fill(); x.strokeStyle = 'rgba(10,42,107,.14)'; x.lineWidth = 2; x.stroke();
-      x.fillStyle = RED; rr(x, bx - 26, y - 16, 8, rows * 42 + 26, 4); x.fill();
-      rs.forEach((r, i) => { const cx0 = bx + Math.floor(i / rows) * (colW + 36), yy = y + 22 + (i % rows) * 42;
-        x.textAlign = 'left'; x.fillStyle = '#0d2236'; x.font = T(600, 24); x.fillText((r.medal ? r.medal + ' ' : '') + r.ev, cx0, yy);
-        x.textAlign = 'right'; x.font = F(700, 25); x.fillText(r.time, cx0 + colW - 110, yy); x.fillStyle = MUT; x.font = T(500, 22); x.fillText(r.place, cx0 + colW, yy) });
+    x.strokeStyle = RED; x.lineWidth = 7; rr(x, PX0 - 4, PY0 - 4, PW_ + 8, PH_ + 8, 22); x.stroke();
+    // right column — sized to fill the space
+    const CXr = PX0 + PW_ + (W - PX0 - PW_) / 2, RWr = W - PX0 - PW_ - 120; x.textAlign = 'center';
+    const rs = (info.results || []).slice(0, 6), cols = rs.length > 3 ? 2 : 1, rows = Math.ceil(rs.length / cols) || 0, RH = 50;
+    const hasMed = info.med.some(n => n > 0);
+    // total height of the block, then centre it between LT and LB
+    const hBlock = 30 + 96 + 52 + 42 + (hasMed ? 186 : 16) + (rows ? rows * RH + 30 : 0);
+    let y = LT + Math.max(0, (LB - LT - hBlock) / 2) + 30;
+    x.fillStyle = MUT; x.font = T(500, 32); x.fillText('มอบให้ไว้เพื่อแสดงว่า', CXr, y);
+    y += 96; x.fillStyle = NAVY; let ns = 96; x.font = F(700, ns); while (x.measureText(info.name).width > RWr && ns > 56) { ns -= 4; x.font = F(700, ns) } x.fillText(info.name, CXr, y);
+    y += 52; x.fillStyle = AQUA; x.font = T(600, 33); x.fillText(`นักกีฬารุ่น${info.catL || ''} · ทีมว่ายน้ำศรีอรุโณทัย`, CXr, y);
+    y += 42; x.fillStyle = INK; x.font = T(500, 27); x.fillText(`ได้เข้าร่วมการแข่งขัน ${info.meet || ''}`, CXr, y);
+    if (hasMed) {
+      const discs = [['เหรียญทอง', info.med[0], '#ffe07a', '#c8901a'], ['เหรียญเงิน', info.med[1], '#eef2f6', '#8b98a6'], ['เหรียญทองแดง', info.med[2], '#f3b58a', '#9a5525']].filter(d => d[1] > 0);
+      const gap = 220, x0 = CXr - gap * (discs.length - 1) / 2; y += 82;
+      discs.forEach((d, i) => disc(x, x0 + i * gap, y, 50, d[2], d[3], d[0], d[1], MUT)); y += 104;
+    } else y += 20;
+    if (rows) { const colW = cols > 1 ? Math.min(500, (RWr - 40) / 2) : 620, bw = cols * colW + (cols - 1) * 40, bx = CXr - bw / 2; y += 14;
+      x.fillStyle = '#ffffff'; rr(x, bx - 28, y - 20, bw + 56, rows * RH + 24, 18); x.fill(); x.strokeStyle = 'rgba(10,42,107,.14)'; x.lineWidth = 2; x.stroke();
+      x.fillStyle = RED; rr(x, bx - 28, y - 20, 9, rows * RH + 24, 4); x.fill();
+      rs.forEach((r, i) => { const cx0 = bx + Math.floor(i / rows) * (colW + 40), yy = y + 26 + (i % rows) * RH;
+        x.textAlign = 'left'; x.fillStyle = '#0d2236'; x.font = T(600, 26); x.fillText((r.medal ? r.medal + ' ' : '') + r.ev, cx0, yy);
+        x.textAlign = 'right'; x.font = F(700, 27); x.fillText(r.time, cx0 + colW - 104, yy); x.fillStyle = MUT; x.font = T(500, 22); x.fillText(r.place, cx0 + colW, yy) });
       x.textAlign = 'center' }
-    // signatures + credit
-    const SY = H - 118;
-    [[CX - 330, 'หัวหน้าผู้ฝึกสอน'], [CX + 330, 'ประธานชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย']].forEach(([sx, t]) => {
-      x.strokeStyle = '#8a98a8'; x.lineWidth = 1.5; x.setLineDash([6, 6]); x.beginPath(); x.moveTo(sx - 180, SY); x.lineTo(sx + 180, SY); x.stroke(); x.setLineDash([]);
-      x.fillStyle = MUT; x.font = T(500, 21); x.fillText(t, sx, SY + 30) });
-    const CR = info.cert.credit || [];
-    x.font = T(500, 17); x.fillStyle = '#7a8a9a'; x.textAlign = 'center';
-    x.fillText([CR[0], CR[1]].filter(Boolean).join(' · '), W / 2, H - 52);
-    x.fillStyle = '#9aa8b6'; x.font = T(400, 16); x.fillText('ข้อมูลผลการแข่งขันจากผลทางการ · ใบประกาศนี้จัดทำโดยชมรมว่ายน้ำโรงเรียนศรีอรุโณทัยเพื่อเป็นที่ระลึก ไม่ใช่เกียรติบัตรของผู้จัดการแข่งขัน', W / 2, H - 26);
+    // footer: school + coach credit (the certificate promotes the club)
+    const FY = H - FH; g = x.createLinearGradient(0, FY, W, H); g.addColorStop(0, '#0a2a6b'); g.addColorStop(1, '#0e5a9e'); x.fillStyle = g; x.fillRect(0, FY, W, FH);
+    x.fillStyle = RED; x.fillRect(0, FY, W, 6);
+    try { const lg = await loadImg(info.logo || 'logo.png'); x.save(); x.beginPath(); x.arc(110, FY + 76, 54, 0, 7); x.fillStyle = '#fff'; x.fill(); x.restore(); x.drawImage(lg, 62, FY + 28, 96, 96) } catch (e) { }
+    x.textAlign = 'left'; x.fillStyle = '#fff'; x.font = F(700, 40); x.fillText('ชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย', 186, FY + 70);
+    x.font = T(500, 23); x.fillStyle = 'rgba(255,255,255,.85)'; x.fillText('Sriarunothai Swimming Club · จังหวัดระนอง', 186, FY + 108);
+    // coach (right)
+    const CXc = W - 120; x.save(); x.beginPath(); x.arc(CXc, FY + 76, 56, 0, 7); x.fillStyle = '#fff'; x.fill(); x.restore();
+    try { const cim = await loadImg('coach.jpg'); x.save(); x.beginPath(); x.arc(CXc, FY + 76, 51, 0, 7); x.clip(); coverCircle(x, cim, CXc, FY + 76, 51); x.restore() } catch (e) { }
+    x.textAlign = 'right'; x.fillStyle = 'rgba(255,255,255,.85)'; x.font = T(500, 23); x.fillText('ฝึกสอนโดย', CXc - 76, FY + 62);
+    x.fillStyle = '#ffd23f'; x.font = F(700, 40); x.fillText('โค้ชครูเก๋', CXc - 76, FY + 106);
+    // small print
+    x.textAlign = 'center'; x.fillStyle = 'rgba(255,255,255,.55)'; x.font = T(400, 15);
+    x.fillText('ใบประกาศที่ระลึกจัดทำโดยชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย · ข้อมูลจากผลการแข่งขันทางการ · ไม่ใช่เกียรติบัตรของผู้จัดการแข่งขัน', W / 2, H - 12);
   }
 
   async function shareCard(info) {
