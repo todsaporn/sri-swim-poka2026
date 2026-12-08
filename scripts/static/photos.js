@@ -217,6 +217,8 @@
     x.fillStyle = lc || '#4a5a6a'; x.font = "600 22px 'IBM Plex Sans Thai', sans-serif"; x.fillText(label, cx, cy + r + 32);
   }
 
+
+  function coverCircle(x, im, PX, PY, PR) { const s = Math.min(im.width, im.height), sx = (im.width - s) / 2, sy = im.height > im.width ? Math.min((im.height - s) * .15, im.height - s) : (im.height - s) / 2; x.drawImage(im, sx, sy, s, s, PX - PR, PY - PR, PR * 2, PR * 2) }
   // certificate themed with the meet's own banner art (meet-banner.jpg, per-meet asset)
   async function drawBanner(x, W, H, info, F, T) {
     const NAVY = '#0a2a6b', RED = '#e4332b', AQUA = '#12a9d6', INK = '#22364d', MUT = '#55687c', GOLD = '#c99a2e';
@@ -245,7 +247,7 @@
     x.save(); x.beginPath(); x.arc(PX, PY, PR + 16, 0, 7); g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#dbe8f5'); x.fillStyle = g; x.shadowColor = 'rgba(6,24,64,.35)'; x.shadowBlur = 24; x.fill(); x.restore();
     x.save(); x.beginPath(); x.arc(PX, PY, PR + 6, 0, 7); x.strokeStyle = RED; x.lineWidth = 6; x.stroke(); x.restore();
     x.save(); x.beginPath(); x.arc(PX, PY, PR, 0, 7); x.clip();
-    if (PH[info.name]) { try { const im = await loadImg(PH[info.name]); x.drawImage(im, PX - PR, PY - PR, PR * 2, PR * 2) } catch (e) { } }
+    if (info.photo || PH[info.name]) { try { const im = await loadImg(info.photo || PH[info.name]); x.fillStyle = '#eaf2f9'; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); coverCircle(x, im, PX, PY, PR) } catch (e) { } }
     else { g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, info.g === 'F' ? '#f08bb8' : '#5aa2ee'); g.addColorStop(1, info.g === 'F' ? '#b93374' : '#1f5fb8'); x.fillStyle = g; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); x.fillStyle = '#fff'; x.font = F(700, 120); x.textBaseline = 'middle'; x.textAlign = 'center'; x.fillText(initials(info.name), PX, PY + 8); x.textBaseline = 'alphabetic' }
     x.restore();
     // left column under the photo: points + rank
@@ -293,6 +295,7 @@
     if (!document.getElementById('ptrspin-kf')) { const k = document.createElement('style'); k.id = 'ptrspin-kf'; k.textContent = '@keyframes ptrspin{to{transform:rotate(1turn)}}'; document.head.appendChild(k) }
     await new Promise(r => requestAnimationFrame(() => setTimeout(r, 30)));
     try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]) } catch (e) { }
+    try { if (!info.photo && window.Post && Post.postOf) info.photo = await Post.postOf(info.name) } catch (e) { }
     const W = 1754, H = 1240, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
     const F = (w, s) => `${w} ${s}px Prompt, 'IBM Plex Sans Thai', sans-serif`, T = (w, s) => `${w} ${s}px 'IBM Plex Sans Thai', sans-serif`;
     const ST = info.style || 'B', DARK = ST === 'B', SPLIT = ST === 'C';
@@ -327,7 +330,7 @@
     const PX = SPLIT ? 310 : 330, PY = SPLIT ? 440 : 600, PR = SPLIT ? 180 : 165;
     x.save(); x.beginPath(); x.arc(PX, PY, PR + 14, 0, 7); g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, '#f3d27a'); g.addColorStop(1, '#b8861f'); x.fillStyle = g; x.shadowColor = 'rgba(0,0,0,.2)'; x.shadowBlur = 18; x.fill(); x.restore();
     x.save(); x.beginPath(); x.arc(PX, PY, PR, 0, 7); x.clip();
-    if (PH[info.name]) { try { const im = await loadImg(PH[info.name]); x.drawImage(im, PX - PR, PY - PR, PR * 2, PR * 2) } catch (e) { } }
+    if (info.photo || PH[info.name]) { try { const im = await loadImg(info.photo || PH[info.name]); x.fillStyle = '#eaf2f9'; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); coverCircle(x, im, PX, PY, PR) } catch (e) { } }
     else { g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, info.g === 'F' ? '#f08bb8' : '#5aa2ee'); g.addColorStop(1, info.g === 'F' ? '#b93374' : '#1f5fb8'); x.fillStyle = g; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); x.fillStyle = '#fff'; x.font = F(700, 120); x.textBaseline = 'middle'; x.fillText(initials(info.name), PX, PY + 8); x.textBaseline = 'alphabetic' }
     x.restore();
     // name + text (right block)

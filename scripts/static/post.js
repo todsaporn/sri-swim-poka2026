@@ -613,7 +613,7 @@
           <div style="flex:1"><button class="pf-b gold" id="pf-prof" style="width:100%">${pp ? 'เปลี่ยนรูปโปรไฟล์' : 'เพิ่มรูปโปรไฟล์'}</button></div></div></div>
         <div><label>ชั้นเรียน (เว้นว่างได้ ถ้าไม่ต้องการแสดง)</label><input type="text" id="pf-cls" maxlength="16" placeholder="เช่น ป.5/1" value="${esc(cls)}"></div>
         <div><label>② รูปสำหรับโพสต์/ใบประกาศ <small style="opacity:.7">(แยกจากรูปโปรไฟล์ ใช้ได้ทั้งแบบเต็มตัวและวงกลม)</small></label><div class="pf-ph"><div class="pf-th">${post ? `<img src="${post}" alt="">` : '🧒'}</div>
-          <div style="display:flex;flex-direction:column;gap:6px;flex:1"><button class="pf-b gold" id="pf-pick">${post ? 'เปลี่ยนรูป' : 'เลือกรูป'}</button>${post ? '<button class="pf-b del" id="pf-del">ลบรูปนี้</button>' : ''}</div></div></div>
+          <div style="display:flex;flex-direction:column;gap:6px;flex:1"><button class="pf-b gold" id="pf-pick">${post ? 'เปลี่ยนรูป' : 'เลือกรูป'}</button>${pp && post !== pp ? '<button class="pf-b" id="pf-use" style="background:#1e3a5f;color:#fff">↑ ใช้รูปโปรไฟล์ข้างบน</button>' : ''}${post ? '<button class="pf-b del" id="pf-del">ลบรูปนี้</button>' : ''}</div></div></div>
         <div class="pf-hint">✨ <b>สวยที่สุด:</b> รูปตัดพื้นหลังแล้ว (PNG พื้นใส)<br>iPhone: เปิดรูปในแอปรูปภาพ → กดค้างที่ตัวน้องจนมีขอบเรืองแสง → <b>แชร์ → บันทึกภาพ</b> แล้วกลับมาเลือกรูปนั้น<br>รูปธรรมดาก็ใช้ได้ · ถ้ายังไม่มีรูปข้อ ② โพสต์จะใช้รูปโปรไฟล์ในแอปไปก่อน<br>ข้อมูลเป็นของชมรม ใครก็แก้ให้กันได้ · บันทึกแล้วทุกเครื่องเห็น</div>
         <div class="pf-row"><button class="pf-b x">ยกเลิก</button><button class="pf-b ok" id="pf-save">💾 บันทึก</button></div></div>`;
       const ci = ov.querySelector('#pf-cls'); ci.oninput = () => { cls = ci.value; dirty = true };
@@ -621,6 +621,7 @@
       ov.querySelector('#pf-prof').onclick = () => { cls = ci.value; if (window.Photos) Photos.editPhoto(name) };
       ov.querySelector('#pf-pick').onclick = async () => { cls = ci.value; const f = await pickFile(); if (!f) return; const b = ov.querySelector('#pf-pick'); b.disabled = true; b.innerHTML = '<span class="pf-spin"></span>กำลังเตรียมรูป';
         try { post = await prepPhoto(f); dirty = true } catch (e) { toast('เปิดรูปนี้ไม่ได้ ลองรูปอื่น (JPG/PNG)') } draw() };
+      const u = ov.querySelector('#pf-use'); if (u) u.onclick = () => { cls = ci.value; post = prof(); dirty = true; draw() };
       const d = ov.querySelector('#pf-del'); if (d) d.onclick = () => { cls = ci.value; post = null; dirty = true; draw() };
       ov.querySelector('#pf-save').onclick = async () => {
         cls = ci.value; const b = ov.querySelector('#pf-save'); b.disabled = true; b.innerHTML = '<span class="pf-spin"></span>กำลังบันทึก';
@@ -732,5 +733,5 @@
     const b = e.target.closest('[data-post]'), p = e.target.closest('[data-profile]'); if (!b && !p) return;
     e.preventDefault(); e.stopPropagation(); b ? showPost(b.dataset.post) : editProfile(p.dataset.profile);
   }, true);
-  window.Post = { renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
+  window.Post = { postOf, renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
 })();
