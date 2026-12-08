@@ -420,10 +420,13 @@
       x.beginPath(); x.moveTo(X0, by); x.lineTo(X1, by); x.lineTo(X1 - 18, by + bh / 2); x.lineTo(X1, by + bh); x.lineTo(X0, by + bh); x.lineTo(X0 + 18, by + bh / 2); x.closePath(); x.fill(); x.restore();
       x.strokeStyle = GOLD2; x.lineWidth = 2; x.beginPath(); x.moveTo(X0 + 26, by + 6); x.lineTo(X1 - 26, by + 6); x.moveTo(X0 + 26, by + bh - 6); x.lineTo(X1 - 26, by + bh - 6); x.stroke();
       x.textAlign = 'center'; x.fillStyle = WHITE; fit(x, t, 700, 28, CW - 90, 1); x.textBaseline = 'middle'; x.fillText(t, (X0 + X1) / 2, by + bh / 2 + 2); x.textBaseline = 'alphabetic';
-      x.fillStyle = MUT; fit(x, sub, 500, 21, CW); x.fillText(sub, (X0 + X1) / 2, by + bh + 30); x.textAlign = 'left' }
+      x.fillStyle = MUT; fit(x, sub, 500, 21, CW); x.fillText(sub, (X0 + X1) / 2, by + bh + 30);
+      if (P.venueC) { x.fillStyle = INK; fit(x, P.venueC, 500, 21, CW); x.fillText(P.venueC, (X0 + X1) / 2, by + bh + 60) }
+      if (P.certNote) { x.fillStyle = GOLDD; x.font = K(700, 20, 1); x.fillText(P.certNote, (X0 + X1) / 2, by + bh + (P.venueC ? 90 : 60)) }
+      x.textAlign = 'left' }
 
     // body: drawn on its own layer, then centred between the meet band and the footer
-    const FH = 150, FY = H - FH, TOP = 360, BOT = FY - 22, MID = (X0 + X1) / 2;
+    const P0 = PM(), FH = 140, FY = H - FH, TOP = 360 + (P0.venueC ? 30 : 0) + (P0.certNote ? 30 : 0), BOT = FY - 22, MID = (X0 + X1) / 2;
     const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d');
     let y = TOP;
     // name with prefix, white halo
@@ -463,12 +466,11 @@
 
     // footer: coach credit
     x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
-    { const r = 46, cy = FY + 66; x.font = K(700, 36); const nw = x.measureText(COACH.name).width; x.font = K(500, 22); const lw = x.measureText('ฝึกสอนโดย').width;
+    { const r = 46, cy = FY + 72; x.font = K(700, 36); const nw = x.measureText(COACH.name).width; x.font = K(500, 22); const lw = x.measureText('ฝึกสอนโดย').width;
       const tot = r * 2 + 22 + lw + 14 + nw, cx = MID - tot / 2 + r;
       x.save(); x.beginPath(); x.arc(cx, cy, r + 5, 0, 7); g = x.createLinearGradient(cx - r, cy - r, cx + r, cy + r); g.addColorStop(0, GOLD2); g.addColorStop(1, GOLD); x.fillStyle = g; x.shadowColor = 'rgba(0,0,0,.2)'; x.shadowBlur = 10; x.fill(); x.restore();
       if (coach) { x.save(); x.beginPath(); x.arc(cx, cy, r, 0, 7); x.clip(); x.drawImage(coach, cx - r, cy - r, r * 2, r * 2); x.restore() }
       x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillStyle = MUT; x.font = K(500, 22); x.fillText('ฝึกสอนโดย', cx + r + 22, cy + 2); x.fillStyle = NAVY; x.font = K(700, 36); x.fillText(COACH.name, cx + r + 22 + lw + 14, cy + 2); x.textBaseline = 'alphabetic' }
-    x.textAlign = 'center'; x.fillStyle = 'rgba(34,56,90,.5)'; x.font = K(500, 15); x.fillText('ภาพที่ระลึกจัดทำโดยชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย · ไม่ใช่เกียรติบัตรของผู้จัดการแข่งขัน', (X0 + X1) / 2, H - 16);
     return c;
   }
 
