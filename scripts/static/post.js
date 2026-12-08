@@ -298,6 +298,106 @@
     });
   }
 
+  // ---------- style C: landscape certificate (same photo store, crops per style, same event list) ----------
+  const clsLong = c => { c = String(c).trim(); const m = c.match(/^(อ|ป|ม)\.?\s*(\d.*)$/); const L = { 'อ': 'ชั้นอนุบาล ', 'ป': 'ชั้นประถมศึกษาปีที่ ', 'ม': 'ชั้นมัธยมศึกษาปีที่ ' };
+    return m ? L[m[1]] + m[2] : (/^ชั้น/.test(c) ? c : 'ชั้น ' + c) };
+  async function renderC(info, photo, opts) {
+    opts = opts || {}; await fonts(); CROP = opts.crop || [1, 0, 0]; SLOT = null; CIRC = (photo && photo.im) || null;
+    if (opts.only === 'medal' && info.medals.length) info = Object.assign({}, info, { part: [] });
+    const W = 1754, H = 1240, c = document.createElement('canvas'); c.width = W; c.height = H; let x = c.getContext('2d');
+    const NAVY = '#0a2a5e', NAVY2 = '#1450a3', GOLD = '#c8952a', GOLD2 = '#f3d27a', GOLDD = '#9c6f12', INK = '#22385a', MUT = '#5d6f86', WHITE = '#ffffff';
+    const img = async s => { try { return await loadImg(s) } catch (e) { return null } };
+    const cert = (typeof DATA !== 'undefined' && DATA.meet && DATA.meet.cert) || {};
+    const [school, club, coach, ban, circ] = await Promise.all([img('seal-sri.png'), img('logo.png'), img(COACH.img), img(cert.banner || 'meet-banner.jpg'), circleImg(info)]);
+    let g;
+    // paper
+    g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#fffdf7'); g.addColorStop(1, '#eef5fb'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    g = x.createRadialGradient(W * .78, H * .3, 20, W * .78, H * .3, W * .5); g.addColorStop(0, 'rgba(243,210,122,.20)'); g.addColorStop(1, 'rgba(243,210,122,0)'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    // left water panel with a wave edge
+    const PW = 800, curve = () => { x.bezierCurveTo(PW - 120, H * .28, PW + 60, H * .55, PW - 60, H * .78); x.bezierCurveTo(PW - 120, H * .9, PW - 70, H * .97, PW - 40, H) };
+    x.save(); x.beginPath(); x.moveTo(0, 0); x.lineTo(PW, 0); curve(); x.lineTo(0, H); x.closePath(); x.clip();
+    const bg = BGIMG.a; if (bg) { const sy = bg.height * .1, sw = bg.width * .62, sh = bg.height * .66, k = Math.max(PW / sw, H / sh); x.drawImage(bg, 0, sy, sw, sh, 0, 0, sw * k, sh * k) }
+    else { g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#8fd8f5'); g.addColorStop(1, '#1d79c4'); x.fillStyle = g; x.fillRect(0, 0, PW + 80, H) }
+    g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(10,42,94,0)'); g.addColorStop(.55, 'rgba(10,42,94,.05)'); g.addColorStop(1, 'rgba(10,42,94,.45)'); x.fillStyle = g; x.fillRect(0, 0, PW + 80, H);
+    x.restore();
+    x.save(); x.beginPath(); x.moveTo(PW, -20); x.lineTo(PW, 0); curve(); x.lineWidth = 22; x.strokeStyle = WHITE; x.shadowColor = 'rgba(10,42,94,.18)'; x.shadowBlur = 24; x.stroke(); x.restore();
+    x.save(); x.translate(13, 0); x.beginPath(); x.moveTo(PW, -20); x.lineTo(PW, 0); curve(); x.lineWidth = 4; g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, GOLD2); g.addColorStop(.5, GOLD); g.addColorStop(1, GOLD2); x.strokeStyle = g; x.stroke(); x.restore();
+
+    // athlete: full-body cut-out / framed photo / round portrait (same choices as the posts)
+    const AX = 380, FULL = !!(photo && photo.im) && opts.layout !== 'center';
+    if (FULL && photo.alpha) { const im = photo.im, sw = 700, sh = H - 70, s = Math.min(sh / im.height, sw / im.width) * CROP[0], w = im.width * s, h = im.height * s; SLOT = { w: sw, h: sh };
+      x.save(); x.shadowColor = 'rgba(10,42,94,.4)'; x.shadowBlur = 36; x.drawImage(im, AX - w / 2 + CROP[1] * sw, H - h + CROP[2] * sh, w, h); x.restore() }
+    else if (FULL) { const fw = 480, fh = 640, B = 18; x.save(); x.translate(AX, 640); x.rotate(-.035);
+      x.save(); x.shadowColor = 'rgba(6,26,61,.45)'; x.shadowBlur = 40; x.shadowOffsetY = 18; x.fillStyle = WHITE; rr(x, -fw / 2 - B, -fh / 2 - B, fw + B * 2, fh + B * 2 + 26, 10); x.fill(); x.restore();
+      x.save(); rr(x, -fw / 2, -fh / 2, fw, fh, 4); x.clip(); drawCrop(x, photo.im, -fw / 2, -fh / 2, fw, fh, .2); x.restore();
+      x.fillStyle = GOLD; x.fillRect(-fw / 2, fh / 2 + 12, fw, 4); x.restore() }
+    else { const cy = 640, r = 250;
+      x.save(); x.shadowColor = 'rgba(6,26,61,.45)'; x.shadowBlur = 40; x.shadowOffsetY = 14; x.beginPath(); x.arc(AX, cy, r + 22, 0, 7); g = x.createLinearGradient(AX - r, cy - r, AX + r, cy + r); g.addColorStop(0, '#fff1a1'); g.addColorStop(.5, GOLD); g.addColorStop(1, '#a87a17'); x.fillStyle = g; x.fill(); x.restore();
+      x.beginPath(); x.arc(AX, cy, r + 6, 0, 7); x.fillStyle = WHITE; x.fill();
+      x.save(); x.beginPath(); x.arc(AX, cy, r, 0, 7); x.clip();
+      if (circ) drawCrop(x, circ, AX - r, cy - r, r * 2, r * 2, .2);
+      else { g = x.createLinearGradient(0, cy - r, 0, cy + r); g.addColorStop(0, info.g === 'F' ? '#ffd1e3' : '#cfe6ff'); g.addColorStop(1, info.g === 'F' ? '#e0609a' : '#2a6fc4'); x.fillStyle = g; x.fillRect(AX - r, cy - r, r * 2, r * 2);
+        if (club) x.drawImage(club, AX - 150, cy - 150, 300, 300) }
+      x.restore() }
+
+    // right column: school + club lockup
+    const X0 = 880, X1 = W - 84, CW = X1 - X0; x.textAlign = 'left'; x.textBaseline = 'alphabetic';
+    const seal = (im, cx, cy, r, clip) => { x.save(); x.shadowColor = 'rgba(10,42,94,.18)'; x.shadowBlur = 14; x.beginPath(); x.arc(cx, cy, r + 5, 0, 7); x.fillStyle = WHITE; x.fill(); x.restore();
+      if (im) { x.save(); if (clip) { x.beginPath(); x.arc(cx, cy, r, 0, 7); x.clip() } x.drawImage(im, cx - r, cy - r, r * 2, r * 2); x.restore() } };
+    seal(school, X0 + 58, 128, 58, true); seal(club, X0 + 58 + 132, 128, 58, false);
+    const TX = X0 + 274;
+    x.fillStyle = MUT; x.font = K(500, 26); x.fillText('ชมรมว่ายน้ำ', TX, 96);
+    x.fillStyle = NAVY; fit(x, 'โรงเรียนศรีอรุโณทัย', 700, 54, X1 - TX); x.fillText('โรงเรียนศรีอรุโณทัย', TX, 154);
+    x.fillStyle = GOLD; x.font = K(500, 17); x.fillText('SRIARUNOTHAI SWIMMING CLUB · RANONG', TX + 2, 186);
+    g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, GOLD); g.addColorStop(1, 'rgba(200,149,42,0)'); x.fillStyle = g; x.fillRect(X0, 226, CW, 2);
+
+    // body: drawn on its own layer, then centred between the divider and the footer
+    const FH = 196, FY = H - FH, TOP = 262, BOT = FY - 26;
+    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d'); x.textAlign = 'left';
+    let y = TOP + 34;
+    x.fillStyle = GOLDD; x.font = K(500, 32); x.fillText('ขอแสดงความยินดีกับ', X0, y);
+    y += 52; x.fillStyle = MUT; x.font = K(500, 32); x.fillText(info.g === 'F' ? 'เด็กหญิง' : 'เด็กชาย', X0, y);
+    y += 96; { const ns = fit(x, info.disp, 700, 100, CW); g = x.createLinearGradient(0, y - ns, 0, y); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fillText(info.disp, X0, y) }
+    y += 28; { let cx = X0; const chip = (t, fill, col, stroke) => { x.font = K(500, 25); const w = x.measureText(t).width + 42, h = 48; if (fill) { x.fillStyle = fill; rr(x, cx, y, w, h, 24); x.fill() } if (stroke) { x.strokeStyle = stroke; x.lineWidth = 2; rr(x, cx + 1, y + 1, w - 2, h - 2, 23); x.stroke() } x.fillStyle = col; x.textBaseline = 'middle'; x.fillText(t, cx + 21, y + h / 2 + 2); x.textBaseline = 'alphabetic'; cx += w + 12 };
+      chip('นักกีฬา' + info.catL, NAVY, WHITE); if (info.cls) chip(clsLong(info.cls), WHITE, NAVY, 'rgba(200,149,42,.7)') }
+    y += 48;
+    // events: every race entered (medals first), names only — the list is the hero of this section
+    const rows = info.medals.map(m => ({ v: m.ev, lv: m.lv })).concat(info.part.map(p => ({ v: p.ev })));
+    const cnt = [0, 0, 0]; info.medals.forEach(m => cnt[m.lv]++);
+    let tally = info.medals.length > 0;
+    const layoutList = th => { const avail = BOT - (y + th + 48 + 52) - 24; for (const cols of [1, 2, 3]) { const per = Math.ceil(rows.length / cols), rh = Math.min(cols === 1 ? 62 : 56, avail / Math.max(1, per)); if (rh >= 44 || cols === 3) return { cols, per, rh: Math.max(36, rh), avail } } };
+    let L = layoutList(tally ? 104 : 0); if (tally && L.rh < 44) { tally = false; L = layoutList(0) }
+    if (tally) { y += 26; let mx = X0; [0, 1, 2].filter(i => cnt[i]).forEach(i => { const im = MEDIMG[i], mh = 92, mw = im ? mh * im.width / im.height : 0; if (im) { x.save(); x.shadowColor = 'rgba(10,42,94,.25)'; x.shadowBlur = 12; x.shadowOffsetY = 5; x.drawImage(im, mx, y, mw, mh); x.restore() }
+        x.fillStyle = NAVY; x.font = K(700, 60); x.fillText('×' + cnt[i], mx + mw + 8, y + 64); const tw = x.measureText('×' + cnt[i]).width;
+        x.fillStyle = MUT; x.font = K(500, 20); x.fillText(LV[i], mx + mw + 12, y + 90); mx += mw + 8 + Math.max(tw, x.measureText(LV[i]).width) + 46 }); y += 104 }
+    y += 48; x.fillStyle = GOLDD; x.font = K(700, 26); const hd = 'รายการที่เข้าร่วมแข่งขัน'; x.fillText(hd, X0, y); const hw = x.measureText(hd).width;
+    x.fillStyle = MUT; x.font = K(500, 24); x.fillText(`  ·  ${rows.length} รายการ`, X0 + hw, y);
+    y += 18; const { cols, per, rh } = L, gap = 18, colW = (CW - 36 - gap * (cols - 1)) / cols, boxH = per * rh + 20;
+    x.save(); x.shadowColor = 'rgba(10,42,94,.10)'; x.shadowBlur = 20; x.shadowOffsetY = 4; x.fillStyle = 'rgba(255,255,255,.94)'; rr(x, X0, y, CW, boxH, 20); x.fill(); x.restore();
+    x.strokeStyle = 'rgba(200,149,42,.45)'; x.lineWidth = 1.5; rr(x, X0, y, CW, boxH, 20); x.stroke();
+    const fs = uniformList(x, rows, Math.min(32, rh * .56), colW - 52, 600);
+    rows.forEach((r, i) => { const col = Math.floor(i / per), row = i % per, rx = X0 + 18 + col * (colW + gap), ry = y + 10 + row * rh + rh / 2, ir = Math.min(17, rh * .3);
+      if (r.lv != null) disc(x, rx + ir + 4, ry, ir, r.lv); else { x.beginPath(); x.arc(rx + ir + 4, ry, ir * .55, 0, 7); x.fillStyle = 'rgba(20,80,163,.18)'; x.fill(); x.beginPath(); x.arc(rx + ir + 4, ry, ir * .3, 0, 7); x.fillStyle = NAVY2; x.fill() }
+      x.fillStyle = INK; x.font = K(600, fs); x.textBaseline = 'middle'; x.fillText(r.v, rx + ir * 2 + 16, ry + 2); x.textBaseline = 'alphabetic' });
+    const endY = y + boxH;
+    x = x0; x.drawImage(oc, 0, Math.max(0, Math.round(((TOP + BOT) - (TOP + endY)) / 2)));
+
+    // footer: meet banner (SURAT SWIM) + coach credit
+    x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
+    if (ban) { const SW = CW - 330, SH = 140, sy0 = FY + 18, sw = ban.width * .98, sh = sw * SH / SW;
+      x.save(); x.shadowColor = 'rgba(10,42,94,.25)'; x.shadowBlur = 14; x.shadowOffsetY = 4; x.fillStyle = WHITE; rr(x, X0, sy0, SW, SH, 14); x.fill(); x.restore();
+      x.save(); rr(x, X0, sy0, SW, SH, 14); x.clip(); x.drawImage(ban, ban.width * .01, ban.height * .012, sw, sh, X0, sy0, SW, SH); x.restore();
+      x.strokeStyle = GOLD; x.lineWidth = 2; rr(x, X0, sy0, SW, SH, 14); x.stroke() }
+    else { const P = PM(), mName = [P.l3, P.ribbon].filter(Boolean).join(' ') || DATA.meet.name;
+      x.fillStyle = MUT; x.font = K(500, 20); x.fillText('รายการแข่งขัน', X0, FY + 52); x.fillStyle = NAVY; fit(x, mName, 600, 30, CW - 380); x.fillText(mName, X0, FY + 94);
+      x.fillStyle = MUT; x.font = K(500, 22); x.fillText(P.date || '', X0, FY + 130) }
+    { const r = 52, cx = X1 - r, cy = FY + 88; x.save(); x.beginPath(); x.arc(cx, cy, r + 5, 0, 7); g = x.createLinearGradient(cx - r, cy - r, cx + r, cy + r); g.addColorStop(0, GOLD2); g.addColorStop(1, GOLD); x.fillStyle = g; x.shadowColor = 'rgba(0,0,0,.2)'; x.shadowBlur = 10; x.fill(); x.restore();
+      if (coach) { x.save(); x.beginPath(); x.arc(cx, cy, r, 0, 7); x.clip(); x.drawImage(coach, cx - r, cy - r, r * 2, r * 2); x.restore() }
+      x.textAlign = 'right'; x.fillStyle = MUT; x.font = K(500, 22); x.fillText('ฝึกสอนโดย', cx - r - 20, cy - 10); x.fillStyle = NAVY; x.font = K(700, 38); x.fillText(COACH.name, cx - r - 20, cy + 32) }
+    x.textAlign = 'center'; x.fillStyle = 'rgba(34,56,90,.5)'; x.font = K(500, 15); x.fillText('ภาพที่ระลึกจัดทำโดยชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย · ไม่ใช่เกียรติบัตรของผู้จัดการแข่งขัน', (X0 + X1) / 2, H - 16);
+    return c;
+  }
+
   // ---------- style B: dark "athlete card" (navy / cyan / gold) ----------
   async function renderB(info, photo, opts) {
     opts = opts || {}; await fonts(); CROP = opts.crop || [1, 0, 0]; SLOT = null; CIRC = (photo && photo.im) || null;
@@ -582,6 +682,7 @@
   .pf-stage.busy .pf-img{opacity:.45;transition:opacity .15s}
   .pf-ld{opacity:.85}
   .pf-stage.adj .pf-cv{touch-action:none;cursor:grab;outline:3px dashed #ffd23f;outline-offset:3px;width:min(100%,38vh);margin:0 auto}
+  .pf-stage.adj .pf-cv.land{width:100%}
   .pf-adj{display:flex;flex-direction:column;gap:10px;background:rgba(255,210,63,.08);border:1px solid rgba(255,210,63,.35);border-radius:14px;padding:12px}
   .pf-adj-h{font-size:13.5px;line-height:1.5}.pf-adj-h small{opacity:.7}
   .pf-zoom{display:flex;align-items:center;gap:10px;font-size:20px}.pf-zoom input{flex:1;accent-color:#ffd23f}`;
@@ -639,17 +740,17 @@
   }
 
   // ---- poster: rendered straight away, like the old certificate ----
-  async function showPost(name) {
+  async function showPost(name, want) {
     fonts();
     const [ov, close] = shell();
-    ov.innerHTML = `<div class="pf-in"><h3>📣 โพสต์แสดงความยินดี</h3><div><span class="pf-spin"></span>กำลังสร้างภาพ…</div><button class="pf-b x">ปิด</button></div>`;
+    ov.innerHTML = `<div class="pf-in"><h3>🎉 แชร์ความยินดี</h3><div><span class="pf-spin"></span>กำลังสร้างภาพ…</div><button class="pf-b x">ปิด</button></div>`;
     let closed = false; ov.querySelector('.x').onclick = () => { closed = true; close() };
     await ready;
     const info = gather(name), ph = await photoObj(await postOf(name)), cap0 = { v: null };
     const hasFull = !!ph, hasMed = info.medals.length > 0, hasPart = info.part.length > 0;
-    const o = optsOf(name);
+    const o = Object.assign(optsOf(name), want ? { style: want } : {});
     let layout = hasFull ? (o.layout === 'center' ? 'center' : 'full') : 'center';
-    let only = hasMed && hasPart && o.only === 'medal' ? 'medal' : 'all', style = o.style === 'B' ? 'B' : 'A';
+    let only = hasMed && hasPart && o.only === 'medal' ? 'medal' : 'all', style = ['B', 'C'].includes(o.style) ? o.style : 'A';
     const crops = Object.assign({}, o.c || {});
     const vkey = () => style + (layout === 'full' && hasFull ? 'f' : 'c');
     const hasImg = () => hasFull || !!(window.Photos && Photos.get && Photos.get(name));
@@ -659,14 +760,14 @@
     const seg = (id, items, cv) => `<div class="pf-seg" id="${id}">${items.map(([v, l, dis]) => `<button data-v="${v}" class="${v === cv ? 'on' : ''}" ${dis ? 'disabled' : ''}>${l}</button>`).join('')}</div>`;
     const miss = [!info.cls && 'ชั้นเรียน', !hasFull && 'รูปสำหรับโพสต์'].filter(Boolean);
     ov.innerHTML = `<div class="pf-in"><h3>📣 ${esc(prefix(info))}</h3>
-      ${seg('pf-sty', [['A', '🌿 แบบ A · สดใส'], ['B', '🌊 แบบ B · เข้ม']], style)}
+      ${seg('pf-sty', [['A', 'A · สดใส'], ['B', 'B · เข้ม'], ['C', 'C · ใบประกาศ']], style)}
       ${seg('pf-lay', [['full', '🧍 รูปเต็มตัว', !hasFull], ['center', '⭕ รูปวงกลม']], layout)}
       ${hasMed && hasPart ? seg('pf-only', [['all', 'ทุกรายการ'], ['medal', 'เฉพาะที่ได้เหรียญ']], only) : ''}
       <div class="pf-stage"><canvas class="pf-img pf-cv" width="1080" height="1350"></canvas><img class="pf-img pf-pic" alt="" style="display:none"><div class="pf-ld" style="position:absolute"><span class="pf-spin"></span>กำลังสร้างภาพ…</div></div>
       <div class="pf-adj" style="display:none"><div class="pf-adj-h">✋ ลากรูปเพื่อเลื่อน · ปรับขนาดด้วยแถบด้านล่าง<br><small>ค่าที่ปรับจะจำแยกตามแบบโพสต์</small></div>
         <div class="pf-zoom"><span>－</span><input type="range" id="pf-z" min="0.5" max="3" step="0.01"><span>＋</span></div>
         <div class="pf-row"><button class="pf-b" id="pf-reset">↺ รีเซ็ต</button><button class="pf-b ok" id="pf-done">✓ เสร็จ</button></div></div>
-      <button class="pf-b" id="pf-adjbtn">✂️ ปรับตำแหน่ง/ขนาดรูปในโพสต์</button>
+      <button class="pf-b" id="pf-adjbtn">✂️ ปรับตำแหน่ง/ขนาดรูปในแบบนี้</button>
       ${miss.length ? `<div class="pf-hint">💡 ยังไม่มี${miss.join('และ')} · เพิ่มได้ที่ <b>👤 ข้อมูลโปรไฟล์</b>${!hasFull ? ' (ตอนนี้ใช้รูปโปรไฟล์ในแอปแทน)' : ''}</div>` : ''}
       <div class="pf-row" id="pf-act"></div>
       <div><label>ข้อความสำหรับโพสต์</label><textarea class="pf-cap" id="pf-cap"></textarea></div>
@@ -679,7 +780,7 @@
     async function makeBlob(c) {
       const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', .92)); if (closed) return;
       if (url) URL.revokeObjectURL(url); url = URL.createObjectURL(blob);
-      file = new File([blob], `SSC-ยินดี-${info.disp.split(' ')[0]}.jpg`, { type: 'image/jpeg' });
+      file = new File([blob], `SSC-${style === 'C' ? 'ใบประกาศ' : 'ยินดี'}-${info.disp.split(' ')[0]}.jpg`, { type: 'image/jpeg' });
       pic.src = url; if (!adjusting) showPic(true);
       const canShare = !!(navigator.canShare && navigator.canShare({ files: [file] }));
       act.innerHTML = `${canShare ? '<button class="pf-b ok" id="pf-sh">แชร์รูป</button>' : ''}<a class="pf-b ${canShare ? '' : 'ok'}" style="text-align:center;text-decoration:none" href="${url}" download="${file.name}">ดาวน์โหลด</a>`;
@@ -691,7 +792,8 @@
         do {
           pending = false;
           const inf = only === 'medal' ? Object.assign({}, info, { part: [] }) : info;
-          const c = await (style === 'B' ? renderB : render)(info, ph, { layout, only, crop: cur() });
+          const c = await ({ A: render, B: renderB, C: renderC }[style])(info, ph, { layout, only, crop: cur() });
+          if (cv.width !== c.width || cv.height !== c.height) { cv.width = c.width; cv.height = c.height } cv.classList.toggle('land', c.width > c.height);
           slot = SLOT; if (closed) return;
           cv.getContext('2d').drawImage(c, 0, 0); const ld = stage.querySelector('.pf-ld'); if (ld) ld.remove();
           if (!adjusting) showPic(false);
@@ -713,7 +815,7 @@
     cv.addEventListener('pointerdown', e => { if (!adjusting) return; cv.setPointerCapture(e.pointerId); pts.set(e.pointerId, { x: e.clientX, y: e.clientY }) });
     cv.addEventListener('pointermove', e => {
       if (!adjusting || !pts.has(e.pointerId) || !slot) return;
-      const p0 = pts.get(e.pointerId), k = 1080 / cv.getBoundingClientRect().width; pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      const p0 = pts.get(e.pointerId), k = cv.width / cv.getBoundingClientRect().width; pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (pts.size === 2) { const [a, b] = [...pts.values()], d = Math.hypot(a.x - b.x, a.y - b.y); if (pinch) { const [, dx, dy] = cur(); const z = Math.max(.5, Math.min(3, pinch.z * d / pinch.d)); zEl.value = z; setCrop(z, dx, dy) } else pinch = { d, z: cur()[0] }; return }
       const [z, dx, dy] = cur(); setCrop(z, dx + (e.clientX - p0.x) * k / slot.w, dy + (e.clientY - p0.y) * k / slot.h);
     });
@@ -747,16 +849,7 @@
       prov: !!(sc.nev && sc.done < sc.nev), logo: 'logo.png', cert: DATA.meet.cert || {},
       results: best.slice(0, 6).map(r => { const e = EV[r.ev]; return { ev: `${e.dist}ม. ${e.stroke}`, time: r.res.f, place: `ที่ ${r.res.pl}/${r.res.nfin}`, medal: r.res.lv != null ? MEDE[r.res.lv] : '' } }) };
   }
-  function shareMenu(name) {
-    const [ov, close] = shell();
-    ov.innerHTML = `<div class="pf-in"><h3>🎉 แชร์ความยินดี<br><span style="font-size:15px;opacity:.85">${esc(name)}</span></h3>
-      <button class="pf-b ok" id="sm-post" style="padding:16px;font-size:17px">📣 โพสต์แสดงความยินดี<br><small style="font-weight:500;opacity:.85">ภาพสี่เหลี่ยมสำหรับ Facebook / LINE</small></button>
-      <button class="pf-b gold" id="sm-cert" style="padding:16px;font-size:17px">📜 ใบประกาศ<br><small style="font-weight:500;opacity:.8">ประกาศนียบัตรแนวนอน ธีมการแข่งขัน</small></button>
-      <button class="pf-b x">ปิด</button></div>`;
-    ov.querySelector('.x').onclick = close;
-    ov.querySelector('#sm-post').onclick = () => { close(); showPost(name) };
-    ov.querySelector('#sm-cert').onclick = () => { close(); if (window.Photos) Photos.shareCard(certInfo(name)) };
-  }
+  function shareMenu(name, style) { return showPost(name, style) }
   document.addEventListener('click', e => { const b = e.target.closest('[data-share]'); if (!b) return; e.preventDefault(); e.stopPropagation(); shareMenu(b.dataset.share) }, true);
-  window.Post = { fonts, certInfo, shareMenu, postOf, renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
+  window.Post = { fonts, certInfo, shareMenu, postOf, renderB, renderC, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
 })();
