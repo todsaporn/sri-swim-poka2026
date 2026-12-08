@@ -216,6 +216,74 @@
     x.fillStyle = '#fff'; x.textAlign = 'center'; x.font = "700 46px Prompt, 'IBM Plex Sans Thai', sans-serif"; x.fillText(String(n), cx, cy + 16);
     x.fillStyle = lc || '#4a5a6a'; x.font = "600 22px 'IBM Plex Sans Thai', sans-serif"; x.fillText(label, cx, cy + r + 32);
   }
+
+  // certificate themed with the meet's own banner art (meet-banner.jpg, per-meet asset)
+  async function drawBanner(x, W, H, info, F, T) {
+    const NAVY = '#0a2a6b', RED = '#e4332b', AQUA = '#12a9d6', INK = '#22364d', MUT = '#55687c', GOLD = '#c99a2e';
+    const CX = 1090, RW = 1150, BH = 470;
+    let g = x.createLinearGradient(0, BH, 0, H); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#e9f4fb'); x.fillStyle = g; x.fillRect(0, 0, W, H);
+    // banner band
+    try { const im = await loadImg(info.cert.banner || 'meet-banner.jpg'); const cr = info.cert.crop || [0, 0, im.width, im.height * .55];
+      const sx = cr[0] * im.width / 2560, sy = cr[1] * im.width / 2560, sw = cr[2] * im.width / 2560, sh = cr[3] * im.width / 2560;
+      const k = Math.max(W / sw, BH / sh), dw = sw * k, dh = sh * k; x.drawImage(im, sx, sy, sw, sh, (W - dw) / 2, 0, dw, dh) }
+    catch (e) { g = x.createLinearGradient(0, 0, W, BH); g.addColorStop(0, '#0a2a6b'); g.addColorStop(1, '#12a9d6'); x.fillStyle = g; x.fillRect(0, 0, W, BH) }
+    // darken right side for the title
+    g = x.createLinearGradient(W * .55, 0, W, 0); g.addColorStop(0, 'rgba(6,24,64,0)'); g.addColorStop(.35, 'rgba(6,24,64,.55)'); g.addColorStop(1, 'rgba(6,24,64,.85)'); x.fillStyle = g; x.fillRect(0, 0, W, BH);
+    g = x.createLinearGradient(0, BH - 120, 0, BH); g.addColorStop(0, 'rgba(6,24,64,0)'); g.addColorStop(1, 'rgba(6,24,64,.55)'); x.fillStyle = g; x.fillRect(0, BH - 120, W, 120);
+    // lane-rope stripe under the band (speedo red / white / blue)
+    for (let i = 0; i < W; i += 44) { x.fillStyle = (i / 44) % 3 === 0 ? RED : (i / 44) % 3 === 1 ? '#ffffff' : '#1f4fae'; rr(x, i + 3, BH + 2, 38, 16, 8); x.fill() }
+    x.fillStyle = NAVY; x.fillRect(0, BH, W, 2); x.fillRect(0, BH + 20, W, 2);
+    // club + title on the band (right)
+    const TX = W - 330;
+    try { const lg = await loadImg(info.logo || 'logo.png'); x.save(); x.beginPath(); x.arc(TX, 118, 74, 0, 7); x.fillStyle = '#fff'; x.shadowColor = 'rgba(0,0,0,.35)'; x.shadowBlur = 16; x.fill(); x.restore(); x.drawImage(lg, TX - 66, 52, 132, 132) } catch (e) { }
+    x.textAlign = 'center'; x.fillStyle = '#ffffff'; x.shadowColor = 'rgba(0,0,0,.45)'; x.shadowBlur = 10;
+    x.font = F(700, 76); x.fillText('ประกาศนียบัตร', TX, 278);
+    x.font = T(600, 26); x.fillText('ชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย', TX, 322);
+    x.font = T(500, 21); x.fillStyle = 'rgba(255,255,255,.9)'; x.fillText(info.dates || '', TX, 360); x.shadowBlur = 0;
+    // photo, overlapping the band
+    const PX = 300, PY = BH + 215, PR = 150;
+    x.save(); x.beginPath(); x.arc(PX, PY, PR + 16, 0, 7); g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, '#ffffff'); g.addColorStop(1, '#dbe8f5'); x.fillStyle = g; x.shadowColor = 'rgba(6,24,64,.35)'; x.shadowBlur = 24; x.fill(); x.restore();
+    x.save(); x.beginPath(); x.arc(PX, PY, PR + 6, 0, 7); x.strokeStyle = RED; x.lineWidth = 6; x.stroke(); x.restore();
+    x.save(); x.beginPath(); x.arc(PX, PY, PR, 0, 7); x.clip();
+    if (PH[info.name]) { try { const im = await loadImg(PH[info.name]); x.drawImage(im, PX - PR, PY - PR, PR * 2, PR * 2) } catch (e) { } }
+    else { g = x.createLinearGradient(PX - PR, PY - PR, PX + PR, PY + PR); g.addColorStop(0, info.g === 'F' ? '#f08bb8' : '#5aa2ee'); g.addColorStop(1, info.g === 'F' ? '#b93374' : '#1f5fb8'); x.fillStyle = g; x.fillRect(PX - PR, PY - PR, PR * 2, PR * 2); x.fillStyle = '#fff'; x.font = F(700, 120); x.textBaseline = 'middle'; x.textAlign = 'center'; x.fillText(initials(info.name), PX, PY + 8); x.textBaseline = 'alphabetic' }
+    x.restore();
+    // left column under the photo: points + rank
+    x.textAlign = 'center';
+    let ly = PY + PR + 62; x.fillStyle = MUT; x.font = T(500, 22); x.fillText('คะแนนสะสม', PX, ly);
+    x.fillStyle = NAVY; x.font = F(700, 64); x.fillText(String(info.pts || 0), PX, ly + 66);
+    if (info.rk) { const TZc = info.tz || 6, inz = info.rk <= TZc; ly += 120;
+      x.fillStyle = inz ? '#fff7e0' : '#eef3f8'; rr(x, PX - 165, ly - 36, 330, 92, 18); x.fill(); x.strokeStyle = inz ? GOLD : '#c9d6e3'; x.lineWidth = 2; x.stroke();
+      x.fillStyle = inz ? '#8a6300' : MUT; x.font = F(700, 34); x.fillText(`${inz ? '🏆 ' : ''}อันดับ ${info.rk}`, PX, ly + 4);
+      x.font = T(500, 19); x.fillText(`คะแนนรวมรุ่น ${info.catShort || ''}${info.prov ? ' (ระหว่างแข่ง)' : ''}`, PX, ly + 38) }
+    // right column
+    let y = BH + 92; x.fillStyle = MUT; x.font = T(500, 28); x.fillText('มอบให้ไว้เพื่อแสดงว่า', CX, y);
+    y += 86; x.fillStyle = NAVY; let ns = 84; x.font = F(700, ns); while (x.measureText(info.name).width > RW && ns > 50) { ns -= 4; x.font = F(700, ns) } x.fillText(info.name, CX, y);
+    y += 48; x.fillStyle = AQUA; x.font = T(600, 30); x.fillText(`นักกีฬารุ่น${info.catL || ''} · ทีมว่ายน้ำศรีอรุโณทัย`, CX, y);
+    y += 46; x.fillStyle = INK; x.font = T(500, 26); wrap(x, `ได้เข้าร่วมการแข่งขัน ${info.meet || ''}`, RW).forEach(l => { x.fillText(l, CX, y); y += 36 });
+    // medals row
+    y += 30; const discs = [['เหรียญทอง', info.med[0], '#ffe07a', '#c8901a'], ['เหรียญเงิน', info.med[1], '#eef2f6', '#8b98a6'], ['เหรียญทองแดง', info.med[2], '#f3b58a', '#9a5525']];
+    const gap = 200, x0 = CX - gap; discs.forEach((d, i) => disc(x, x0 + i * gap, y + 40, 42, d[2], d[3], d[0], d[1], MUT)); y += 140;
+    // best results
+    const rs = (info.results || []).slice(0, 6);
+    if (rs.length) { const colW = 470, cols = rs.length > 3 ? 2 : 1, rows = Math.ceil(rs.length / cols), bw = cols * colW + (cols - 1) * 36, bx = CX - bw / 2;
+      x.fillStyle = '#ffffff'; rr(x, bx - 26, y - 16, bw + 52, rows * 42 + 26, 16); x.fill(); x.strokeStyle = 'rgba(10,42,107,.14)'; x.lineWidth = 2; x.stroke();
+      x.fillStyle = RED; rr(x, bx - 26, y - 16, 8, rows * 42 + 26, 4); x.fill();
+      rs.forEach((r, i) => { const cx0 = bx + Math.floor(i / rows) * (colW + 36), yy = y + 22 + (i % rows) * 42;
+        x.textAlign = 'left'; x.fillStyle = '#0d2236'; x.font = T(600, 24); x.fillText((r.medal ? r.medal + ' ' : '') + r.ev, cx0, yy);
+        x.textAlign = 'right'; x.font = F(700, 25); x.fillText(r.time, cx0 + colW - 110, yy); x.fillStyle = MUT; x.font = T(500, 22); x.fillText(r.place, cx0 + colW, yy) });
+      x.textAlign = 'center' }
+    // signatures + credit
+    const SY = H - 118;
+    [[CX - 330, 'หัวหน้าผู้ฝึกสอน'], [CX + 330, 'ประธานชมรมว่ายน้ำโรงเรียนศรีอรุโณทัย']].forEach(([sx, t]) => {
+      x.strokeStyle = '#8a98a8'; x.lineWidth = 1.5; x.setLineDash([6, 6]); x.beginPath(); x.moveTo(sx - 180, SY); x.lineTo(sx + 180, SY); x.stroke(); x.setLineDash([]);
+      x.fillStyle = MUT; x.font = T(500, 21); x.fillText(t, sx, SY + 30) });
+    const CR = info.cert.credit || [];
+    x.font = T(500, 17); x.fillStyle = '#7a8a9a'; x.textAlign = 'center';
+    x.fillText([CR[0], CR[1]].filter(Boolean).join(' · '), W / 2, H - 52);
+    x.fillStyle = '#9aa8b6'; x.font = T(400, 16); x.fillText('ข้อมูลผลการแข่งขันจากผลทางการ · ใบประกาศนี้จัดทำโดยชมรมว่ายน้ำโรงเรียนศรีอรุโณทัยเพื่อเป็นที่ระลึก ไม่ใช่เกียรติบัตรของผู้จัดการแข่งขัน', W / 2, H - 26);
+  }
+
   async function shareCard(info) {
     // open the overlay first so the tap always gets visible feedback (iOS paints late)
     const ov = document.createElement('div'); ov.className = 'crop-ov card-ov';
@@ -229,6 +297,8 @@
     const F = (w, s) => `${w} ${s}px Prompt, 'IBM Plex Sans Thai', sans-serif`, T = (w, s) => `${w} ${s}px 'IBM Plex Sans Thai', sans-serif`;
     const ST = info.style || 'B', DARK = ST === 'B', SPLIT = ST === 'C';
     const NAVY = DARK ? '#f6e7b8' : '#0b3a66', GOLD = DARK ? '#d9b25a' : '#c99a2e', INK = DARK ? '#e8eef5' : '#33475b', MUT = DARK ? '#b9c6d4' : '#4a5a6a', ACC = DARK ? '#7fd3ff' : '#0e7ac4';
+    if (info.cert && info.cert.theme === 'banner') await drawBanner(x, W, H, info, F, T);
+    else {
     // paper
     let g = x.createLinearGradient(0, 0, W, H); if (DARK) { g.addColorStop(0, '#071f3a'); g.addColorStop(.6, '#0b3a66'); g.addColorStop(1, '#0e5a8a') } else { g.addColorStop(0, '#fffdf7'); g.addColorStop(1, '#eef6fb') } x.fillStyle = g; x.fillRect(0, 0, W, H);
     if (SPLIT) { g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0b4f8a'); g.addColorStop(1, '#14b8c4'); x.fillStyle = g; x.beginPath(); x.moveTo(0, 0); x.lineTo(640, 0); x.bezierCurveTo(560, 400, 700, 800, 600, H); x.lineTo(0, H); x.closePath(); x.fill() }
@@ -274,7 +344,7 @@
     else { const gap = 190, x0 = RX - gap * (n - 1) / 2;
       discs.forEach((d, i) => disc(x, x0 + i * gap, y + 46, 46, d[2], d[3], d[0], d[1], MUT));
       disc(x, x0 + 3 * gap, y + 46, 46, '#8fb2ff', '#3546b5', 'คะแนนสะสม', info.pts || 0, MUT); y += 160 }
-    if (info.rk) { x.textAlign = 'center'; x.fillStyle = info.rk <= 6 ? (DARK ? '#ffd23f' : '#8a6300') : MUT; x.font = F(700, 30); x.fillText(`${info.rk <= 6 ? '🏆 ' : ''}อันดับ ${info.rk} คะแนนสะสมรุ่น${info.catL || ''}${info.prov ? ' (ระหว่างแข่ง)' : ''}`, RX, y); y += 20 }
+    if (info.rk) { const TZc = info.tz || 6; x.textAlign = 'center'; x.fillStyle = info.rk <= TZc ? (DARK ? '#ffd23f' : '#8a6300') : MUT; x.font = F(700, 30); x.fillText(`${info.rk <= TZc ? '🏆 ' : ''}อันดับ ${info.rk} คะแนนสะสมรุ่น${info.catL || ''}${info.prov ? ' (ระหว่างแข่ง)' : ''}`, RX, y); y += 20 }
     // best results (two columns)
     const rs = (info.results || []).slice(0, 6);
     if (rs.length) { y += 34; const colW = SPLIT ? 440 : 450, cols = rs.length > 3 ? 2 : 1, rows = Math.ceil(rs.length / cols), bx = RX - (cols * colW + (cols - 1) * 30) / 2;
@@ -290,12 +360,13 @@
       x.fillStyle = MUT; x.font = T(500, 22); x.textAlign = 'center'; x.fillText(t, sx, SY + 34) });
     // organiser credit (small, bottom centre) — club certificate, not an official one
     { const sz = 58, gy = H - 205; x.font = T(500, 19);
-      const l1 = 'การแข่งขันจัดโดย องค์การบริหารส่วนจังหวัดกระบี่', l2 = 'สนามแข่งขัน โรงเรียนโภคาพาณิชย์นุกูลมูลนิธิ';
+      const CR = (info.cert && info.cert.credit) || [], l1 = CR[0] || '', l2 = CR[1] || '';
       const tw = Math.max(x.measureText(l1).width, x.measureText(l2).width), gw = sz * 2 + 10 + 18 + tw, gx = CX - gw / 2;
       let k = 0;
-      for (const f of ['seal-pao.png', 'seal-school.png']) { try { const im = await loadImg(f); x.save(); x.shadowColor = 'rgba(0,0,0,.25)'; x.shadowBlur = 6; x.drawImage(im, gx + k * (sz + 10), gy, sz, sz); x.restore() } catch (e) { } k++ }
+      for (const f of ((info.cert && info.cert.seals) || [])) { try { const im = await loadImg(f); x.save(); x.shadowColor = 'rgba(0,0,0,.25)'; x.shadowBlur = 6; x.drawImage(im, gx + k * (sz + 10), gy, sz, sz); x.restore() } catch (e) { } k++ }
       x.textAlign = 'left'; x.fillStyle = MUT; x.fillText(l1, gx + sz * 2 + 28, gy + 24); x.fillText(l2, gx + sz * 2 + 28, gy + 50); x.textAlign = 'center' }
     x.fillStyle = DARK ? '#8fa6bd' : '#8a98a8'; x.font = T(400, 18); x.fillText('ข้อมูลผลการแข่งขันจากใบผลทางการ · ใบประกาศนี้จัดทำโดยชมรมว่ายน้ำโรงเรียนศรีอรุโณทัยเพื่อเป็นที่ระลึก', CX, H - 82);
+    }
     const blob = await new Promise(r => c.toBlob(r, 'image/jpeg', .92));
     const url = URL.createObjectURL(blob), file = new File([blob], `SSC-ประกาศนียบัตร-${info.name.split(' ')[0]}.jpg`, { type: 'image/jpeg' });
     if (closed) { URL.revokeObjectURL(url); return }

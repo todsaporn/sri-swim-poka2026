@@ -289,7 +289,7 @@ now = _now.strftime('%d/%m %H:%M')
 LIVE_ST = json.load(open('data/live_status.json')) if os.path.exists('data/live_status.json') else None
 out = dict(live=LIVE_ST, hc={k: [v.get('heats') or 0, v['day']] for k, v in events.items()}, events={k: v for k, v in events.items() if k in {r['ev'] for r in races}}, races=races, heats=heats,
            evres={k: dict(nfin=v['nfin'], top=v['top'], c6=v.get('c6')) for k, v in evres.items() if k in {r['ev'] for r in races}}, stand=stand, clubs=clubs, drift=drift, qa=qa, lastres={d: max([int(k) for k in RES if int(k) in events and events[int(k)]['day'] == d] or [0]) for d in {e['day'] for e in events.values()}},
-           rules=dict(tz=TZ, pz=PZ, pts=PT, ct=RULES.get('club_top', 3), hm=HEAT_MAX), days=CFG['days_meta'], cloud=CFG.get('photo_cloud'), info=CFG.get('athlete_info',{}), meet=dict(ts=_now.isoformat(timespec='seconds'), name=CFG['meet_name'], slug=MEET, pool=CFG.get('pool', 25), rules_text=CFG.get('rules_text', []), rules_url=CFG.get('rules_url', ''), poster=CFG.get('poster', {}), meets=json.load(open(os.path.join(ROOT, 'meets', 'meets.json'))), total=total, teams=len(teams), updated=now,
+           rules=dict(tz=TZ, pz=PZ, pts=PT, ct=RULES.get('club_top', 3), hm=HEAT_MAX), days=CFG['days_meta'], cloud=CFG.get('photo_cloud'), info=CFG.get('athlete_info',{}), meet=dict(ts=_now.isoformat(timespec='seconds'), name=CFG['meet_name'], slug=MEET, pool=CFG.get('pool', 25), rules_text=CFG.get('rules_text', []), rules_url=CFG.get('rules_url', ''), poster=CFG.get('poster', {}), cert=CFG.get('cert', {}), meets=json.load(open(os.path.join(ROOT, 'meets', 'meets.json'))), total=total, teams=len(teams), updated=now,
            results_url=CFG['results_url'], pdf_tpl=(CFG.get('pdf_tpls') or ['https://www.cnxswimming.com/wp-content/uploads/2026/11/1_{}.pdf'])[0], resev=sorted(int(k) for k in RES), nres=nres, nevres=len(RES)))
 SITE = os.path.join(ROOT, 'site', MEET); os.makedirs(SITE, exist_ok=True)
 S = lambda *a: os.path.join(ROOT, 'scripts', *a)
@@ -301,4 +301,7 @@ open(os.path.join(SITE, 'team.html'), 'w').write(open(S('team.html')).read().rep
 open(os.path.join(SITE, 'summary.html'), 'w').write(open(S('summary.html')).read().replace('__TITLE__', TITLE).replace('__DATA__', json.dumps(out, ensure_ascii=False, separators=(',', ':'))))
 import shutil
 for f in os.listdir(S('static')): shutil.copy(S('static', f), os.path.join(SITE, f))
+_ad = os.path.join(MD, 'assets')                      # per-meet art (banner etc.), fetched by scripts/fetch_assets.py
+if os.path.isdir(_ad):
+    for f in os.listdir(_ad): shutil.copy(os.path.join(_ad, f), os.path.join(SITE, f))
 print(f'built: {len(races)} races, {nres} with results, {len(RES)} result PDFs, updated {now}')

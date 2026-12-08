@@ -30,7 +30,9 @@ jobs:
           python scripts/parse_results.py
           python scripts/fetch_live.py || echo 'live results failed'
       - name: Build site (all meets)
-        run: python scripts/build_all.py
+        run: |
+          python scripts/fetch_assets.py || true
+          python scripts/build_all.py
       - name: Commit data
         run: |
           git config user.name "results-bot"
