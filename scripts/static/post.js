@@ -733,5 +733,30 @@
     const b = e.target.closest('[data-post]'), p = e.target.closest('[data-profile]'); if (!b && !p) return;
     e.preventDefault(); e.stopPropagation(); b ? showPost(b.dataset.post) : editProfile(p.dataset.profile);
   }, true);
-  window.Post = { postOf, renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
+
+  // ---- certificate info (same on every page) + one "share" button that opens a small menu ----
+  function certInfo(n) {
+    const EV = DATA.events, R = DATA.races, P = DATA.meet.poster || {}, RU = DATA.rules || {};
+    const ind = R.filter(r => r.name === n && !EV[r.ev].relay);
+    const e0 = EV[(ind.find(r => !/ขึ้นไป/.test(EV[r.ev].age)) || ind[0]).ev], g = e0.g, cat = g + '|' + e0.age;
+    const sc = (DATA.stand || {})[cat] || {}, me = (sc.our || {})[nrm(n)] || {};
+    const med = [0, 0, 0]; ind.forEach(r => { if (r.res && r.res.lv != null) med[r.res.lv]++ });
+    const MEDE = ['🥇', '🥈', '🥉'], catL = `${G[g]} ${ageL(e0.age)}`;
+    const best = ind.filter(r => r.res && r.res.pl).sort((x, y) => (x.res.lv ?? 9) - (y.res.lv ?? 9) || x.res.pl / x.res.nfin - y.res.pl / y.res.nfin);
+    return { name: n, g, catL, catShort: ageL(e0.age), meet: DATA.meet.name, dates: P.dates || '', med, pts: me.p || 0, rk: me.rk, tz: RU.tz || 6,
+      prov: !!(sc.nev && sc.done < sc.nev), logo: 'logo.png', cert: DATA.meet.cert || {},
+      results: best.slice(0, 6).map(r => { const e = EV[r.ev]; return { ev: `${e.dist}ม. ${e.stroke}`, time: r.res.f, place: `ที่ ${r.res.pl}/${r.res.nfin}`, medal: r.res.lv != null ? MEDE[r.res.lv] : '' } }) };
+  }
+  function shareMenu(name) {
+    const [ov, close] = shell();
+    ov.innerHTML = `<div class="pf-in"><h3>🎉 แชร์ความยินดี<br><span style="font-size:15px;opacity:.85">${esc(name)}</span></h3>
+      <button class="pf-b ok" id="sm-post" style="padding:16px;font-size:17px">📣 โพสต์แสดงความยินดี<br><small style="font-weight:500;opacity:.85">ภาพสี่เหลี่ยมสำหรับ Facebook / LINE</small></button>
+      <button class="pf-b gold" id="sm-cert" style="padding:16px;font-size:17px">📜 ใบประกาศ<br><small style="font-weight:500;opacity:.8">ประกาศนียบัตรแนวนอน ธีมการแข่งขัน</small></button>
+      <button class="pf-b x">ปิด</button></div>`;
+    ov.querySelector('.x').onclick = close;
+    ov.querySelector('#sm-post').onclick = () => { close(); showPost(name) };
+    ov.querySelector('#sm-cert').onclick = () => { close(); if (window.Photos) Photos.shareCard(certInfo(name)) };
+  }
+  document.addEventListener('click', e => { const b = e.target.closest('[data-share]'); if (!b) return; e.preventDefault(); e.stopPropagation(); shareMenu(b.dataset.share) }, true);
+  window.Post = { certInfo, shareMenu, postOf, renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
 })();
