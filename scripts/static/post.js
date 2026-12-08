@@ -298,6 +298,55 @@
     });
   }
 
+  // ---------- swim stickers (flat "lineal colour" icons, drawn in code) ----------
+  const OUT = '#1c2436';
+  function stk(x, cx, cy, s, rot, draw) { // white round badge + icon
+    x.save(); x.translate(cx, cy); x.rotate(rot || 0);
+    x.save(); x.shadowColor = 'rgba(6,26,61,.35)'; x.shadowBlur = s * .18; x.shadowOffsetY = s * .05; x.beginPath(); x.arc(0, 0, s * .62, 0, 7); x.fillStyle = '#fff'; x.fill(); x.restore();
+    x.lineJoin = 'round'; x.lineCap = 'round'; x.strokeStyle = OUT; x.lineWidth = s * .045; draw(x, s * .5); x.restore();
+  }
+  const fs_ = (x, col) => { x.fillStyle = col; x.fill(); x.stroke() };
+  function icGoggles(x, s) { // s = half size
+    x.beginPath(); x.moveTo(-s * .92, s * .05); x.bezierCurveTo(-s * .9, -s * .95, s * .9, -s * .95, s * .92, s * .05); x.lineWidth = s * .26; x.strokeStyle = OUT; x.stroke(); x.lineWidth = s * .15; x.strokeStyle = '#5fc77a'; x.stroke(); x.lineWidth = s * .09; x.strokeStyle = OUT;
+    rr(x, -s * .14, -s * .78, s * .28, s * .2, s * .06); fs_(x, '#6b9bd8');
+    [-1, 1].forEach(d => { x.beginPath(); x.ellipse(d * s * .42, s * .2, s * .4, s * .3, 0, 0, 7); fs_(x, '#f6e27a'); x.beginPath(); x.ellipse(d * s * .42, s * .2, s * .26, s * .19, 0, 0, 7); fs_(x, '#6b9bd8');
+      x.beginPath(); x.moveTo(d * s * .42 - s * .12, s * .16); x.lineTo(d * s * .42 - s * .02, s * .06); x.strokeStyle = 'rgba(255,255,255,.85)'; x.stroke(); x.strokeStyle = OUT });
+    x.beginPath(); x.moveTo(-s * .04, s * .2); x.lineTo(s * .04, s * .2); x.stroke();
+  }
+  function icTrophy(x, s) {
+    [-1, 1].forEach(d => { x.beginPath(); x.arc(d * s * .5, -s * .38, s * .24, d < 0 ? Math.PI * .5 : -Math.PI * .5, d < 0 ? Math.PI * 1.5 : Math.PI * .5, d > 0); x.lineWidth = s * .2; x.stroke(); x.lineWidth = s * .1; x.strokeStyle = '#f9c74f'; x.stroke(); x.strokeStyle = OUT; x.lineWidth = s * .09 });
+    x.beginPath(); x.moveTo(-s * .55, -s * .72); x.lineTo(s * .55, -s * .72); x.quadraticCurveTo(s * .55, s * .1, 0, s * .18); x.quadraticCurveTo(-s * .55, s * .1, -s * .55, -s * .72); x.closePath(); fs_(x, '#f9c74f');
+    x.beginPath(); x.moveTo(-s * .3, -s * .6); x.quadraticCurveTo(-s * .3, -s * .1, -s * .05, 0); x.strokeStyle = 'rgba(255,255,255,.8)'; x.stroke(); x.strokeStyle = OUT;
+    rr(x, -s * .1, s * .16, s * .2, s * .3, s * .04); fs_(x, '#f4a63b'); rr(x, -s * .42, s * .46, s * .84, s * .3, s * .08); fs_(x, '#5b86b8');
+    x.beginPath(); x.arc(0, -s * .36, s * .16, 0, 7); fs_(x, '#fff3c4');
+  }
+  function icSwimmer(x, s) {
+    x.beginPath(); x.moveTo(-s * .62, s * .55); x.quadraticCurveTo(-s * .6, s * .02, -s * .22, s * .02); x.lineTo(s * .22, s * .02); x.quadraticCurveTo(s * .6, s * .02, s * .62, s * .55); x.closePath(); fs_(x, '#ff7fa8');
+    x.beginPath(); x.arc(0, -s * .38, s * .34, 0, 7); fs_(x, '#ffd9c7');
+    x.beginPath(); x.arc(0, -s * .38, s * .34, Math.PI * 1.05, Math.PI * 1.95); x.closePath(); fs_(x, '#f9c74f');
+    x.beginPath(); x.moveTo(-s * .44, -s * .36); x.lineTo(s * .44, -s * .36); x.lineWidth = s * .08; x.stroke();
+    [-1, 1].forEach(d => { x.beginPath(); x.arc(d * s * .15, -s * .36, s * .11, 0, 7); fs_(x, '#5b86b8') });
+    x.beginPath(); x.moveTo(-s * .9, s * .42); for (let i = 0; i <= 8; i++) x.quadraticCurveTo(-s * .9 + (i + .5) * s * .225, s * (i % 2 ? .3 : .52), -s * .9 + (i + 1) * s * .225, s * .42);
+    x.lineTo(s * .9, s * .9); x.lineTo(-s * .9, s * .9); x.closePath(); x.lineWidth = s * .09; fs_(x, '#c9f0fb');
+  }
+  function icLadder(x, s) {
+    x.beginPath(); x.moveTo(-s * .85, s * .3); for (let i = 0; i <= 6; i++) x.quadraticCurveTo(-s * .85 + (i + .5) * s * .283, s * (i % 2 ? .2 : .4), -s * .85 + (i + 1) * s * .283, s * .3);
+    x.lineTo(s * .85, s * .85); x.lineTo(-s * .85, s * .85); x.closePath(); fs_(x, '#7fd3f0');
+    [-1, 1].forEach(d => { x.beginPath(); x.moveTo(d * s * .3 - s * .3, -s * .6); x.quadraticCurveTo(d * s * .3 - s * .3, -s * .85, d * s * .3 - s * .05, -s * .85); x.quadraticCurveTo(d * s * .3 + s * .2, -s * .85, d * s * .3 + s * .2, -s * .6); x.lineTo(d * s * .3 + s * .2, s * .45); x.lineWidth = s * .2; x.strokeStyle = OUT; x.stroke(); x.lineWidth = s * .11; x.strokeStyle = '#cfd8e3'; x.stroke() });
+    x.lineWidth = s * .09; x.strokeStyle = OUT; [-.25, .05].forEach(yy => { x.beginPath(); x.moveTo(-s * .1, s * yy); x.lineTo(s * .5, s * yy); x.stroke() });
+  }
+  function icWatch(x, s) {
+    rr(x, -s * .14, -s * .9, s * .28, s * .2, s * .05); fs_(x, '#f9c74f');
+    x.beginPath(); x.arc(0, s * .1, s * .7, 0, 7); fs_(x, '#4f8fe6'); x.beginPath(); x.arc(0, s * .1, s * .52, 0, 7); fs_(x, '#fff');
+    x.beginPath(); x.moveTo(0, s * .1); x.lineTo(0, -s * .26); x.moveTo(0, s * .1); x.lineTo(s * .26, s * .22); x.stroke();
+  }
+  function icWave(x, s) {
+    x.beginPath(); x.arc(0, 0, s * .85, 0, 7); fs_(x, '#ffb347');
+    x.save(); x.beginPath(); x.arc(0, 0, s * .85, 0, 7); x.clip(); x.lineWidth = s * .1; x.strokeStyle = '#fff';
+    [.05, .38].forEach(yy => { x.beginPath(); for (let k = 0; k <= 20; k++) { const px = -s + k * s * .1, py = s * yy + Math.sin(k * .9) * s * .07; k ? x.lineTo(px, py) : x.moveTo(px, py) } x.stroke() }); x.restore();
+    x.beginPath(); x.arc(0, 0, s * .85, 0, 7); x.stroke(); swimmer(x, s * .02, -s * .2, s * .42, '#fff');
+  }
+
   // ---------- style C: landscape certificate (same photo store, crops per style, same event list) ----------
   const clsLong = c => { c = String(c).trim(); const m = c.match(/^(อ|ป|ม)\.?\s*(\d.*)$/); const L = { 'อ': 'ชั้นอนุบาล ', 'ป': 'ชั้นประถมศึกษาปีที่ ', 'ม': 'ชั้นมัธยมศึกษาปีที่ ' };
     return m ? L[m[1]] + m[2] : (/^ชั้น/.test(c) ? c : 'ชั้น ' + c) };
@@ -323,6 +372,11 @@
     x.save(); x.beginPath(); x.moveTo(PW, -20); x.lineTo(PW, 0); curve(); x.lineWidth = 22; x.strokeStyle = WHITE; x.shadowColor = 'rgba(10,42,94,.18)'; x.shadowBlur = 24; x.stroke(); x.restore();
     x.save(); x.translate(13, 0); x.beginPath(); x.moveTo(PW, -20); x.lineTo(PW, 0); curve(); x.lineWidth = 4; g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, GOLD2); g.addColorStop(.5, GOLD); g.addColorStop(1, GOLD2); x.strokeStyle = g; x.stroke(); x.restore();
 
+    // swim stickers fill the panel above and below the photo
+    [[118, 150, 150, -.18, icGoggles], [338, 92, 104, .12, icWatch], [600, 170, 132, .1, icTrophy],
+     [128, 1066, 150, .08, icSwimmer], [395, 1150, 108, -.1, icWave], [618, 1040, 128, -.12, icLadder]].forEach(([cx, cy, sz, rot, f]) => stk(x, cx, cy, sz, rot, f));
+    x.lineWidth = 1; x.strokeStyle = '#000';
+    [[248, 300, 9], [520, 330, 7], [70, 380, 6], [250, 960, 8], [560, 930, 10], [700, 1150, 6]].forEach(([bx, by, br]) => { x.beginPath(); x.arc(bx, by, br, 0, 7); x.fillStyle = 'rgba(255,255,255,.55)'; x.fill(); x.strokeStyle = 'rgba(255,255,255,.9)'; x.lineWidth = 2; x.stroke() });
     // athlete: full-body cut-out / framed photo / round portrait (same choices as the posts)
     const AX = 380, FULL = !!(photo && photo.im) && opts.layout !== 'center';
     if (FULL && photo.alpha) { const im = photo.im, sw = 700, sh = H - 70, s = Math.min(sh / im.height, sw / im.width) * CROP[0], w = im.width * s, h = im.height * s; SLOT = { w: sw, h: sh };
@@ -351,36 +405,53 @@
     x.fillStyle = GOLD; x.font = K(500, 17); x.fillText('SRIARUNOTHAI SWIMMING CLUB · RANONG', TX + 2, 186);
     g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, GOLD); g.addColorStop(1, 'rgba(200,149,42,0)'); x.fillStyle = g; x.fillRect(X0, 226, CW, 2);
 
-    // body: drawn on its own layer, then centred between the divider and the footer
-    const FH = 196, FY = H - FH, TOP = 262, BOT = FY - 26;
-    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d'); x.textAlign = 'left';
-    let y = TOP + 34;
-    x.fillStyle = GOLDD; x.font = K(500, 32); x.fillText('ขอแสดงความยินดีกับ', X0, y);
-    y += 52; x.fillStyle = MUT; x.font = K(500, 32); x.fillText(info.g === 'F' ? 'เด็กหญิง' : 'เด็กชาย', X0, y);
-    y += 96; { const ns = fit(x, info.disp, 700, 100, CW); g = x.createLinearGradient(0, y - ns, 0, y); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fillText(info.disp, X0, y) }
-    y += 28; { let cx = X0; const chip = (t, fill, col, stroke) => { x.font = K(500, 25); const w = x.measureText(t).width + 42, h = 48; if (fill) { x.fillStyle = fill; rr(x, cx, y, w, h, 24); x.fill() } if (stroke) { x.strokeStyle = stroke; x.lineWidth = 2; rr(x, cx + 1, y + 1, w - 2, h - 2, 23); x.stroke() } x.fillStyle = col; x.textBaseline = 'middle'; x.fillText(t, cx + 21, y + h / 2 + 2); x.textBaseline = 'alphabetic'; cx += w + 12 };
-      chip('นักกีฬา' + info.catL, NAVY, WHITE); if (info.cls) chip(clsLong(info.cls), WHITE, NAVY, 'rgba(200,149,42,.7)') }
-    y += 48;
-    // events: every race entered (medals first), names only — the list is the hero of this section
+    // meet title band (under the club lockup)
+    { const P = PM(), t = [P.l3, P.ribbon].filter(Boolean).join(' ') || DATA.meet.name, sub = [P.l1 && P.l2 ? `${P.l1} ${P.l2}` : '', P.date].filter(Boolean).join(' · '), by = 250, bh = 54;
+      x.save(); x.shadowColor = 'rgba(10,42,94,.25)'; x.shadowBlur = 10; x.shadowOffsetY = 3; g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, NAVY); g.addColorStop(.6, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g;
+      x.beginPath(); x.moveTo(X0, by); x.lineTo(X1, by); x.lineTo(X1 - 18, by + bh / 2); x.lineTo(X1, by + bh); x.lineTo(X0, by + bh); x.lineTo(X0 + 18, by + bh / 2); x.closePath(); x.fill(); x.restore();
+      x.strokeStyle = GOLD2; x.lineWidth = 2; x.beginPath(); x.moveTo(X0 + 26, by + 6); x.lineTo(X1 - 26, by + 6); x.moveTo(X0 + 26, by + bh - 6); x.lineTo(X1 - 26, by + bh - 6); x.stroke();
+      x.textAlign = 'center'; x.fillStyle = WHITE; fit(x, t, 700, 28, CW - 90, 1); x.textBaseline = 'middle'; x.fillText(t, (X0 + X1) / 2, by + bh / 2 + 2); x.textBaseline = 'alphabetic';
+      x.fillStyle = MUT; fit(x, sub, 500, 21, CW); x.fillText(sub, (X0 + X1) / 2, by + bh + 30); x.textAlign = 'left' }
+
+    // body: drawn on its own layer, then centred between the meet band and the footer
+    const FH = 196, FY = H - FH, TOP = 350, BOT = FY - 22, MID = (X0 + X1) / 2;
+    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d');
+    let y = TOP;
+    // gold ribbon: congratulations
+    { const t = 'ขอแสดงความยินดีกับ'; x.font = K(700, 32, 1); const tw = x.measureText(t).width + 110, h = 56, l = MID - tw / 2;
+      x.save(); x.shadowColor = 'rgba(120,80,0,.3)'; x.shadowBlur = 10; x.shadowOffsetY = 3; g = x.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, '#ffe58a'); g.addColorStop(1, '#e0a92a'); x.fillStyle = g;
+      x.beginPath(); x.moveTo(l, y); x.lineTo(l + tw, y); x.lineTo(l + tw - 22, y + h / 2); x.lineTo(l + tw, y + h); x.lineTo(l, y + h); x.lineTo(l + 22, y + h / 2); x.closePath(); x.fill(); x.restore();
+      x.fillStyle = '#5a3d00'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(t, MID, y + h / 2 + 2); x.textBaseline = 'alphabetic'; y += h }
+    // name with prefix, white halo
+    y += 104; { const nm = (info.g === 'F' ? 'เด็กหญิง' : 'เด็กชาย') + info.disp; const ns = fit(x, nm, 700, 88, CW - 20);
+      x.lineJoin = 'round'; x.strokeStyle = WHITE; x.lineWidth = 14; x.strokeText(nm, MID, y); g = x.createLinearGradient(0, y - ns, 0, y); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fillText(nm, MID, y) }
+    // chips
+    y += 26; { const chips = [['นักกีฬา' + info.catL, NAVY, WHITE, null]]; if (info.cls) chips.push([clsLong(info.cls), WHITE, NAVY, GOLD]);
+      x.font = K(500, 25); const ws = chips.map(c => x.measureText(c[0]).width + 44), tot = ws.reduce((a, b) => a + b, 0) + 12 * (ws.length - 1); let cx = MID - tot / 2;
+      chips.forEach(([t, fill, col, st], i) => { const w = ws[i], h = 48; x.save(); x.shadowColor = 'rgba(10,42,94,.18)'; x.shadowBlur = 8; x.fillStyle = fill; rr(x, cx, y, w, h, 24); x.fill(); x.restore(); if (st) { x.strokeStyle = st; x.lineWidth = 2.5; rr(x, cx + 1, y + 1, w - 2, h - 2, 23); x.stroke() }
+        x.fillStyle = col; x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillText(t, cx + 22, y + h / 2 + 2); x.textBaseline = 'alphabetic'; cx += w + 12 }); y += 48 }
+    // events card: navy header bar + every race (medal disc where earned, swimmer badge otherwise)
     const rows = info.medals.map(m => ({ v: m.ev, lv: m.lv })).concat(info.part.map(p => ({ v: p.ev })));
     const cnt = [0, 0, 0]; info.medals.forEach(m => cnt[m.lv]++);
-    let tally = info.medals.length > 0;
-    const layoutList = th => { const avail = BOT - (y + th + 48 + 52) - 24; for (const cols of [1, 2, 3]) { const per = Math.ceil(rows.length / cols), rh = Math.min(cols === 1 ? 62 : 56, avail / Math.max(1, per)); if (rh >= 44 || cols === 3) return { cols, per, rh: Math.max(36, rh), avail } } };
-    let L = layoutList(tally ? 104 : 0); if (tally && L.rh < 44) { tally = false; L = layoutList(0) }
-    if (tally) { y += 26; let mx = X0; [0, 1, 2].filter(i => cnt[i]).forEach(i => { const im = MEDIMG[i], mh = 92, mw = im ? mh * im.width / im.height : 0; if (im) { x.save(); x.shadowColor = 'rgba(10,42,94,.25)'; x.shadowBlur = 12; x.shadowOffsetY = 5; x.drawImage(im, mx, y, mw, mh); x.restore() }
-        x.fillStyle = NAVY; x.font = K(700, 60); x.fillText('×' + cnt[i], mx + mw + 8, y + 64); const tw = x.measureText('×' + cnt[i]).width;
-        x.fillStyle = MUT; x.font = K(500, 20); x.fillText(LV[i], mx + mw + 12, y + 90); mx += mw + 8 + Math.max(tw, x.measureText(LV[i]).width) + 46 }); y += 104 }
-    y += 48; x.fillStyle = GOLDD; x.font = K(700, 26); const hd = 'รายการที่เข้าร่วมแข่งขัน'; x.fillText(hd, X0, y); const hw = x.measureText(hd).width;
-    x.fillStyle = MUT; x.font = K(500, 24); x.fillText(`  ·  ${rows.length} รายการ`, X0 + hw, y);
-    y += 18; const { cols, per, rh } = L, gap = 18, colW = (CW - 36 - gap * (cols - 1)) / cols, boxH = per * rh + 20;
-    x.save(); x.shadowColor = 'rgba(10,42,94,.10)'; x.shadowBlur = 20; x.shadowOffsetY = 4; x.fillStyle = 'rgba(255,255,255,.94)'; rr(x, X0, y, CW, boxH, 20); x.fill(); x.restore();
-    x.strokeStyle = 'rgba(200,149,42,.45)'; x.lineWidth = 1.5; rr(x, X0, y, CW, boxH, 20); x.stroke();
-    const fs = uniformList(x, rows, Math.min(32, rh * .56), colW - 52, 600);
-    rows.forEach((r, i) => { const col = Math.floor(i / per), row = i % per, rx = X0 + 18 + col * (colW + gap), ry = y + 10 + row * rh + rh / 2, ir = Math.min(17, rh * .3);
-      if (r.lv != null) disc(x, rx + ir + 4, ry, ir, r.lv); else { x.beginPath(); x.arc(rx + ir + 4, ry, ir * .55, 0, 7); x.fillStyle = 'rgba(20,80,163,.18)'; x.fill(); x.beginPath(); x.arc(rx + ir + 4, ry, ir * .3, 0, 7); x.fillStyle = NAVY2; x.fill() }
-      x.fillStyle = INK; x.font = K(600, fs); x.textBaseline = 'middle'; x.fillText(r.v, rx + ir * 2 + 16, ry + 2); x.textBaseline = 'alphabetic' });
+    y += 26; const HB = 56, avail = BOT - y - HB - 24;
+    let cols = 1, per = rows.length, rh = 60; for (const c of [1, 2, 3]) { cols = c; per = Math.ceil(rows.length / c); rh = Math.min(c === 1 ? 60 : 54, avail / Math.max(1, per)); if (rh >= 44) break }
+    rh = Math.max(36, rh); const gap = 16, colW = (CW - 40 - gap * (cols - 1)) / cols, boxH = HB + per * rh + 22;
+    x.save(); x.shadowColor = 'rgba(10,42,94,.16)'; x.shadowBlur = 22; x.shadowOffsetY = 6; x.fillStyle = WHITE; rr(x, X0, y, CW, boxH, 22); x.fill(); x.restore();
+    x.save(); rr(x, X0, y, CW, boxH, 22); x.clip(); g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, NAVY); g.addColorStop(1, NAVY2); x.fillStyle = g; x.fillRect(X0, y, CW, HB);
+    x.fillStyle = 'rgba(255,255,255,.07)'; for (let k = 0; k < 6; k++) { x.beginPath(); x.arc(X1 - 40 - k * 70, y + HB, 46, Math.PI, 0); x.fill() } x.restore();
+    x.strokeStyle = GOLD; x.lineWidth = 2.5; rr(x, X0, y, CW, boxH, 22); x.stroke();
+    { const hy = y + HB / 2 + 2; x.textBaseline = 'middle'; x.textAlign = 'left'; swimmer(x, X0 + 46, hy + 2, 22, GOLD2); x.fillStyle = WHITE; x.font = K(700, 27); x.fillText('รายการที่เข้าร่วมแข่งขัน', X0 + 82, hy);
+      const ct = `${rows.length} รายการ`; x.font = K(700, 22); const cw2 = x.measureText(ct).width + 30; g = x.createLinearGradient(0, hy - 17, 0, hy + 17); g.addColorStop(0, '#ffe58a'); g.addColorStop(1, '#e0a92a'); x.fillStyle = g; rr(x, X1 - 22 - cw2, hy - 18, cw2, 36, 18); x.fill();
+      x.fillStyle = '#5a3d00'; x.textAlign = 'center'; x.fillText(ct, X1 - 22 - cw2 / 2, hy + 1);
+      if (info.medals.length) { let mx = X1 - 40 - cw2; x.textAlign = 'right'; [2, 1, 0].filter(i => cnt[i]).forEach(i => { x.fillStyle = WHITE; x.font = K(700, 24); x.fillText('×' + cnt[i], mx, hy + 1); mx -= x.measureText('×' + cnt[i]).width + 20; disc(x, mx, hy, 15, i); mx -= 28 }) }
+      x.textBaseline = 'alphabetic' }
+    const fsz = uniformList(x, rows, Math.min(31, rh * .56), colW - 58, 600);
+    rows.forEach((r, i) => { const col = Math.floor(i / per), row = i % per, rx = X0 + 20 + col * (colW + gap), ry = y + HB + 11 + row * rh + rh / 2, ir = Math.min(18, rh * .32);
+      if (row) { x.fillStyle = 'rgba(200,149,42,.22)'; x.fillRect(rx + ir * 2 + 14, ry - rh / 2, colW - ir * 2 - 24, 1.2) }
+      if (r.lv != null) disc(x, rx + ir + 2, ry, ir * 1.05, r.lv); else { x.beginPath(); x.arc(rx + ir + 2, ry, ir, 0, 7); x.fillStyle = '#1f63c6'; x.fill(); swimmer(x, rx + ir + 2, ry + ir * .1, ir * .62, '#fff') }
+      x.fillStyle = INK; x.font = K(600, fsz); x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillText(r.v, rx + ir * 2 + 16, ry + 2); x.textBaseline = 'alphabetic' });
     const endY = y + boxH;
-    x = x0; x.drawImage(oc, 0, Math.max(0, Math.round(((TOP + BOT) - (TOP + endY)) / 2)));
+    x = x0; x.textAlign = 'left'; x.drawImage(oc, 0, Math.max(0, Math.round((BOT - endY) / 2)));
 
     // footer: meet banner (SURAT SWIM) + coach credit
     x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
