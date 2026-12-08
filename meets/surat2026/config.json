@@ -165,6 +165,7 @@
  },
  "cert": {
   "theme": "celebrate",
+  "bannerMode": "strip",
   "banner": "meet-banner.jpg",
   "crop": [
    0,
