@@ -233,23 +233,31 @@
     g = x.createRadialGradient(W * .3, FY * .45, 40, W * .3, FY * .45, W * .55); g.addColorStop(0, 'rgba(40,120,200,.28)'); g.addColorStop(1, 'rgba(40,120,200,0)'); x.fillStyle = g; x.fillRect(0, 0, W, FY);
     // lane hairlines
     x.strokeStyle = 'rgba(255,255,255,.05)'; x.lineWidth = 1; for (let yy = 70; yy < FY; yy += 70) { x.beginPath(); x.moveTo(0, yy + .5); x.lineTo(W, yy + .5); x.stroke() }
-    // 2 · portrait (3:4) — the lit lane
-    const PH_ = FY - M * 2 + 20, PW_ = Math.round(PH_ * .75), PX0 = M, PY0 = M - 10;
-    x.save(); x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowBlur = 40; x.shadowOffsetY = 16; x.fillStyle = WHITE; rr(x, PX0 - 10, PY0 - 10, PW_ + 20, PH_ + 20, 22); x.fill(); x.restore();
-    x.save(); rr(x, PX0, PY0, PW_, PH_, 14); x.clip();
-    const src = info.photo || PH[info.name];
-    g = x.createLinearGradient(0, PY0, 0, PY0 + PH_); g.addColorStop(0, '#2a6fb5'); g.addColorStop(1, '#0d3a74'); x.fillStyle = g; x.fillRect(PX0, PY0, PW_, PH_);
-    if (src) { try { const im = await loadImg(src); const k = Math.max(PW_ / im.width, PH_ / im.height), dw = im.width * k, dh = im.height * k; x.drawImage(im, PX0 + (PW_ - dw) / 2, PY0 + Math.min(0, (PH_ - dh) * .2), dw, dh) } catch (e) { } }
-    else { x.fillStyle = 'rgba(255,255,255,.92)'; x.font = F(700, 200); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(initials(info.name), PX0 + PW_ / 2, PY0 + PH_ / 2); x.textBaseline = 'alphabetic' }
+    // 2 · left column: ID-style portrait (3:4) + the meet mark, large
+    const PW_ = 372, PH_ = 496, PX0 = M + 10, PY0 = M - 6;
+    x.save(); x.shadowColor = 'rgba(0,0,0,.55)'; x.shadowBlur = 34; x.shadowOffsetY = 12; x.fillStyle = WHITE; rr(x, PX0 - 10, PY0 - 10, PW_ + 20, PH_ + 20, 18); x.fill(); x.restore();
+    x.save(); rr(x, PX0, PY0, PW_, PH_, 10); x.clip();
+    g = x.createLinearGradient(0, PY0, 0, PY0 + PH_); g.addColorStop(0, '#dfeaf5'); g.addColorStop(1, '#b8d0e8'); x.fillStyle = g; x.fillRect(PX0, PY0, PW_, PH_);
+    // face first (profile photo), else the poster photo zoomed to head & shoulders
+    const face = PH[info.name], src = face || info.photo;
+    if (src) { try { const im = await loadImg(src); let sx = 0, sy = 0, sw = im.width, sh = im.height;
+        if (!face && sh > sw * 1.15) { sw = im.width * .72; sx = (im.width - sw) / 2; sh = Math.min(im.height, sw * 4 / 3); sy = im.height * .03 }
+        const k = Math.max(PW_ / sw, PH_ / sh), dw = sw * k, dh = sh * k; x.drawImage(im, sx, sy, sw, sh, PX0 + (PW_ - dw) / 2, PY0 + Math.min(0, (PH_ - dh) * .25), dw, dh) } catch (e) { } }
+    else { g = x.createLinearGradient(PX0, PY0, PX0 + PW_, PY0 + PH_); g.addColorStop(0, '#2a6fb5'); g.addColorStop(1, '#0d3a74'); x.fillStyle = g; x.fillRect(PX0, PY0, PW_, PH_); x.fillStyle = 'rgba(255,255,255,.92)'; x.font = F(700, 170); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(initials(info.name), PX0 + PW_ / 2, PY0 + PH_ / 2); x.textBaseline = 'alphabetic' }
     x.restore();
-    x.fillStyle = RED; x.fillRect(PX0 - 10, PY0 + PH_ + 10 - 6, PW_ + 20, 6);      // single red line, the starting mark
+    x.fillStyle = RED; x.fillRect(PX0 - 10, PY0 + PH_ + 4, PW_ + 20, 6);
+    // meet mark under the photo — big
+    if (ban) { const sx = ban.width * .022, sy = ban.height * .028, sw = ban.width * .292, sh = ban.height * .55;
+      const LW = PW_ + 20, LH = Math.min(FY - (PY0 + PH_ + 34) - 24, LW * sh / sw), LX = PX0 - 10, LY = PY0 + PH_ + 34;
+      const k = Math.max(LW / sw, LH / sh), cw = LW / k, ch = LH / k;
+      x.save(); rr(x, LX, LY, LW, LH, 16); x.clip(); x.drawImage(ban, sx + (sw - cw) / 2, sy + (sh - ch) * .35, cw, ch, LX, LY, LW, LH);
+      g = x.createLinearGradient(0, LY, 0, LY + LH); g.addColorStop(.7, 'rgba(6,26,61,0)'); g.addColorStop(1, 'rgba(6,26,61,.35)'); x.fillStyle = g; x.fillRect(LX, LY, LW, LH); x.restore();
+      x.strokeStyle = 'rgba(226,184,80,.55)'; x.lineWidth = 2; rr(x, LX, LY, LW, LH, 16); x.stroke() }
     // 3 · right column
-    const RX = PX0 + PW_ + 90, RR = W - M, RW = RR - RX;
-    // meet mark (top right): banner logo crop, else text
+    const RX = PX0 + PW_ + 96, RR = W - M, RW = RR - RX;
     let top = M - 6;
-    x.textAlign = 'left'; x.fillStyle = AQUA; x.font = T(600, 20); x.fillText(spaced('SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026'), RX, top + 18);
-    x.fillStyle = SOFT; x.font = T(500, 21); x.fillText(info.dates || '', RX, top + 50);
-    if (ban) { const cw = ban.width * .29, ch = cw * .9, lh = 150, lw = lh * cw / ch; x.drawImage(ban, ban.width * .03, ban.height * .04, cw, ch, RR - lw, top - 26, lw, lh) }
+    x.textAlign = 'left'; x.fillStyle = AQUA; x.font = T(600, 21); x.fillText(spaced('SPEEDO SURATTHANI SWIMMING CHAMPIONSHIP 2026'), RX, top + 18);
+    x.fillStyle = SOFT; x.font = T(500, 22); x.fillText((info.dates || '') + (info.cert.place ? ' · ' + info.cert.place : ''), RX, top + 52);
     // title
     let y = top + 150;
     x.fillStyle = GOLD; x.font = F(700, 58); x.fillText('ประกาศนียบัตร', RX, y);
