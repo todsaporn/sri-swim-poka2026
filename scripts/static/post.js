@@ -427,7 +427,8 @@
     const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d');
     let y = TOP;
     // name with prefix, white halo
-    y += 86; x.textAlign = 'center'; { const nm = (info.g === 'F' ? 'เด็กหญิง' : 'เด็กชาย') + info.disp; const ns = fit(x, nm, 700, 88, CW - 20);
+    const nEv = info.medals.length + info.part.length, NS = nEv <= 5 ? 112 : nEv <= 9 ? 100 : 88;
+    y += NS - 2; x.textAlign = 'center'; { const nm = (info.g === 'F' ? 'เด็กหญิง' : 'เด็กชาย') + info.disp; const ns = fit(x, nm, 700, NS, CW - 20);
       x.lineJoin = 'round'; x.strokeStyle = WHITE; x.lineWidth = 14; x.strokeText(nm, MID, y); g = x.createLinearGradient(0, y - ns, 0, y); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fillText(nm, MID, y) }
     // chips
     y += 26; { const chips = [['นักกีฬา' + info.catL, NAVY, WHITE, null]]; if (info.cls) chips.push([clsLong(info.cls), WHITE, NAVY, GOLD]);
@@ -438,8 +439,12 @@
     const rows = info.medals.map(m => ({ v: m.ev, lv: m.lv })).concat(info.part.map(p => ({ v: p.ev })));
     const cnt = [0, 0, 0]; info.medals.forEach(m => cnt[m.lv]++);
     y += 26; const HB = 56, avail = BOT - y - HB - 24;
-    let cols = 1, per = rows.length, rh = 60; for (const c of [1, 2, 3]) { cols = c; per = Math.ceil(rows.length / c); rh = Math.min(c === 1 ? 60 : 54, avail / Math.max(1, per)); if (rh >= 44) break }
-    rh = Math.max(36, rh); const gap = 16, colW = (CW - 40 - gap * (cols - 1)) / cols, boxH = HB + per * rh + 22;
+    // pick the column count that gives the largest type
+    const gap = 16; let cols = 1, per = rows.length, rh = 40, colW = CW - 40, fsz = 0;
+    for (const c of [1, 2, 3]) { const p = Math.ceil(rows.length / c), h = Math.min(c === 1 ? 100 : c === 2 ? 80 : 60, avail / Math.max(1, p)), w = (CW - 40 - gap * (c - 1)) / c;
+      const f = uniformList(x, rows.map(r => ({ v: r.v })), Math.min(c === 1 ? 48 : 40, h * .58), w - 64, 600); if (h >= 36 && f > fsz + 1) { cols = c; per = p; rh = h; colW = w; fsz = f } }
+    fsz = uniformList(x, rows, Math.min(cols === 1 ? 48 : 40, rh * .58), colW - 64, 600);
+    const boxH = HB + per * rh + 22;
     x.save(); x.shadowColor = 'rgba(10,42,94,.16)'; x.shadowBlur = 22; x.shadowOffsetY = 6; x.fillStyle = WHITE; rr(x, X0, y, CW, boxH, 22); x.fill(); x.restore();
     x.save(); rr(x, X0, y, CW, boxH, 22); x.clip(); g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, NAVY); g.addColorStop(1, NAVY2); x.fillStyle = g; x.fillRect(X0, y, CW, HB);
     x.fillStyle = 'rgba(255,255,255,.07)'; for (let k = 0; k < 6; k++) { x.beginPath(); x.arc(X1 - 40 - k * 70, y + HB, 46, Math.PI, 0); x.fill() } x.restore();
@@ -449,8 +454,7 @@
       x.fillStyle = '#5a3d00'; x.textAlign = 'center'; x.fillText(ct, X1 - 22 - cw2 / 2, hy + 1);
       if (info.medals.length) { let mx = X1 - 40 - cw2; x.textAlign = 'right'; [2, 1, 0].filter(i => cnt[i]).forEach(i => { x.fillStyle = WHITE; x.font = K(700, 24); x.fillText('×' + cnt[i], mx, hy + 1); mx -= x.measureText('×' + cnt[i]).width + 20; disc(x, mx, hy, 15, i); mx -= 28 }) }
       x.textBaseline = 'alphabetic' }
-    const fsz = uniformList(x, rows, Math.min(31, rh * .56), colW - 58, 600);
-    rows.forEach((r, i) => { const col = Math.floor(i / per), row = i % per, rx = X0 + 20 + col * (colW + gap), ry = y + HB + 11 + row * rh + rh / 2, ir = Math.min(18, rh * .32);
+    rows.forEach((r, i) => { const col = Math.floor(i / per), row = i % per, rx = X0 + 20 + col * (colW + gap), ry = y + HB + 11 + row * rh + rh / 2, ir = Math.min(28, rh * .3);
       if (row) { x.fillStyle = 'rgba(200,149,42,.22)'; x.fillRect(rx + ir * 2 + 14, ry - rh / 2, colW - ir * 2 - 24, 1.2) }
       if (r.lv != null) disc(x, rx + ir + 2, ry, ir * 1.05, r.lv); else { x.beginPath(); x.arc(rx + ir + 2, ry, ir, 0, 7); x.fillStyle = '#1f63c6'; x.fill(); swimmer(x, rx + ir + 2, ry + ir * .1, ir * .62, '#fff') }
       x.fillStyle = INK; x.font = K(600, fsz); x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillText(r.v, rx + ir * 2 + 16, ry + 2); x.textBaseline = 'alphabetic' });
