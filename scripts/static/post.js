@@ -758,5 +758,5 @@
     ov.querySelector('#sm-cert').onclick = () => { close(); if (window.Photos) Photos.shareCard(certInfo(name)) };
   }
   document.addEventListener('click', e => { const b = e.target.closest('[data-share]'); if (!b) return; e.preventDefault(); e.stopPropagation(); shareMenu(b.dataset.share) }, true);
-  window.Post = { certInfo, shareMenu, postOf, renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
+  window.Post = { fonts, certInfo, shareMenu, postOf, renderB, open: showPost, showPost, editProfile, render, gather, caption, cls: clsOf, ready, onChange: f => listeners.push(f), _photo: photoObj };
 })();
