@@ -240,7 +240,15 @@
     // ── left water panel with a wave edge
     const PW = 800, wave = () => { x.beginPath(); x.moveTo(0, 0); x.lineTo(PW, 0); x.bezierCurveTo(PW - 120, H * .28, PW + 60, H * .55, PW - 60, H * .78); x.bezierCurveTo(PW - 120, H * .9, PW - 70, H * .97, PW - 40, H); x.lineTo(0, H); x.closePath() };
     x.save(); wave(); x.clip();
-    if (bg) { const sx = 0, sy = bg.height * .07, sw = bg.width * .66, sh = bg.height * .70, k = Math.max(PW / sw, H / sh); x.drawImage(bg, sx, sy, sw, sh, 0, 0, sw * k, sh * k) }
+    const BM = (info.cert && info.cert.bannerMode) || '';
+    if (ban && BM === 'panel') { // meet banner art, softened: blur by down/up-scaling (works on every Safari)
+      const sx = ban.width * .26, sy = 0, sw = ban.width * .5, sh = ban.height * .58, k = Math.max(PW / sw, H / sh), tw = Math.round(sw * k / 14), th = Math.round(sh * k / 14);
+      const step = (srcC, w, h) => { const c = document.createElement('canvas'); c.width = w; c.height = h; const cc = c.getContext('2d'); cc.imageSmoothingQuality = 'high'; cc.drawImage(srcC, 0, 0, srcC.width, srcC.height, 0, 0, w, h); return c };
+      const t0 = document.createElement('canvas'); t0.width = Math.round(sw * k / 2); t0.height = Math.round(sh * k / 2); t0.getContext('2d').drawImage(ban, sx, sy, sw, sh, 0, 0, t0.width, t0.height);
+      let t = step(step(step(t0, tw * 3, th * 3), tw, th), tw * 3, th * 3); t = step(t, t0.width, t0.height);
+      x.imageSmoothingQuality = 'high'; x.drawImage(t, 0, 0, t.width, t.height, (PW - sw * k) / 2 + 40, 0, sw * k, sh * k);
+      g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(255,255,255,.10)'); g.addColorStop(1, 'rgba(10,42,94,.25)'); x.fillStyle = g; x.fillRect(0, 0, PW + 80, H) }
+    else if (bg) { const sx = 0, sy = bg.height * .07, sw = bg.width * .66, sh = bg.height * .70, k = Math.max(PW / sw, H / sh); x.drawImage(bg, sx, sy, sw, sh, 0, 0, sw * k, sh * k) }
     else { g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#8fd8f5'); g.addColorStop(1, '#1d79c4'); x.fillStyle = g; x.fillRect(0, 0, PW + 80, H) }
     g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(10,42,94,0)'); g.addColorStop(.55, 'rgba(10,42,94,.05)'); g.addColorStop(1, 'rgba(10,42,94,.45)'); x.fillStyle = g; x.fillRect(0, 0, PW + 80, H);
     x.restore();
@@ -263,7 +271,7 @@
       x.restore() }
 
     // ── meet sticker (top-left of panel)
-    if (ban) { const sx = ban.width * .022, sy = ban.height * .028, sw = ban.width * .292, sh = ban.height * .55, w2 = 236, h2 = w2 * sh / sw;
+    if (ban && BM !== 'strip') { const sx = ban.width * .022, sy = ban.height * .028, sw = ban.width * .292, sh = ban.height * .55, w2 = 236, h2 = w2 * sh / sw;
       x.save(); x.translate(56 + w2 / 2, 46 + h2 / 2); x.rotate(-.07); x.shadowColor = 'rgba(0,0,0,.3)'; x.shadowBlur = 18; x.fillStyle = WHITE; rr(x, -w2 / 2 - 8, -h2 / 2 - 8, w2 + 16, h2 + 16, 16); x.fill(); x.shadowColor = 'transparent'; rr(x, -w2 / 2, -h2 / 2, w2, h2, 10); x.clip(); x.drawImage(ban, sx, sy, sw, sh, -w2 / 2, -h2 / 2, w2, h2); x.restore() }
 
     // ── confetti (top-right corner only, clear of text)
@@ -322,14 +330,21 @@
         x.textAlign = 'right'; x.fillStyle = MUT; x.font = K(500, 24); x.fillText(r.place, X1 - 24, my); const pw = x.measureText(r.place).width; x.fillStyle = NAVY2; x.font = K(700, 32); x.fillText(r.time, X1 - 48 - pw, my); x.textAlign = 'left'; x.textBaseline = 'alphabetic' });
     }
 
-    x = x0; { const top = 300, bot = H - 168 - 36, sh = Math.max(0, Math.round(((top + bot) - (Y0 + endY)) / 2)); x.drawImage(oc, 0, sh) }
+    const FH = BM === 'strip' ? 196 : 168;
+    x = x0; { const top = 300, bot = H - FH - 36, sh = Math.max(0, Math.round(((top + bot) - (Y0 + endY)) / 2)); x.drawImage(oc, 0, sh) }
 
     // ── footer: meet + coach
-    const FY = H - 168; x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
+    const FY = H - FH; x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
     const mName = P.l3 && P.ribbon ? `${P.l3} ${P.ribbon}` : (info.meet || ''), mDate = P.date || info.dates || '';
+    if (ban && BM === 'strip') { const SW = CW - 330, SH = 140, sy0 = FY + 18, sx = ban.width * .01, sy = ban.height * .012, sw = ban.width * .98, sh = sw * SH / SW;
+      x.save(); x.shadowColor = 'rgba(10,42,94,.25)'; x.shadowBlur = 14; x.shadowOffsetY = 4; x.fillStyle = WHITE; rr(x, X0, sy0, SW, SH, 14); x.fill(); x.restore();
+      x.save(); rr(x, X0, sy0, SW, SH, 14); x.clip(); x.drawImage(ban, sx, sy, sw, sh, X0, sy0, SW, SH); x.restore();
+      x.strokeStyle = GOLD; x.lineWidth = 2; rr(x, X0, sy0, SW, SH, 14); x.stroke();
+      }
+    else {
     x.fillStyle = MUT; x.font = K(500, 20); x.fillText('รายการแข่งขัน', X0, FY + 48);
     x.fillStyle = NAVY; fit(mName, CW - 380, 30, 20, 600); x.fillText(mName, X0, FY + 88);
-    x.fillStyle = MUT; x.font = K(500, 22); x.fillText(mDate, X0, FY + 122);
+    x.fillStyle = MUT; x.font = K(500, 22); x.fillText(mDate, X0, FY + 122) }
     { const r = 52, cx = X1 - r, cy = FY + 80; x.save(); x.beginPath(); x.arc(cx, cy, r + 5, 0, 7); g = x.createLinearGradient(cx - r, cy - r, cx + r, cy + r); g.addColorStop(0, GOLD2); g.addColorStop(1, GOLD); x.fillStyle = g; x.shadowColor = 'rgba(0,0,0,.2)'; x.shadowBlur = 10; x.fill(); x.restore();
       if (coach) { x.save(); x.beginPath(); x.arc(cx, cy, r, 0, 7); x.clip(); coverCircle(x, coach, cx, cy, r); x.restore() }
       x.textAlign = 'right'; x.fillStyle = MUT; x.font = K(500, 22); x.fillText('ฝึกสอนโดย', cx - r - 20, cy - 10); x.fillStyle = NAVY; x.font = K(700, 38); x.fillText('โค้ชครูเก๋', cx - r - 20, cy + 32); x.textAlign = 'left' }
