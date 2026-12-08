@@ -357,7 +357,7 @@
     const NAVY = '#0a2a5e', NAVY2 = '#1450a3', GOLD = '#c8952a', GOLD2 = '#f3d27a', GOLDD = '#9c6f12', INK = '#22385a', MUT = '#5d6f86', WHITE = '#ffffff';
     const img = async s => { try { return await loadImg(s) } catch (e) { return null } };
     const cert = (typeof DATA !== 'undefined' && DATA.meet && DATA.meet.cert) || {};
-    const [school, club, coach, ban, circ] = await Promise.all([img('seal-sri.png'), img('logo.png'), img(COACH.img), img(cert.banner || 'meet-banner.jpg'), circleImg(info)]);
+    const [school, club, coach, ban, circ, spon] = await Promise.all([img('seal-sri.png'), img('logo.png'), img(COACH.img), img(cert.banner || 'meet-banner.jpg'), circleImg(info), cert.sponsors ? img(cert.sponsors) : null]);
     let g;
     // paper
     g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, '#fffdf7'); g.addColorStop(1, '#eef5fb'); x.fillStyle = g; x.fillRect(0, 0, W, H);
@@ -426,7 +426,7 @@
       x.textAlign = 'left' }
 
     // body: drawn on its own layer, then centred between the meet band and the footer
-    const P0 = PM(), FH = 140, FY = H - FH, TOP = 360 + (P0.venueC ? 30 : 0) + (P0.certNote ? 30 : 0), BOT = FY - 22, MID = (X0 + X1) / 2;
+    const P0 = PM(), FH = spon ? 190 : 140, FY = H - FH, TOP = 360 + (P0.venueC ? 30 : 0) + (P0.certNote ? 30 : 0), BOT = FY - 22, MID = (X0 + X1) / 2;
     const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d');
     let y = TOP;
     // name with prefix, white halo
@@ -466,11 +466,13 @@
 
     // footer: coach credit
     x.fillStyle = 'rgba(10,42,94,.12)'; x.fillRect(X0, FY, CW, 1.5);
-    { const r = 46, cy = FY + 72; x.font = K(700, 36); const nw = x.measureText(COACH.name).width; x.font = K(500, 22); const lw = x.measureText('ฝึกสอนโดย').width;
+    { const r = 46, cy = FY + (spon ? 62 : 72); x.font = K(700, 36); const nw = x.measureText(COACH.name).width; x.font = K(500, 22); const lw = x.measureText('ฝึกสอนโดย').width;
       const tot = r * 2 + 22 + lw + 14 + nw, cx = MID - tot / 2 + r;
       x.save(); x.beginPath(); x.arc(cx, cy, r + 5, 0, 7); g = x.createLinearGradient(cx - r, cy - r, cx + r, cy + r); g.addColorStop(0, GOLD2); g.addColorStop(1, GOLD); x.fillStyle = g; x.shadowColor = 'rgba(0,0,0,.2)'; x.shadowBlur = 10; x.fill(); x.restore();
       if (coach) { x.save(); x.beginPath(); x.arc(cx, cy, r, 0, 7); x.clip(); x.drawImage(coach, cx - r, cy - r, r * 2, r * 2); x.restore() }
       x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillStyle = MUT; x.font = K(500, 22); x.fillText('ฝึกสอนโดย', cx + r + 22, cy + 2); x.fillStyle = NAVY; x.font = K(700, 36); x.fillText(COACH.name, cx + r + 22 + lw + 14, cy + 2); x.textBaseline = 'alphabetic' }
+    // sponsor strip, bottom of the right column
+    if (spon) { const sw = CW - 40, sh = Math.min(48, sw * spon.height / spon.width), w = sh * spon.width / spon.height; x.globalAlpha = .85; x.drawImage(spon, MID - w / 2, H - 28 - sh, w, sh); x.globalAlpha = 1 }
     return c;
   }
 
