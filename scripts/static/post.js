@@ -1,5 +1,7 @@
 // Facebook congratulation post: class + full-body photo (shared via Supabase athlete_info), form UI, canvas renderer.
 (function () {
+  // software (CPU) canvas for the poster renders: Android Chrome's GPU canvas draws large stroked + gradient-filled text wrong (halo runs past the edge, fill cut off)
+  const SW = { willReadFrequently: true };
   const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const nrm = s => String(s).replace(/[\s.​]/g, '');
   const CL = () => (typeof DATA !== 'undefined' && DATA.cloud && DATA.cloud.url) ? DATA.cloud : null;
@@ -365,7 +367,7 @@
   async function renderC(info, photo, opts) {
     opts = opts || {}; await fonts(); CROP = opts.crop || [1, 0, 0]; SLOT = null; CIRC = (photo && photo.im) || null;
     if (opts.only === 'medal' && info.medals.length) info = Object.assign({}, info, { part: [] });
-    const W = 1754, H = 1240, c = document.createElement('canvas'); c.width = W; c.height = H; let x = c.getContext('2d');
+    const W = 1754, H = 1240, c = document.createElement('canvas'); c.width = W; c.height = H; let x = c.getContext('2d', SW);
     const NAVY = '#0a2a5e', NAVY2 = '#1450a3', GOLD = '#c8952a', GOLD2 = '#f3d27a', GOLDD = '#9c6f12', INK = '#22385a', MUT = '#5d6f86', WHITE = '#ffffff';
     const img = async s => { try { return await loadImg(s) } catch (e) { return null } };
     const cert = (typeof DATA !== 'undefined' && DATA.meet && DATA.meet.cert) || {};
@@ -454,7 +456,7 @@
 
     // body: drawn on its own layer, then centred between the meet band and the footer
     const P0 = PM(), FH = (spon ? 190 : 140) + (mph ? 20 : 0), FY = H - FH, TOP = 360 + (P0.venueC ? 30 : 0) + (P0.certNote ? (P0.certLogo || P0.certSub ? 66 : 30) : 0), BOT = FY - 22, MID = (X0 + X1) / 2;
-    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d');
+    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d', SW);
     let y = TOP;
     // name with prefix, white halo
     const nEv = info.medals.length + info.part.length, NS = nEv <= 5 ? 112 : nEv <= 9 ? 100 : 88;
@@ -520,7 +522,7 @@
   async function renderB(info, photo, opts) {
     opts = opts || {}; await fonts(); CROP = opts.crop || [1, 0, 0]; SLOT = null; CIRC = (photo && photo.im) || null;
     if (opts.only === 'medal' && info.medals.length) info = Object.assign({}, info, { part: [] });
-    const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+    const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', SW);
     const CY = '#26d0f0', GOLD = '#f6c945', WHITE = '#ffffff', FULL = !!(photo && photo.im) && opts.layout !== 'center';
     let g;
     // background plate (Canva art) + left-side shade for legibility
@@ -607,7 +609,7 @@
     opts = opts || {}; CROP = opts.crop || [1, 0, 0]; SLOT = null; CIRC = (photo && photo.im) || null;
     if (opts.only === 'medal' && info.medals.length) info = Object.assign({}, info, { part: [] });
     await fonts();
-    const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+    const W = 1080, H = 1350, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', SW);
     const NAVY = '#0b3d91', GREEN = '#1f9d43', RC = 700;
     // background plate (Canva art) + soft light veil for text areas
     let g;

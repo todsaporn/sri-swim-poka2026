@@ -1,5 +1,7 @@
 // Athlete photos (stored only on this device, IndexedDB) + crop UI + share card.
 (function () {
+  // software (CPU) canvas for the poster renders: Android Chrome's GPU canvas draws large stroked + gradient-filled text wrong (halo runs past the edge, fill cut off)
+  const SW = { willReadFrequently: true };
   const DB = 'sri-photos', ST = 'p';
   const PH = {};                 // name -> dataURL (in-memory cache)
   const META = {};               // name -> {t: cloud updated_at, cloud: bool}
@@ -293,7 +295,7 @@
     g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, GOLD); g.addColorStop(1, 'rgba(200,149,42,0)'); x.fillStyle = g; x.fillRect(X0, 256, CW, 2);
 
     // eyebrow + name (hero)
-    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d'); x.textAlign = 'left';
+    const x0 = x, oc = document.createElement('canvas'); oc.width = W; oc.height = H; x = oc.getContext('2d', SW); x.textAlign = 'left';
     let y = 330; const Y0 = y - 36;
     x.fillStyle = GOLDD; x.font = K(500, 34); x.fillText('ขอแสดงความยินดีกับ', X0, y);
     y += 58; x.fillStyle = MUT; x.font = K(500, 34); x.fillText(info.g === 'F' ? 'เด็กหญิง' : 'เด็กชาย', X0, y);
@@ -451,7 +453,7 @@
     try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2500))]) } catch (e) { }
     try { if (!info.photo && window.Post && Post.postOf) info.photo = await Post.postOf(info.name) } catch (e) { }
     try { if (window.Post && Post.gather) { const gi = Post.gather(info.name); info.medList = gi.medals; info.cls = info.cls || gi.cls } } catch (e) { }
-    const W = 1754, H = 1240, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d');
+    const W = 1754, H = 1240, c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d', SW);
     const F = (w, s) => `${w} ${s}px Prompt, 'IBM Plex Sans Thai', sans-serif`, T = (w, s) => `${w} ${s}px 'IBM Plex Sans Thai', sans-serif`;
     const ST = info.style || 'B', DARK = ST === 'B', SPLIT = ST === 'C';
     const NAVY = DARK ? '#f6e7b8' : '#0b3a66', GOLD = DARK ? '#d9b25a' : '#c99a2e', INK = DARK ? '#e8eef5' : '#33475b', MUT = DARK ? '#b9c6d4' : '#4a5a6a', ACC = DARK ? '#7fd3ff' : '#0e7ac4';
