@@ -104,7 +104,7 @@
     const medals = all.filter(x => x.r.res && x.r.res.lv != null).sort((a, b) => a.r.res.lv - b.r.res.lv || a.e.relay - b.e.relay || a.r.ev - b.r.ev).map(x => ({ lv: x.r.res.lv, ev: evName(x.e) }));
     const part = all.filter(x => !(x.r.res && x.r.res.lv != null)).sort((a, b) => a.r.ev - b.r.ev).map(x => ({ ev: evName(x.e) }));
     const done = ind.filter(r => r.res && r.res.pl).sort((a, b) => a.ev - b.ev).map(r => ({ pl: r.res.pl, ev: evName(EV[r.ev]), t: r.res.f }));
-    return { name: n, disp: dispName(n), g, catL: /^ไม่เกิน/.test(e0.age) ? `รุ่นอายุ${e0.age} ${G[g]}` : `รุ่น ${ageL(e0.age)}${G[g]}`, medals, part, done, rk: me.rk, cls: clsOf(n) };
+    return { name: n, disp: dispName(n), g, catL: /^ไม่เกิน/.test(e0.age) ? `รุ่นอายุ${e0.age} ${G[g]}` : `รุ่น ${ageL(e0.age)}${G[g]}`, medals, part, done, rk: me.rk, rp: me.p, cls: clsOf(n) };
   }
 
   // ---------- fonts ----------
@@ -373,7 +373,8 @@
     x.save(); x.translate(13, 0); x.beginPath(); x.moveTo(PW, -20); x.lineTo(PW, 0); curve(); x.lineWidth = 4; g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, GOLD2); g.addColorStop(.5, GOLD); g.addColorStop(1, GOLD2); x.strokeStyle = g; x.stroke(); x.restore();
 
     // swim stickers fill the panel above and below the photo
-    [[112, 1090, 140, -.14, icGoggles], [282, 1160, 100, .12, icWatch], [452, 1128, 128, .08, icTrophy], [628, 1046, 120, -.12, icLadder]].forEach(([cx, cy, sz, rot, f]) => stk(x, cx, cy, sz, rot, f));
+    const TROPH = info.rk && info.rk <= TZ();   // trophy winners get a rosette where the ladder sticker sits
+    [[112, 1090, 140, -.14, icGoggles], [282, 1160, 100, .12, icWatch], [452, 1128, 128, .08, icTrophy], [628, 1046, 120, -.12, icLadder]].filter(t => !TROPH || t[4] !== icLadder).forEach(([cx, cy, sz, rot, f]) => stk(x, cx, cy, sz, rot, f));
     x.lineWidth = 1; x.strokeStyle = '#000';
     [[96, 420, 8], [672, 380, 7], [70, 760, 6], [250, 975, 8], [560, 950, 10], [690, 1180, 6]].forEach(([bx, by, br]) => { x.beginPath(); x.arc(bx, by, br, 0, 7); x.fillStyle = 'rgba(255,255,255,.55)'; x.fill(); x.strokeStyle = 'rgba(255,255,255,.9)'; x.lineWidth = 2; x.stroke() });
     // athlete: full-body cut-out / framed photo / round portrait (same choices as the posts)
@@ -392,6 +393,15 @@
       else { g = x.createLinearGradient(0, cy - r, 0, cy + r); g.addColorStop(0, info.g === 'F' ? '#ffd1e3' : '#cfe6ff'); g.addColorStop(1, info.g === 'F' ? '#e0609a' : '#2a6fc4'); x.fillStyle = g; x.fillRect(AX - r, cy - r, r * 2, r * 2);
         if (club) x.drawImage(club, AX - 150, cy - 150, 300, 300) }
       x.restore() }
+
+    // trophy winners: gold rosette pinned to the photo
+    if (TROPH) { const rx = AX + 205, ry = FULL && !photo.alpha ? 930 : 850, R = 96;
+      x.save(); x.shadowColor = 'rgba(6,26,61,.45)'; x.shadowBlur = 24; x.shadowOffsetY = 8;
+      [[-1, NAVY], [1, NAVY2]].forEach(([d, col]) => { x.fillStyle = col; x.beginPath(); x.moveTo(rx + d * 20, ry + 40); x.lineTo(rx + d * 62, ry + R + 70); x.lineTo(rx + d * 40, ry + R + 52); x.lineTo(rx + d * 22, ry + R + 76); x.lineTo(rx - d * 6, ry + 50); x.closePath(); x.fill() });
+      x.beginPath(); for (let i = 0; i <= 48; i++) { const a = i / 48 * Math.PI * 2, rr_ = i % 2 ? R : R * .9; x.lineTo(rx + Math.cos(a) * rr_, ry + Math.sin(a) * rr_) }
+      g = x.createLinearGradient(rx - R, ry - R, rx + R, ry + R); g.addColorStop(0, '#fff1a1'); g.addColorStop(.5, '#f2b51d'); g.addColorStop(1, '#a8700b'); x.fillStyle = g; x.fill(); x.restore();
+      x.beginPath(); x.arc(rx, ry, R * .72, 0, 7); g = x.createLinearGradient(0, ry - R, 0, ry + R); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fill(); x.strokeStyle = '#fff1a1'; x.lineWidth = 3; x.stroke();
+      trophy(x, rx, ry - 14, 30); x.textAlign = 'center'; x.fillStyle = '#ffe58a'; x.font = K(800, 22, 1); x.fillText('อันดับ ' + info.rk, rx, ry + 44); x.textAlign = 'left' }
 
     // meet banner + congratulations ribbon, above the photo
     if (ban) { const BW = 620, BH = 190, bx = AX - BW / 2, by = 40, sw = ban.width * .98, sh = sw * BH / BW;
@@ -443,6 +453,14 @@
       x.font = K(500, 25); const ws = chips.map(c => x.measureText(c[0]).width + 44), tot = ws.reduce((a, b) => a + b, 0) + 12 * (ws.length - 1); let cx = MID - tot / 2;
       chips.forEach(([t, fill, col, st], i) => { const w = ws[i], h = 48; x.save(); x.shadowColor = 'rgba(10,42,94,.18)'; x.shadowBlur = 8; x.fillStyle = fill; rr(x, cx, y, w, h, 24); x.fill(); x.restore(); if (st) { x.strokeStyle = st; x.lineWidth = 2.5; rr(x, cx + 1, y + 1, w - 2, h - 2, 23); x.stroke() }
         x.fillStyle = col; x.textAlign = 'left'; x.textBaseline = 'middle'; x.fillText(t, cx + 22, y + h / 2 + 2); x.textBaseline = 'alphabetic'; cx += w + 12 }); y += 48 }
+    if (TROPH) { y += 20; const h = 70, t = `ถ้วยรางวัลนักกีฬายอดเยี่ยม อันดับที่ ${info.rk}`, sub = info.catL + (info.rp ? ` · ${info.rp} คะแนน` : '');
+      x.save(); x.shadowColor = 'rgba(120,80,0,.35)'; x.shadowBlur = 16; x.shadowOffsetY = 5; g = x.createLinearGradient(X0, 0, X1, 0); g.addColorStop(0, '#fff3c4'); g.addColorStop(.5, '#ffd95e'); g.addColorStop(1, '#f0b429'); x.fillStyle = g; rr(x, X0, y, CW, h, 35); x.fill(); x.restore();
+      x.strokeStyle = '#c8952a'; x.lineWidth = 2.5; rr(x, X0, y, CW, h, 35); x.stroke();
+      x.beginPath(); x.arc(X0 + 35, y + h / 2, 29, 0, 7); g = x.createLinearGradient(0, y, 0, y + h); g.addColorStop(0, NAVY2); g.addColorStop(1, NAVY); x.fillStyle = g; x.fill(); trophy(x, X0 + 35, y + h / 2 - 2, 20);
+      x.fillStyle = '#5a3d00'; x.textAlign = 'left'; fit(x, t, 700, 30, CW - 120); x.fillText(t, X0 + 80, y + 33); x.fillStyle = '#7a5200'; x.font = K(500, 19); x.fillText(sub, X0 + 80, y + 58);
+      // sparkles
+      [[X1 - 40, y + 18, 9], [X1 - 70, y + 50, 6], [X1 - 22, y + 46, 5]].forEach(([sx, sy, r]) => { x.fillStyle = '#fff'; x.beginPath(); x.moveTo(sx, sy - r); x.lineTo(sx + r * .3, sy - r * .3); x.lineTo(sx + r, sy); x.lineTo(sx + r * .3, sy + r * .3); x.lineTo(sx, sy + r); x.lineTo(sx - r * .3, sy + r * .3); x.lineTo(sx - r, sy); x.lineTo(sx - r * .3, sy - r * .3); x.closePath(); x.fill() });
+      y += h }
     // events card: navy header bar + every race (medal disc where earned, swimmer badge otherwise)
     const rows = info.medals.map(m => ({ v: m.ev, lv: m.lv })).concat(info.part.map(p => ({ v: p.ev })));
     const cnt = [0, 0, 0]; info.medals.forEach(m => cnt[m.lv]++);
