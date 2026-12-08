@@ -47,10 +47,10 @@ def heat_medals(ev, rows):
         r.pop('hpl', None); r.pop('lvl', None)
         if r.get('ht') and not r.get('exh') and secs(r.get('fin')) is not None: by.setdefault(r['ht'], []).append(r)
     for rs in by.values():
-        for i, r in enumerate(sorted(rs, key=lambda r: secs(r['fin']))):
-            r['hpl'] = i + 1
-            if age_n and age_n <= HEAT_MAX and i < 3 and 'ขึ้นไป' not in e.get('age', ''):
-                r['lvl'] = ['ทอง', 'เงิน', 'ทองแดง'][i]
+        for r in rs:   # ties share the place (and the medal): 1 + swimmers strictly faster in the heat
+            r['hpl'] = 1 + sum(1 for o in rs if secs(o['fin']) < secs(r['fin']))
+            if age_n and age_n <= HEAT_MAX and r['hpl'] <= 3 and 'ขึ้นไป' not in e.get('age', ''):
+                r['lvl'] = ['ทอง', 'เงิน', 'ทองแดง'][r['hpl'] - 1]
 
 def apply_pdf(ev, live_rows, hy):
     """live rows with the official result laid over them; returns (rows, number of rows changed)"""
